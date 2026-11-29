@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "4V5QB8D7DFc",
+      "title": "Markets Down / Vibes Up",
+      "thumbnail": "https://i.ytimg.com/vi/4V5QB8D7DFc/maxresdefault.jpg"
+    },
+    {
       "id": "JJo2WJFWg1o",
       "title": "Reality Check: Black Friday $BTC & News",
       "thumbnail": "https://i.ytimg.com/vi/JJo2WJFWg1o/maxresdefault.jpg"
@@ -24,12 +29,7 @@
       "id": "wQvQxAfNVbs",
       "title": "Anthropic $ANT: Crypto Bleeds While AI Feasts | Reality Check",
       "thumbnail": "https://i.ytimg.com/vi/wQvQxAfNVbs/maxresdefault.jpg"
-    },
-    {
-      "id": "QPq92x4iWWQ",
-      "title": "Anthropic $ANT and GTA 6 | Reality Check",
-      "thumbnail": "https://i.ytimg.com/vi/QPq92x4iWWQ/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-11-27T21:04:14Z"
+  "updated": "2026-11-29T06:41:19Z"
 }
