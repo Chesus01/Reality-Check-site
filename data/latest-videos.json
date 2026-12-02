@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "q1vKaR1mxVs",
+      "title": "Reality Check: Hooja Mint / Stocks for Xmas & Anthropic",
+      "thumbnail": "https://i.ytimg.com/vi/q1vKaR1mxVs/maxresdefault.jpg"
+    },
+    {
       "id": "Ds5SlL4ppdE",
       "title": "Extreme Fear, Q Day, Monero and WLFI | Reality Check",
       "thumbnail": "https://i.ytimg.com/vi/Ds5SlL4ppdE/maxresdefault.jpg"
@@ -24,12 +29,7 @@
       "id": "nBQ0bEtS57s",
       "title": "Ansem Hack and a $BTC Bottom? | Reality Check",
       "thumbnail": "https://i.ytimg.com/vi/nBQ0bEtS57s/maxresdefault.jpg"
-    },
-    {
-      "id": "QZmr7XTeLv4",
-      "title": "Jensen Reinstated by Nvidia and Kraken's $17K $BTC | Reality Check",
-      "thumbnail": "https://i.ytimg.com/vi/QZmr7XTeLv4/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-12-01T15:27:07Z"
+  "updated": "2026-12-02T15:00:30Z"
 }
