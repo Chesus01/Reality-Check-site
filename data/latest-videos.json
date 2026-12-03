@@ -1,6 +1,16 @@
 {
   "videos": [
     {
+      "id": "2dcZkJ6RIXs",
+      "title": "Reality Check: Anthropic / ApeChain Exploit",
+      "thumbnail": "https://i.ytimg.com/vi/2dcZkJ6RIXs/maxresdefault.jpg"
+    },
+    {
+      "id": "RFgSIYqy4tc",
+      "title": "Reality Check: Hooja Reveal / Record ETF Outflows",
+      "thumbnail": "https://i.ytimg.com/vi/RFgSIYqy4tc/maxresdefault.jpg"
+    },
+    {
       "id": "q1vKaR1mxVs",
       "title": "Reality Check: Hooja Mint / Stocks for Xmas & Anthropic",
       "thumbnail": "https://i.ytimg.com/vi/q1vKaR1mxVs/maxresdefault.jpg"
@@ -19,17 +29,7 @@
       "id": "JJo2WJFWg1o",
       "title": "Black Friday $BTC and News | Reality Check",
       "thumbnail": "https://i.ytimg.com/vi/JJo2WJFWg1o/maxresdefault.jpg"
-    },
-    {
-      "id": "GUE1QRg4l2k",
-      "title": "Trading with SimpleFarmer, SOMO Is Back | Reality Check",
-      "thumbnail": "https://i.ytimg.com/vi/GUE1QRg4l2k/maxresdefault.jpg"
-    },
-    {
-      "id": "nBQ0bEtS57s",
-      "title": "Ansem Hack and a $BTC Bottom? | Reality Check",
-      "thumbnail": "https://i.ytimg.com/vi/nBQ0bEtS57s/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-12-02T15:00:30Z"
+  "updated": "2026-12-03T19:26:26Z"
 }
