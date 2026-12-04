@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "aijAlXaz_QM",
+      "title": "Reality Check: Quantum Panic / $BTC / ApeChain Bounty Deadline",
+      "thumbnail": "https://i.ytimg.com/vi/aijAlXaz_QM/maxresdefault.jpg"
+    },
+    {
       "id": "2dcZkJ6RIXs",
       "title": "Reality Check: Anthropic / ApeChain Exploit",
       "thumbnail": "https://i.ytimg.com/vi/2dcZkJ6RIXs/maxresdefault.jpg"
@@ -24,12 +29,7 @@
       "id": "4V5QB8D7DFc",
       "title": "Markets Down, Vibes Up | Reality Check",
       "thumbnail": "https://i.ytimg.com/vi/4V5QB8D7DFc/maxresdefault.jpg"
-    },
-    {
-      "id": "JJo2WJFWg1o",
-      "title": "Black Friday $BTC and News | Reality Check",
-      "thumbnail": "https://i.ytimg.com/vi/JJo2WJFWg1o/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-12-03T19:26:26Z"
+  "updated": "2026-12-04T20:36:25Z"
 }
