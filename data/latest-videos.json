@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "Zpm21mfnU3k",
+      "title": "Reality Check: Fed Day, SOMO Airdrop, Ape Chain",
+      "thumbnail": "https://i.ytimg.com/vi/Zpm21mfnU3k/maxresdefault.jpg"
+    },
+    {
       "id": "Yp8rijFWFws",
       "title": "Reality Check: BTC Bottom or Fed Bounce, Ai & Web3 News",
       "thumbnail": "https://i.ytimg.com/vi/Yp8rijFWFws/maxresdefault.jpg"
@@ -24,12 +29,7 @@
       "id": "RFgSIYqy4tc",
       "title": "Reality Check: Hooja Reveal / Record ETF Outflows",
       "thumbnail": "https://i.ytimg.com/vi/RFgSIYqy4tc/maxresdefault.jpg"
-    },
-    {
-      "id": "q1vKaR1mxVs",
-      "title": "Reality Check: Hooja Mint / Stocks for Xmas & Anthropic",
-      "thumbnail": "https://i.ytimg.com/vi/q1vKaR1mxVs/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-12-08T23:24:30Z"
+  "updated": "2026-12-10T02:45:16Z"
 }
