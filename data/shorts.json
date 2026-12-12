@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-11T09:04:28Z",
+  "updated": "2026-12-12T05:37:36Z",
   "shorts": [
+    {
+      "id": "Lh4Sxjd5bAc",
+      "title": "$20 ChatGPT vs Free Gemini: I Made Both Build the Same Website",
+      "published": "2026-12-11T23:22:21Z",
+      "duration_seconds": 49,
+      "duration": "49s",
+      "description": "I pay $20 a month for ChatGPT. So can free Gemini beat it?\n\nI gave both the exact same prompt: build a working quantum risk checker for crypto wallets. Free Gemini built the whole site in under a minute. ChatGPT took over 5 minutes, and the design was on another level.\n\nThen I actually used them. On Gemini, every answer moved the risk score. On ChatGPT, I answered every question and it never gave ",
+      "thumbnail": "https://i.ytimg.com/vi/Lh4Sxjd5bAc/maxresdefault.jpg",
+      "live_stream": false,
+      "chapters": [],
+      "tags": [
+        "AI & Tech"
+      ]
+    },
     {
       "id": "M3UwFlgnIrw",
       "title": "I Tested Google's \"Under 2 Seconds\" Live Translate Claim",
@@ -154,21 +168,6 @@
       "live_stream": false,
       "chapters": [],
       "tags": [
-        "Pokémon & TCG"
-      ]
-    },
-    {
-      "id": "IaxUGAh5N8o",
-      "title": "$8,400,000 Pikachu Card Just Closed at $204,000",
-      "published": "2026-12-03T23:00:28Z",
-      "duration_seconds": 40,
-      "duration": "40s",
-      "description": "Raincoat Pikachu, 2015 Japanese XY Promo Art Academy Fujishima Pikachu PSA 10. Was it ever really worth $8.4 million?\nFanatics Collect: $8,400,000 on Sept 27 (64 bids), then $204,000 on Nov 29 (39 bids), same PSA cert 24753376.\n#pokemon #pokemoncards #pokemontcg #pikachu #thecardwall",
-      "thumbnail": "https://i.ytimg.com/vi/IaxUGAh5N8o/maxresdefault.jpg",
-      "live_stream": false,
-      "chapters": [],
-      "tags": [
-        "NFTs & Culture",
         "Pokémon & TCG"
       ]
     }

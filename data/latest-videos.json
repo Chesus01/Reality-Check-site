@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "dAZsxfC2iHM",
+      "title": "Reality Check: $BTC Exposed / Ledger / Ai",
+      "thumbnail": "https://i.ytimg.com/vi/dAZsxfC2iHM/maxresdefault.jpg"
+    },
+    {
       "id": "xICjNHQCZyM",
       "title": "Reality Check: CPI Day, Fed Hikes, Robinhood Perps",
       "thumbnail": "https://i.ytimg.com/vi/xICjNHQCZyM/maxresdefault.jpg"
@@ -24,12 +29,7 @@
       "id": "aijAlXaz_QM",
       "title": "Reality Check: Quantum Panic / $BTC / ApeChain Bounty Deadline",
       "thumbnail": "https://i.ytimg.com/vi/aijAlXaz_QM/maxresdefault.jpg"
-    },
-    {
-      "id": "2dcZkJ6RIXs",
-      "title": "Reality Check: Anthropic / ApeChain Exploit",
-      "thumbnail": "https://i.ytimg.com/vi/2dcZkJ6RIXs/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-12-10T17:55:03Z"
+  "updated": "2026-12-12T05:37:36Z"
 }
