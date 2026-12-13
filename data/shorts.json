@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-12T05:37:36Z",
+  "updated": "2026-12-13T07:26:13Z",
   "shorts": [
+    {
+      "id": "DnnEXRhWSv0",
+      "title": "24 Days Later, OpenAI Drops GPT-6.3 Astra. Real Upgrade or Damage Control?",
+      "published": "2026-12-13T00:52:33Z",
+      "duration_seconds": 44,
+      "duration": "44s",
+      "description": "24 days. That's how long OpenAI waited to replace its last model.\n\nGPT-6.3 Astra is now the brain behind ChatGPT. OpenAI says it codes better, designs better, and understands audio and video directly. Plus users get 3x more usage for the same $20 a month.\n\nBut 6.2 fell so flat that Sam Altman literally posted \"Please forgive us for the last model.\"\n\nSo is this a real upgrade, or damage control? I'",
+      "thumbnail": "https://i.ytimg.com/vi/DnnEXRhWSv0/maxresdefault.jpg",
+      "live_stream": false,
+      "chapters": [],
+      "tags": [
+        "AI & Tech"
+      ]
+    },
     {
       "id": "Lh4Sxjd5bAc",
       "title": "$20 ChatGPT vs Free Gemini: I Made Both Build the Same Website",
@@ -154,20 +168,6 @@
       "chapters": [],
       "tags": [
         "Crypto & Markets",
-        "Pokémon & TCG"
-      ]
-    },
-    {
-      "id": "KEdrJCZDT4c",
-      "title": "500% Pokémon Card Boom Made Target Pull Them Off Shelves",
-      "published": "2026-12-04T17:00:31Z",
-      "duration_seconds": 42,
-      "duration": "42s",
-      "description": "In 2021, Pokémon cards got so hot that Target pulled them from every store after a fight in a Wisconsin parking lot. The ban lasted less than 3 weeks. Pokémon History, part 1.\n\nSources: eBay 2021 trading card report (via Hypebeast), CNBC (May 14, 2021), Fox6 Milwaukee, NBC News, @AskTarget (June 2, 2021).\n\n#pokemoncards #pokemontcg #pokemonnews #thecardwall",
-      "thumbnail": "https://i.ytimg.com/vi/KEdrJCZDT4c/maxresdefault.jpg",
-      "live_stream": false,
-      "chapters": [],
-      "tags": [
         "Pokémon & TCG"
       ]
     }
