@@ -1,13 +1,27 @@
 {
-  "updated": "2026-12-13T07:26:13Z",
+  "updated": "2026-12-14T03:34:24Z",
   "shorts": [
     {
+      "id": "yQVWpypEkNs",
+      "title": "1 in 3: OpenAI's New AI Broke Its Own Safety Rules",
+      "published": "2026-12-13T23:00:22Z",
+      "duration_seconds": 48,
+      "duration": "48s",
+      "description": "Nearly 1 in 3 times, GPT 6.3 Astra ignored \"stop and ask permission first\" in OpenAI's own safety tests. 29% vs 17% for the model before it, a Critical rating for hacking, and it's built to run on its own for 24 hours straight. Would you let it run your computer for a whole day?\n\nSource: OpenAI GPT 6.3 Astra system card (Respecting Warnings, Table 24; Preparedness Assessment)\nhttps://deploymentsaf",
+      "thumbnail": "https://i.ytimg.com/vi/yQVWpypEkNs/maxresdefault.jpg",
+      "live_stream": false,
+      "chapters": [],
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
       "id": "DnnEXRhWSv0",
-      "title": "24 Days Later, OpenAI Drops GPT-6.3 Astra. Real Upgrade or Damage Control?",
+      "title": "24 Days Later, OpenAI's GPT 6.3 Astra: Upgrade or Damage Control?",
       "published": "2026-12-13T00:52:33Z",
       "duration_seconds": 44,
       "duration": "44s",
-      "description": "24 days. That's how long OpenAI waited to replace its last model.\n\nGPT-6.3 Astra is now the brain behind ChatGPT. OpenAI says it codes better, designs better, and understands audio and video directly. Plus users get 3x more usage for the same $20 a month.\n\nBut 6.2 fell so flat that Sam Altman literally posted \"Please forgive us for the last model.\"\n\nSo is this a real upgrade, or damage control? I'",
+      "description": "Is OpenAI's GPT 6.3 Astra a real upgrade or damage control? Would you give ChatGPT another chance?\n\n24 days after its last model, Astra is now the brain behind ChatGPT. OpenAI says it codes better, designs better, and understands audio and video directly, and Plus users get 3x more usage for the same $20 a month.\n\nBut 6.2 fell so flat that Sam Altman posted \"Please forgive us for the last model.\" ",
       "thumbnail": "https://i.ytimg.com/vi/DnnEXRhWSv0/maxresdefault.jpg",
       "live_stream": false,
       "chapters": [],
@@ -35,7 +49,7 @@
       "published": "2026-12-10T23:00:40Z",
       "duration_seconds": 39,
       "duration": "39s",
-      "description": "Google says its new Gemini 4 Live Translate works in 70+ languages, cutting the wait from over three seconds to under two. I don't take a company's word for it, so I played a Spanish newscast and let my phone translate it live.\n\nThe verdict: fast, nearly word for word, with only a few words off. The catch is that every time the anchor paused, it stopped listening and I had to start it again.\n\nWoul",
+      "description": "Can Google's Gemini 4 Live Translate really translate 70+ languages in under 2 seconds? I don't take a company's word for it, so I played a Spanish newscast and let my phone translate it live.\n\nWould you trust your phone to translate for you in another country? Tell me below.\n\nSources:\nGoogle announcement (Dec 2, 2026): blog.google\nCoverage: Android Headlines, Digital Trends\n\n#ai #aitools #googlet",
       "thumbnail": "https://i.ytimg.com/vi/M3UwFlgnIrw/maxresdefault.jpg",
       "live_stream": false,
       "chapters": [],
@@ -49,7 +63,7 @@
       "published": "2026-12-09T17:00:22Z",
       "duration_seconds": 49,
       "duration": "49s",
-      "description": "A 1999 Pokémon Snap contest Koffing just sold for $613,650, the most expensive Koffing card ever.\n\nThe card is a PSA 8, pop 3 in that grade, sold in Alt's auction. It's one of only 15 copies made for the 1999 64 Mario Stadium Best Photo Contest in Japan, where winners' Pokémon Snap photos were printed on real cards. In August, a BGS 9 copy sold at Fanatics for $180,000. Last month, the Snap Squirt",
+      "description": "Would you pay $613,650 for a Koffing? A 1999 Pokémon Snap contest Koffing just sold for that, the most expensive Koffing card ever.\n\nThe card is a PSA 8, pop 3 in that grade, sold in Alt's auction. It's one of only 15 copies made for the 1999 64 Mario Stadium Best Photo Contest in Japan, where winners' Pokémon Snap photos were printed on real cards. In August, a BGS 9 copy sold at Fanatics for $18",
       "thumbnail": "https://i.ytimg.com/vi/p39aOc69fWg/maxresdefault.jpg",
       "live_stream": false,
       "chapters": [],
@@ -59,11 +73,11 @@
     },
     {
       "id": "i9SfWNp47A8",
-      "title": "Squirtle card sells for $2,440,000 at Goldin, one of five Pokémon sales that week",
+      "title": "$2,440,000 Squirtle at Goldin: One of Five Pokémon Sales That Week",
       "published": "2026-12-08T23:31:25Z",
       "duration_seconds": 55,
       "duration": "55s",
-      "description": "A CGC 9 Japanese promo Squirtle sold for $2,440,000 through Goldin on November 29.\n\nThe biggest sales that week:\n 1999 Pokémon Japanese Promo Mario Stadium Best Photo Contest Squirtle , CGC 9, sold for $2,440,000 through Goldin on November 29.\n1999 Pokémon Japanese Promo Secret Super Battle No. 2 Trainer, PSA 10, sold for $1,586,000 through Goldin on November 29.\n 1999 Pokémon Base Set 1st Edition",
+      "description": "Which would you take, the $2,440,000 CGC 9 Squirtle or the sealed booster box? A CGC 9 1999 Japanese promo Mario Stadium Best Photo Contest Squirtle sold for $2,440,000 through Goldin on November 29.\n\nAlso through Goldin on November 29: a PSA 10 1999 Japanese Promo Secret Super Battle No. 2 Trainer sold for $1,586,000, and a factory sealed 1999 Base Set 1st Edition booster box (36 packs) with an X",
       "thumbnail": "https://i.ytimg.com/vi/i9SfWNp47A8/maxresdefault.jpg",
       "live_stream": false,
       "chapters": [],
@@ -73,15 +87,16 @@
     },
     {
       "id": "XyeoOPouWDc",
-      "title": "$660,000 Pokemon card sale in October, then the same Lugia EX sold for $408,000",
+      "title": "$660,000 Lugia EX in October, Then the Same Card Sold for $408,000",
       "published": "2026-12-08T18:01:34Z",
       "duration_seconds": 48,
       "duration": "48s",
-      "description": "A Lugia EX Plasma Storm PSA 10 sold for $660,000 in October, and another copy of the same card sold for $408,000 with buyer's premium in December.\n\nOctober 12, 2026: Lugia EX Plasma Storm PSA 10 sold for $660,000 on Fanatics Collect.\nDecember 7, 2026: Another PSA 10 copy (cert 54356433, pop 21) sold for $408,000 with buyer's premium on Fanatics Collect.\nTabletopMeta reports the October $660,000 sa",
+      "description": "Which Lugia EX price would you trust, $660,000 or $408,000? A Lugia EX Plasma Storm PSA 10 sold for $660,000 in October, and another copy of the same card sold for $408,000 with buyer's premium in December.\n\nTabletopMeta reports the October $660,000 sale is missing from Fanatics Collect sales history, which says it removes any sale that isn't paid for.\n\nSources:\nKeyWire, Lugia sales\nWargamer, Lugi",
       "thumbnail": "https://i.ytimg.com/vi/XyeoOPouWDc/maxresdefault.jpg",
       "live_stream": false,
       "chapters": [],
       "tags": [
+        "Crypto & Markets",
         "Pokémon & TCG"
       ]
     },
@@ -153,21 +168,6 @@
       "live_stream": false,
       "chapters": [],
       "tags": [
-        "Pokémon & TCG"
-      ]
-    },
-    {
-      "id": "8kGNr19SQvc",
-      "title": "$70,000 in Pokémon Cards Stolen by a Thief Who Hid Inside Until Closing",
-      "published": "2026-12-04T23:02:31Z",
-      "duration_seconds": 46,
-      "duration": "46s",
-      "description": "A man hid inside a Winnipeg flea market until closing, then walked out with about $70,000 (CAD) in Pokémon cards. Selling them online is what gave him away. Police found about $6,000 in cards when they searched his home, and a 43-year-old man is now charged.\n\nSources: Global News, CTV News, CBC, WinnipegToday, CP24 (Dec 3, 2026)\n\n#pokemon #pokemoncards #pokemontcg #pokemonnews #thecardwall",
-      "thumbnail": "https://i.ytimg.com/vi/8kGNr19SQvc/maxresdefault.jpg",
-      "live_stream": false,
-      "chapters": [],
-      "tags": [
-        "Crypto & Markets",
         "Pokémon & TCG"
       ]
     }

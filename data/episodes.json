@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:26:13Z",
+  "updated": "2026-12-14T03:34:24Z",
   "episodes": [
     {
       "id": "dAZsxfC2iHM",
@@ -7,12 +7,64 @@
       "published": "2026-12-11T16:00:38Z",
       "duration_seconds": 5647,
       "duration": "1h 34m",
-      "description": "Reality Check: $BTC Exposed / Ledger / Ai\n\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reali",
+      "description": "Simple Farmer on day one of Books, Anthropic and the AI IPO rush, privacy and Monero, and extreme fear going into the weekend.\nPlus the Otherside launch, NFT PFPs, Trump accounts for kids and tokenized stocks on Robinhood.\n\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\n0:00 Intro\n4:10 OpenSea mobile wallet\n10:05 Books d",
       "thumbnail": "https://i.ytimg.com/vi/dAZsxfC2iHM/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "0:00",
+          "label": "Intro"
+        },
+        {
+          "t": 250,
+          "time": "4:10",
+          "label": "OpenSea mobile wallet"
+        },
+        {
+          "t": 605,
+          "time": "10:05",
+          "label": "Books day one with Simple Farmer"
+        },
+        {
+          "t": 960,
+          "time": "16:00",
+          "label": "Anthropic and AI stocks"
+        },
+        {
+          "t": 1620,
+          "time": "27:00",
+          "label": "Privacy, AI and Monero"
+        },
+        {
+          "t": 1980,
+          "time": "33:00",
+          "label": "Extreme fear and weekend trading"
+        },
+        {
+          "t": 2700,
+          "time": "45:00",
+          "label": "Bad Buns and NFT PFPs"
+        },
+        {
+          "t": 3300,
+          "time": "55:00",
+          "label": "Otherside day one"
+        },
+        {
+          "t": 4500,
+          "time": "1:15:00",
+          "label": "Trump accounts for kids"
+        },
+        {
+          "t": 4860,
+          "time": "1:21:00",
+          "label": "Tokenized stocks on Robinhood"
+        }
+      ],
       "tags": [
         "Crypto & Markets",
+        "NFTs & Culture",
         "AI & Tech"
       ]
     },
@@ -65,7 +117,7 @@
       "published": "2026-12-07T16:02:19Z",
       "duration_seconds": 5785,
       "duration": "1h 36m",
-      "description": "Reality Check: Quantum Panic / $BTC / ApeChain Bounty Deadline\n\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces ",
+      "description": "Reality Check: BN254 Warning / BTC Quantum Plan / CollabLand\n\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces an",
       "thumbnail": "https://i.ytimg.com/vi/GCX-o3Gm1iE/maxresdefault.jpg",
       "live_stream": true,
       "chapters": [],
