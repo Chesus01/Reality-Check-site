@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "R21ikie2fcw",
+      "title": "Can Ethereum Survive AI? | Reality Check",
+      "thumbnail": "https://i.ytimg.com/vi/R21ikie2fcw/maxresdefault.jpg"
+    },
+    {
       "id": "dAZsxfC2iHM",
       "title": "Reality Check: $BTC Exposed / Ledger / Ai",
       "thumbnail": "https://i.ytimg.com/vi/dAZsxfC2iHM/maxresdefault.jpg"
@@ -24,12 +29,7 @@
       "id": "GCX-o3Gm1iE",
       "title": "Reality Check: BN254 Warning / BTC Quantum Plan / CollabLand",
       "thumbnail": "https://i.ytimg.com/vi/GCX-o3Gm1iE/maxresdefault.jpg"
-    },
-    {
-      "id": "aijAlXaz_QM",
-      "title": "Reality Check: Quantum Panic / $BTC / ApeChain Bounty Deadline",
-      "thumbnail": "https://i.ytimg.com/vi/aijAlXaz_QM/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-12-12T05:37:36Z"
+  "updated": "2026-12-15T11:55:25Z"
 }

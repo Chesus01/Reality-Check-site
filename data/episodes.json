@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-14T13:30:06Z",
+  "updated": "2026-12-15T11:55:25Z",
   "episodes": [
+    {
+      "id": "R21ikie2fcw",
+      "title": "Can Ethereum Survive AI? | Reality Check",
+      "published": "2026-12-14T16:00:22Z",
+      "duration_seconds": 6873,
+      "duration": "1h 54m",
+      "description": "Can Ethereum Survive AI?\n\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings t",
+      "thumbnail": "https://i.ytimg.com/vi/R21ikie2fcw/maxresdefault.jpg",
+      "live_stream": true,
+      "chapters": [],
+      "tags": [
+        "Crypto & Markets",
+        "AI & Tech"
+      ]
+    },
     {
       "id": "dAZsxfC2iHM",
       "title": "Reality Check: $BTC Exposed / Ledger / Ai",
@@ -1049,20 +1064,6 @@
       "tags": [
         "Crypto & Markets",
         "NFTs & Culture",
-        "Pokémon & TCG"
-      ]
-    },
-    {
-      "id": "h4-Brua-UxE",
-      "title": "The CardWall Alley Claw Machine: Live Graded Card Pulls",
-      "published": "2026-09-26T20:33:13Z",
-      "duration_seconds": 6380,
-      "duration": "1h 46m",
-      "description": "Live claw machine pulls on The CardWall, from $25 to $5,000, plus mystery box giveaways.\nPlus the latest news in TCG and sports collectibles: Pokémon, One Piece and sports cards.\n\nShop graded cards on The CardWall: thecardwall.com/chesus/shop\n\nJoin @chesus and the Reality Check crew for live claw pulls, mystery boxes and giveaways on The CardWall, where real graded trading cards live onchain. Win ",
-      "thumbnail": "https://i.ytimg.com/vi/h4-Brua-UxE/maxresdefault.jpg",
-      "live_stream": true,
-      "chapters": [],
-      "tags": [
         "Pokémon & TCG"
       ]
     }
