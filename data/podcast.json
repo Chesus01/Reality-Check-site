@@ -1,0 +1,36 @@
+{
+  "source": "fixture",
+  "episodes": {
+    "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4": {
+      "guid": "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4",
+      "video_id": "6Z-ZmmsmE3M",
+      "title": "NFTs, Memecoins and Today’s Breaking Crypto News | Reality Check",
+      "audio_url": "https://reality-check-with-chesus.chesus01.chatgpt.site/media/6Z-ZmmsmE3M.mp3",
+      "type": "audio/mpeg",
+      "length": 94228992,
+      "published": "2026-11-03T16:00:37Z",
+      "duration_seconds": 5880,
+      "explicit": true,
+      "chapters_url": "",
+      "chapters": []
+    },
+    "urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d": {
+      "guid": "urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d",
+      "video_id": "wxCVc4orEyY",
+      "title": "BOOKS and Robinhood Chain Talk | Reality Check",
+      "audio_url": "https://reality-check-with-chesus.chesus01.chatgpt.site/media/wxCVc4orEyY.mp3",
+      "type": "audio/mpeg",
+      "length": 89992320,
+      "published": "2026-10-29T15:00:34Z",
+      "duration_seconds": 5640,
+      "explicit": true,
+      "chapters_url": "",
+      "chapters": []
+    }
+  },
+  "guid_history": {
+    "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4": "6Z-ZmmsmE3M",
+    "urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d": "wxCVc4orEyY"
+  },
+  "verified_at": "2026-12-16T13:44:13Z"
+}

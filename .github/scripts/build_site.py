@@ -19,6 +19,7 @@ import os
 import pathlib
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -406,9 +407,14 @@ NEWSLETTER = f"""<section class="section nl-band" id="newsletter">
   </section>"""
 
 
+AUDIO = {}  # video id -> approved podcast record, filled in render()
+
+
 def ep_card(ep, heading="h3"):
     vid = ep["id"]
     live = '<span class="ep-live-tag">Live</span>' if ep.get("live_stream") else ""
+    if vid in AUDIO:
+        live += '<span class="ep-audio-tag">Audio</span>'
     return (
         f'<a class="ep-card" href="/watch/{vid}/">'
         f'<div class="ep-thumb"><img src="{card_thumb(vid)}" alt="{esc(ep["title"])}" loading="lazy" width="320" height="180" />'
@@ -543,7 +549,7 @@ def episode_page(ep, all_eps):
         <div class="tag-row">{tag_chips(ep)}</div>
         <h1 class="ep-title">{title_t}</h1>
         <div class="ep-meta-line">{meta_line}</div>
-        {share_buttons(ep)}
+        {share_buttons(ep)}{audio_block(AUDIO.get(vid))}
         {shorts_strip()}
       </div>
       <div class="ep-cols{' has-chapters' if chapters else ''}">
@@ -613,12 +619,12 @@ def render_watch(episodes, shorts, interviews, archive_ids):
         f'<h2 class="featured-title"><a href="/watch/{latest["id"]}/">{esc(latest["title"])}</a></h2>'
         f'<div class="ep-meta-line">{nice_date(latest.get("published", ""))} &middot; {esc(latest.get("duration", ""))}</div>'
         f'<p class="featured-desc">{latest_desc}</p>'
-        f'{chapters_list(latest)}{share_buttons(latest)}{shorts_strip()}</div></div>'
+        f'{chapters_list(latest)}{share_buttons(latest)}{audio_block(AUDIO.get(latest["id"]))}{shorts_strip()}</div></div>'
     )
     data = [{
         "id": e["id"], "title": e["title"], "published": e.get("published", ""), "date": nice_date(e.get("published", "")),
         "secs": e.get("duration_seconds", 0), "dur": e.get("duration", ""), "desc": e.get("description", ""),
-        "tags": e.get("tags", []), "live": e.get("live_stream", False),
+        "tags": e.get("tags", []), "live": e.get("live_stream", False), "audio": e["id"] in AUDIO,
     } for e in episodes]
     counts = {name: sum(1 for e in episodes if name in e.get("tags", [])) for name, _ in TOPICS}
     chips = '<button type="button" class="chip active" data-topic="">All</button>' + "".join(
@@ -632,6 +638,7 @@ def render_watch(episodes, shorts, interviews, archive_ids):
     text = fill(text, "interviews", "".join(interview_card(i, archive_ids) for i in interviews[:9]))
     text = fill(text, "shorts", "".join(short_card(s) for s in shorts) or '<p class="muted-note">New Shorts land here soon.</p>')
     text = fill(text, "count", str(len(episodes)))
+    text = fill(text, "listen", show_listen_band(len(AUDIO)))
     return write_if_changed(path, text)
 
 
@@ -641,6 +648,7 @@ def render_home(episodes):
     if len(episodes) < 3 or "<!-- BUILD:home-latest -->" not in text:
         return False  # keep the last good list already in the page
     text = fill(text, "home-latest", "".join(ep_card(e) for e in episodes[:3]))
+    text = fill(text, "home-listen", show_links_html("listen-links home-listen-links"))
     return write_if_changed(path, text)
 
 
@@ -674,6 +682,306 @@ def render_sitemap(archive):
         return False  # only the daily date on static pages changed; skip the commit noise
     path.write_text(xml, encoding="utf-8")
     return True
+
+
+# ───────────────────────── podcast (RSS) ─────────────────────────
+# Show links and the feed address live in data/podcast-config.json.
+# Approved audio = items in the public RSS feed whose enclosure file name (minus .mp3)
+# is exactly a YouTube video id we already have a page for. Nothing else is matched.
+PODCAST_CONFIG = DATA / "podcast-config.json"
+PODCAST_DATA = DATA / "podcast.json"
+VIDEO_ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
+NS = {
+    "itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd",
+    "podcast": "https://podcastindex.org/namespace/1.0",
+}
+MAX_FEED_BYTES = 5 * 1024 * 1024
+MAX_CHAPTER_BYTES = 512 * 1024
+
+
+def podcast_config():
+    return read_json(PODCAST_CONFIG, {})
+
+
+def origin_of(url):
+    try:
+        u = urllib.parse.urlsplit(url)
+    except ValueError:
+        return ""
+    if u.scheme != "https" or not u.hostname or u.username or u.password:
+        return ""
+    port = f":{u.port}" if u.port and u.port != 443 else ""
+    return f"https://{u.hostname.lower()}{port}"
+
+
+def approved(url, cfg):
+    o = origin_of(url or "")
+    return bool(o) and o in {origin_of(x) for x in cfg.get("approved_origins", [])}
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    """Follow a redirect only when it stays on an approved HTTPS origin."""
+    cfg = {}
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not approved(newurl, self.cfg):
+            raise urllib.error.HTTPError(newurl, code, "redirect to an unapproved origin", headers, fp)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def safe_get(url, cfg, limit):
+    if not approved(url, cfg):
+        raise ValueError(f"not an approved HTTPS origin: {url}")
+    handler = _NoRedirect()
+    handler.cfg = cfg
+    opener = urllib.request.build_opener(handler)
+    req = urllib.request.Request(url, headers={"User-Agent": "rcweb3-site-builder/1.0"})
+    with opener.open(req, timeout=30) as r:
+        body = r.read(limit + 1)
+    if len(body) > limit:
+        raise ValueError("response too large")
+    return body
+
+
+def parse_xml_safely(raw):
+    """Feeds never need a DOCTYPE; refusing one blocks external and expanding entities."""
+    head = raw[:4096].lower()
+    if b"<!doctype" in raw.lower() or b"<!entity" in raw.lower():
+        raise ValueError("feed contains a DOCTYPE or ENTITY declaration")
+    if b"<rss" not in head and b"<rss" not in raw[:65536].lower():
+        raise ValueError("not an RSS document")
+    import xml.etree.ElementTree as ET
+    return ET.fromstring(raw)
+
+
+def clean_text(s, limit=300):
+    s = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]", "", (s or "")).strip()
+    return re.sub(r"\s+", " ", s)[:limit]
+
+
+def duration_secs(text):
+    t = (text or "").strip()
+    if re.fullmatch(r"\d+", t):
+        return int(t)
+    if re.fullmatch(r"\d{1,3}(:\d{1,2}){1,2}", t):
+        n = 0
+        for part in t.split(":"):
+            n = n * 60 + int(part)
+        return n
+    return 0
+
+
+def explicit_flag(text, default=None):
+    t = (text or "").strip().lower()
+    if t in ("true", "yes", "explicit"):
+        return True
+    if t in ("false", "no", "clean"):
+        return False
+    return default
+
+
+def rfc822_to_iso(text):
+    import email.utils
+    try:
+        d = email.utils.parsedate_to_datetime((text or "").strip())
+    except (TypeError, ValueError):
+        return ""
+    if d is None:
+        return ""
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=dt.timezone.utc)
+    return d.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def fetch_chapters(url, cfg, raw_override=None):
+    raw = raw_override if raw_override is not None else safe_get(url, cfg, MAX_CHAPTER_BYTES)
+    doc = json.loads(raw.decode("utf-8"))
+    out = []
+    for c in doc.get("chapters", []) if isinstance(doc, dict) else []:
+        if not isinstance(c, dict) or c.get("toc") is False:
+            continue
+        t = c.get("startTime")
+        if isinstance(t, bool) or not isinstance(t, (int, float)) or t < 0:
+            continue
+        title = clean_text(c.get("title"), 140)
+        if title:
+            out.append({"t": round(float(t), 2), "label": title})
+    out.sort(key=lambda c: c["t"])
+    return out
+
+
+def parse_feed(raw, cfg, archive_ids, previous):
+    root = parse_xml_safely(raw)
+    channel = root.find("channel")
+    if channel is None:
+        raise ValueError("RSS has no channel")
+    want_guid = (cfg.get("podcast_guid") or "").strip()
+    got_guid = (channel.findtext("podcast:guid", default="", namespaces=NS) or "").strip()
+    if want_guid and got_guid and got_guid != want_guid:
+        raise ValueError(f"feed podcast:guid {got_guid} does not match the configured show")
+    show_explicit = explicit_flag(channel.findtext("itunes:explicit", default="", namespaces=NS))
+    prev_eps = previous.get("episodes", {})
+    history = dict(previous.get("guid_history", {}))
+    episodes, skipped = {}, []
+    for item in channel.findall("item"):
+        guid = clean_text(item.findtext("guid"), 200)
+        enc = item.find("enclosure")
+        if not guid or enc is None:
+            skipped.append("item without guid or enclosure")
+            continue
+        url = (enc.get("url") or "").strip()
+        if not approved(url, cfg):
+            skipped.append(f"{guid}: enclosure not on an approved HTTPS origin")
+            continue
+        name = urllib.parse.unquote(urllib.parse.urlsplit(url).path.rsplit("/", 1)[-1])
+        if not name.endswith(".mp3"):
+            skipped.append(f"{guid}: enclosure is not an .mp3 file")
+            continue
+        vid = name[:-4]
+        if not VIDEO_ID_RE.fullmatch(vid) or vid not in archive_ids:
+            skipped.append(f"{guid}: no episode page for id {vid!r} (video only pages stay as they are)")
+            continue
+        if history.get(guid) and history[guid] != vid:
+            skipped.append(f"{guid}: GUID was already mapped to {history[guid]}; refusing to remap to {vid}")
+            continue
+        owner = next((g for g, v in history.items() if v == vid and g != guid), None)
+        if owner:
+            skipped.append(f"{guid}: {vid} already has audio from GUID {owner}; not adding a second copy")
+            continue
+        try:
+            length = int(enc.get("length") or 0)
+        except ValueError:
+            length = 0
+        rec = {
+            "guid": guid,
+            "video_id": vid,
+            "title": clean_text(item.findtext("title"), 200),
+            "audio_url": url,
+            "type": "audio/mpeg",
+            "length": max(length, 0),
+            "published": rfc822_to_iso(item.findtext("pubDate")),
+            "duration_seconds": duration_secs(item.findtext("itunes:duration", default="", namespaces=NS)),
+            "explicit": explicit_flag(item.findtext("itunes:explicit", default="", namespaces=NS), show_explicit),
+            "chapters_url": "",
+            "chapters": [],
+        }
+        ch = item.find("podcast:chapters", NS)
+        ch_url = (ch.get("url") or "").strip() if ch is not None else ""
+        if ch_url and approved(ch_url, cfg):
+            rec["chapters_url"] = ch_url
+            try:
+                rec["chapters"] = fetch_chapters(ch_url, cfg)
+            except Exception as exc:
+                old = prev_eps.get(guid, {})
+                if old.get("chapters_url") == ch_url:
+                    rec["chapters"] = old.get("chapters", [])
+                print(f"::warning::chapters for {guid} not refreshed: {exc}")
+        history[guid] = vid
+        episodes[guid] = rec
+    if not episodes and prev_eps:
+        raise ValueError("feed parsed but no approved episodes matched; keeping the last verified list")
+    return episodes, history, skipped
+
+
+def refresh_podcast(archive_ids):
+    """Pull the RSS feed; on any failure keep the last verified listings."""
+    cfg = podcast_config()
+    if not cfg.get("feed_url"):
+        return
+    previous = read_json(PODCAST_DATA, {"episodes": {}, "guid_history": {}})
+    fixture = os.environ.get("PODCAST_FEED_FILE")
+    now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    try:
+        raw = pathlib.Path(fixture).read_bytes() if fixture else safe_get(cfg["feed_url"], cfg, MAX_FEED_BYTES)
+        episodes, history, skipped = parse_feed(raw, cfg, archive_ids, previous)
+    except Exception as exc:
+        print(f"::warning::podcast feed refresh failed, keeping last verified listings: {exc}")
+        return
+    for s in skipped:
+        print(f"podcast: skipped {s}")
+    doc = {
+        "source": "fixture" if fixture else cfg["feed_url"],
+        "episodes": dict(sorted(episodes.items())),
+        "guid_history": dict(sorted(history.items())),
+    }
+    old_cmp = {k: v for k, v in previous.items() if k not in ("updated", "verified_at")}
+    if old_cmp != doc:
+        doc["verified_at"] = now
+        write_json(PODCAST_DATA, doc)
+    print(f"podcast: {len(episodes)} approved episode(s) with audio")
+
+
+def podcast_by_video():
+    doc = read_json(PODCAST_DATA, {"episodes": {}})
+    return {e["video_id"]: e for e in doc.get("episodes", {}).values()}
+
+
+def show_links_html(cls="listen-links"):
+    cfg = podcast_config()
+    icons = {
+        "spotify": '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zm4.8 15.1a.65.65 0 0 1-.9.2c-2.5-1.5-5.6-1.9-9.3-1a.65.65 0 1 1-.3-1.3c4-.9 7.5-.5 10.3 1.2.3.2.4.6.2.9zm1.3-2.9a.8.8 0 0 1-1.1.3c-2.8-1.8-7.2-2.3-10.6-1.2a.8.8 0 1 1-.5-1.6c3.9-1.2 8.7-.6 11.9 1.4.4.2.5.7.3 1.1zm.1-3c-3.4-2-8.9-2.2-12.1-1.2a1 1 0 1 1-.6-1.9c3.7-1.1 9.8-.9 13.7 1.4a1 1 0 0 1-1 1.7z"/></svg>',
+        "apple": '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-2.6 13.5l.2-1.4A5.6 5.6 0 1 1 14.4 14l.2 1.4A7 7 0 0 0 12 2zm0 3.2a3.8 3.8 0 0 0-1.9 7.1l.2-1.5a2.4 2.4 0 1 1 3.4 0l.2 1.5A3.8 3.8 0 0 0 12 5.2zm0 4.6a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2zm0 4c-1 0-1.7.6-1.6 1.6l.5 5.2c.1.6.5 1.1 1.1 1.1s1-.5 1.1-1.1l.5-5.2c.1-1-.6-1.6-1.6-1.6z"/></svg>',
+        "rss": '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3a16 16 0 0 1 16 16h-3A13 13 0 0 0 5 6zm0 6a10 10 0 0 1 10 10h-3a7 7 0 0 0-7-7zm2 7a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg>',
+    }
+    links = []
+    for key in ("spotify", "apple", "rss"):
+        link = (cfg.get("links") or {}).get(key) or {}
+        url = link.get("url", "")
+        if link.get("enabled") and url.startswith("https://"):
+            links.append(f'<a class="listen-link listen-{key}" href="{esc(url)}" target="_blank" rel="noopener">{icons[key]}{esc(link.get("label", key))}</a>')
+    return f'<div class="{cls}">{"".join(links)}</div>' if links else ""
+
+
+def show_listen_band(audio_count):
+    cfg = podcast_config()
+    links = show_links_html()
+    if not links:
+        return ""
+    count = (f'<span class="listen-count">{audio_count} episode{"s" if audio_count != 1 else ""} ready to play on this site</span>'
+             if audio_count else "")
+    return (
+        '<div class="listen-band"><div class="listen-band-text">'
+        '<p class="section-label">Listen</p>'
+        f'<h2>Take Reality Check <span class="orange">anywhere.</span></h2>'
+        f'<p>{esc(cfg.get("bio", ""))}</p>{count}</div>{links}</div>'
+    )
+
+
+def audio_block(pod, heading="Listen to this episode"):
+    if not pod:
+        return ""
+    meta = []
+    if pod.get("duration_seconds"):
+        meta.append(esc(dur_text(pod["duration_seconds"])))
+    if pod.get("published"):
+        meta.append(f'Released {nice_date(pod["published"])}')
+    if pod.get("explicit") is True:
+        meta.append('<span class="audio-flag" title="Explicit">Explicit</span>')
+    elif pod.get("explicit") is False:
+        meta.append('<span class="audio-flag clean">Clean</span>')
+    chapters = ""
+    if pod.get("chapters"):
+        items = "".join(
+            f'<li><button type="button" class="audio-chapter" data-at="{c["t"]:g}" aria-label="Jump to {esc(dur_clock(c["t"]))}, {esc(c["label"])}">'
+            f'<span class="ch-time">{esc(dur_clock(c["t"]))}</span><span class="ch-label">{esc(c["label"])}</span></button></li>'
+            for c in pod["chapters"]
+        )
+        chapters = f'<details class="audio-chapters"><summary>Chapters</summary><ol>{items}</ol></details>'
+    return (
+        f'<div class="ep-audio" data-guid="{esc(pod["guid"])}">'
+        f'<div class="ep-audio-head"><span class="ep-audio-icon" aria-hidden="true"></span><div><strong>{esc(heading)}</strong>'
+        f'<div class="ep-audio-meta">{" &middot; ".join(meta)}</div></div></div>'
+        f'<audio class="ep-audio-player" controls preload="none" src="{esc(pod["audio_url"])}" aria-label="Audio: {esc(pod.get("title") or "Reality Check episode")}">'
+        f'<a href="{esc(pod["audio_url"])}">Download the audio</a></audio>'
+        f'{chapters}{show_links_html("listen-links small")}</div>'
+    )
+
+
+def dur_clock(sec):
+    sec = int(sec)
+    h, rem = divmod(sec, 3600)
+    m, s = divmod(rem, 60)
+    return f"{h}:{m:02d}:{s:02d}" if h else f"{m}:{s:02d}"
 
 
 # Episodes kept off the site entirely (by video id, or any title containing a blocked word)
@@ -713,6 +1021,9 @@ def purge_hidden():
 def render():
     purge_hidden()
     archive = read_json(DATA / "episode-archive.json", {"episodes": {}})["episodes"]
+    refresh_podcast(set(archive))
+    AUDIO.clear()
+    AUDIO.update({v: e for v, e in podcast_by_video().items() if v in archive})
     episodes = read_json(DATA / "episodes.json", {"episodes": []})["episodes"]
     shorts = read_json(DATA / "shorts.json", {"shorts": []})["shorts"]
     interviews = read_json(DATA / "interviews.json", {"interviews": []})["interviews"]

@@ -189,3 +189,36 @@
 .ep-shorts-links a { display:inline-flex; align-items:center; gap:7px; padding:8px 14px; border-radius:999px; border:1px solid var(--border); background:rgba(8,8,8,0.6); color:var(--text); font-size:13px; font-weight:600; text-decoration:none; transition:border-color .2s, color .2s; }
 .ep-shorts-links a svg { width:15px; height:15px; }
 .ep-shorts-links a:hover { border-color:var(--orange); color:var(--orange); }
+
+/* Podcast: listen band, audio player, tags */
+.ep-audio-tag { font-size:10px; font-weight:700; letter-spacing:.5px; text-transform:uppercase; color:#0b0b0b; background:var(--orange); border-radius:5px; padding:1px 6px; margin-left:6px; }
+.ep-audio { margin-top:22px; padding:18px; border:1px solid rgba(249,115,22,0.35); border-radius:14px; background:linear-gradient(180deg, rgba(249,115,22,0.08), rgba(249,115,22,0.02)); display:flex; flex-direction:column; gap:12px; }
+.ep-audio-head { display:flex; align-items:center; gap:12px; }
+.ep-audio-head strong { font-size:15px; color:var(--text); }
+.ep-audio-icon { width:34px; height:34px; flex-shrink:0; border-radius:50%; background:var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230b0b0b'%3E%3Cpath d='M12 3a7 7 0 0 0-7 7v4a3 3 0 0 0 3 3h1v-7H7v0a5 5 0 0 1 10 0h-2v7h1a3 3 0 0 0 3-3v-4a7 7 0 0 0-7-7z'/%3E%3C/svg%3E") center/18px no-repeat; }
+.ep-audio-meta { font-family:'Space Mono',monospace; font-size:12px; color:var(--muted); margin-top:3px; display:flex; flex-wrap:wrap; gap:4px; align-items:center; }
+.audio-flag { font-family:'Space Grotesk',sans-serif; font-size:10px; font-weight:700; letter-spacing:.5px; text-transform:uppercase; color:var(--text); border:1px solid var(--border); border-radius:5px; padding:1px 6px; }
+.ep-audio-player { width:100%; height:44px; border-radius:10px; color-scheme:dark; }
+.audio-chapters summary { cursor:pointer; font-weight:600; font-size:14px; color:var(--text); padding:4px 0; }
+.audio-chapters ol { list-style:none; padding:0; margin:8px 0 0; display:flex; flex-direction:column; gap:4px; max-height:260px; overflow:auto; }
+.audio-chapter { width:100%; display:flex; gap:12px; text-align:left; background:transparent; border:1px solid transparent; border-radius:8px; padding:8px 10px; color:var(--text); font:inherit; font-size:14px; cursor:pointer; }
+.audio-chapter:hover, .audio-chapter:focus-visible, .audio-chapter.active { border-color:rgba(249,115,22,0.45); background:rgba(249,115,22,0.08); outline:none; }
+.audio-chapter .ch-time { font-family:'Space Mono',monospace; color:var(--orange); min-width:62px; }
+.listen-links { display:flex; flex-wrap:wrap; gap:8px; }
+.listen-link { display:inline-flex; align-items:center; gap:8px; padding:9px 16px; border-radius:999px; border:1px solid var(--border); background:rgba(8,8,8,0.6); color:var(--text); font-size:14px; font-weight:600; text-decoration:none; transition:border-color .2s, color .2s, background .2s; }
+.listen-link svg { width:17px; height:17px; }
+.listen-link:hover, .listen-link:focus-visible { border-color:var(--orange); color:var(--orange); background:rgba(249,115,22,0.08); }
+.listen-links.small .listen-link { font-size:13px; padding:7px 13px; }
+.listen-section { padding-top:0; }
+.listen-band { display:flex; align-items:center; justify-content:space-between; gap:28px; flex-wrap:wrap; padding:28px 30px; border:1px solid rgba(249,115,22,0.35); border-radius:18px; background:radial-gradient(ellipse at 0% 0%, rgba(249,115,22,0.14), transparent 60%), var(--bg2); }
+.listen-band-text { max-width:620px; }
+.listen-band h2 { margin:6px 0 10px; }
+.listen-band p { color:var(--muted); line-height:1.7; margin:0; }
+.listen-count { display:inline-block; margin-top:12px; font-family:'Space Mono',monospace; font-size:12px; color:var(--orange); }
+.home-listen { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:10px 14px; margin:26px 0 4px; }
+.home-listen-label { font-family:'Space Mono',monospace; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); }
+.home-listen:has(.home-listen-links:empty), .home-listen:not(:has(.listen-link)) { display:none; }
+@media (max-width:600px) {
+  .listen-band { padding:22px 18px; }
+  .ep-audio { padding:14px; }
+}

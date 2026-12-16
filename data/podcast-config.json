@@ -1,0 +1,15 @@
+{
+  "_note": "Show level podcast settings. Edit links or flip enabled here; the site picks it up on the next refresh.",
+  "feed_url": "https://reality-check-with-chesus.chesus01.chatgpt.site/feed.xml",
+  "approved_origins": [
+    "https://reality-check-with-chesus.chesus01.chatgpt.site"
+  ],
+  "podcast_guid": "f0a15a8d-fb6d-50e9-a3f2-beadbe44d1c7",
+  "show_title": "Reality Check with Chesus",
+  "bio": "Chesus and the Reality Check crew talk crypto markets, NFTs, and gaming with the people behind the projects. Recorded live on weekdays. Question. Think. Verify.",
+  "links": {
+    "spotify": { "enabled": true, "label": "Spotify", "url": "https://open.spotify.com/show/6uKEvhJqYL16MQjRus6Ssp" },
+    "apple": { "enabled": true, "label": "Apple Podcasts", "url": "https://podcasts.apple.com/us/podcast/reality-check-with-chesus/id6848152798" },
+    "rss": { "enabled": true, "label": "RSS", "url": "https://reality-check-with-chesus.chesus01.chatgpt.site/feed.xml" }
+  }
+}

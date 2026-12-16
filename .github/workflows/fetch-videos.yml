@@ -16,6 +16,7 @@ on:
       - '.github/workflows/fetch-videos.yml'
       - '.github/scripts/build_site.py'
       - 'watch/index.html'
+      - 'data/podcast-config.json'
 
 concurrency:
   group: fetch-videos

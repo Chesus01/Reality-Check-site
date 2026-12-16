@@ -59,6 +59,20 @@
     t._h = setTimeout(function () { t.classList.remove('show'); }, 1800);
   }
 
+  // ── Podcast audio: chapter buttons seek the player on the same card (never autoplays on load) ──
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('.audio-chapter');
+    if (!btn) return;
+    var box = btn.closest('.ep-audio');
+    var audio = box && box.querySelector('audio');
+    if (!audio) return;
+    var t = parseFloat(btn.dataset.at) || 0;
+    var go = function () { audio.currentTime = t; var p = audio.play(); if (p) p.catch(function () {}); };
+    if (audio.readyState >= 1) go(); else { audio.preload = 'metadata'; audio.addEventListener('loadedmetadata', go, { once: true }); audio.load(); }
+    box.querySelectorAll('.audio-chapter.active').forEach(function (c) { c.classList.remove('active'); });
+    btn.classList.add('active');
+  });
+
   // ── Live badge: Monday to Friday, 11:00 AM to 12:30 PM Eastern ──
   var badge = document.getElementById('live-badge');
   if (badge) {
@@ -107,7 +121,7 @@
       return '<a class="ep-card" href="/watch/' + e.id + '/"><div class="ep-thumb"><img src="https://i.ytimg.com/vi/' + e.id + '/mqdefault.jpg" alt="' + esc(e.title) + '" loading="lazy" width="320" height="180" />' +
         '<span class="ep-dur">' + esc(e.dur) + '</span><span class="ep-play" aria-hidden="true"></span></div>' +
         '<div class="ep-card-body"><h3 class="ep-card-title">' + esc(e.title) + '</h3><div class="ep-meta">' + esc(e.date) +
-        (e.live ? '<span class="ep-live-tag">Live</span>' : '') + '</div></div></a>';
+        (e.live ? '<span class="ep-live-tag">Live</span>' : '') + (e.audio ? '<span class="ep-audio-tag">Audio</span>' : '') + '</div></div></a>';
     };
     // Lowercase and drop accents so "pokemon" finds "Pokémon"
     var fold = function (t) { return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
