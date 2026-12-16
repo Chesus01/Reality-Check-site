@@ -627,7 +627,9 @@ def render_watch(episodes, shorts, interviews, archive_ids):
         "tags": e.get("tags", []), "live": e.get("live_stream", False), "audio": e["id"] in AUDIO,
     } for e in episodes]
     counts = {name: sum(1 for e in episodes if name in e.get("tags", [])) for name, _ in TOPICS}
-    chips = '<button type="button" class="chip active" data-topic="">All</button>' + "".join(
+    chips = '<button type="button" class="chip active" data-topic="">All</button>' + (
+        f'<button type="button" class="chip chip-audio" data-topic="__audio">Audio episodes ({sum(1 for e in episodes if e["id"] in AUDIO)})</button>'
+        if any(e["id"] in AUDIO for e in episodes) else "") + "".join(
         f'<button type="button" class="chip" data-topic="{esc(name)}">{esc(name)}</button>' for name, _ in TOPICS if counts[name]
     )
     text = fill(text, "featured", featured)
@@ -638,7 +640,7 @@ def render_watch(episodes, shorts, interviews, archive_ids):
     text = fill(text, "interviews", "".join(interview_card(i, archive_ids) for i in interviews[:9]))
     text = fill(text, "shorts", "".join(short_card(s) for s in shorts) or '<p class="muted-note">New Shorts land here soon.</p>')
     text = fill(text, "count", str(len(episodes)))
-    text = fill(text, "listen", show_listen_band(len(AUDIO)))
+    text = fill(text, "listen", listen_section(audio_archive()))
     return write_if_changed(path, text)
 
 
@@ -648,7 +650,8 @@ def render_home(episodes):
     if len(episodes) < 3 or "<!-- BUILD:home-latest -->" not in text:
         return False  # keep the last good list already in the page
     text = fill(text, "home-latest", "".join(ep_card(e) for e in episodes[:3]))
-    text = fill(text, "home-listen", show_links_html("listen-links home-listen-links"))
+    text = fill(text, "home-podcast", listen_section(audio_archive(), rows=3))
+    text = fill(text, "hero-listen", hero_listen_links())
     return write_if_changed(path, text)
 
 
@@ -916,34 +919,90 @@ def podcast_by_video():
     return {e["video_id"]: e for e in doc.get("episodes", {}).values()}
 
 
-def show_links_html(cls="listen-links"):
+LINK_HOSTS = {"spotify": "open.spotify.com", "apple": "podcasts.apple.com"}
+LISTEN_ICONS = {
+    "spotify": '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zm4.8 15.1a.65.65 0 0 1-.9.2c-2.5-1.5-5.6-1.9-9.3-1a.65.65 0 1 1-.3-1.3c4-.9 7.5-.5 10.3 1.2.3.2.4.6.2.9zm1.3-2.9a.8.8 0 0 1-1.1.3c-2.8-1.8-7.2-2.3-10.6-1.2a.8.8 0 1 1-.5-1.6c3.9-1.2 8.7-.6 11.9 1.4.4.2.5.7.3 1.1zm.1-3c-3.4-2-8.9-2.2-12.1-1.2a1 1 0 1 1-.6-1.9c3.7-1.1 9.8-.9 13.7 1.4a1 1 0 0 1-1 1.7z"/></svg>',
+    "apple": '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-2.6 13.5l.2-1.4A5.6 5.6 0 1 1 14.4 14l.2 1.4A7 7 0 0 0 12 2zm0 3.2a3.8 3.8 0 0 0-1.9 7.1l.2-1.5a2.4 2.4 0 1 1 3.4 0l.2 1.5A3.8 3.8 0 0 0 12 5.2zm0 4.6a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2zm0 4c-1 0-1.7.6-1.6 1.6l.5 5.2c.1.6.5 1.1 1.1 1.1s1-.5 1.1-1.1l.5-5.2c.1-1-.6-1.6-1.6-1.6z"/></svg>',
+    "rss": '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3a16 16 0 0 1 16 16h-3A13 13 0 0 0 5 6zm0 6a10 10 0 0 1 10 10h-3a7 7 0 0 0-7-7zm2 7a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg>',
+}
+
+
+def link_url(key, guid=None):
+    """Episode link when configured and valid, else the show link. Empty if the platform is switched off."""
     cfg = podcast_config()
-    icons = {
-        "spotify": '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zm4.8 15.1a.65.65 0 0 1-.9.2c-2.5-1.5-5.6-1.9-9.3-1a.65.65 0 1 1-.3-1.3c4-.9 7.5-.5 10.3 1.2.3.2.4.6.2.9zm1.3-2.9a.8.8 0 0 1-1.1.3c-2.8-1.8-7.2-2.3-10.6-1.2a.8.8 0 1 1-.5-1.6c3.9-1.2 8.7-.6 11.9 1.4.4.2.5.7.3 1.1zm.1-3c-3.4-2-8.9-2.2-12.1-1.2a1 1 0 1 1-.6-1.9c3.7-1.1 9.8-.9 13.7 1.4a1 1 0 0 1-1 1.7z"/></svg>',
-        "apple": '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-2.6 13.5l.2-1.4A5.6 5.6 0 1 1 14.4 14l.2 1.4A7 7 0 0 0 12 2zm0 3.2a3.8 3.8 0 0 0-1.9 7.1l.2-1.5a2.4 2.4 0 1 1 3.4 0l.2 1.5A3.8 3.8 0 0 0 12 5.2zm0 4.6a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2zm0 4c-1 0-1.7.6-1.6 1.6l.5 5.2c.1.6.5 1.1 1.1 1.1s1-.5 1.1-1.1l.5-5.2c.1-1-.6-1.6-1.6-1.6z"/></svg>',
-        "rss": '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3a16 16 0 0 1 16 16h-3A13 13 0 0 0 5 6zm0 6a10 10 0 0 1 10 10h-3a7 7 0 0 0-7-7zm2 7a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg>',
-    }
+    link = (cfg.get("links") or {}).get(key) or {}
+    if not link.get("enabled"):
+        return ""
+    if guid and key in LINK_HOSTS:
+        ep = ((cfg.get("episode_links") or {}).get(guid) or {}).get(key, "")
+        u = urllib.parse.urlsplit(ep) if ep else None
+        if u and u.scheme == "https" and u.hostname == LINK_HOSTS[key]:
+            return ep
+    url = link.get("url", "")
+    return url if url.startswith("https://") else ""
+
+
+def show_links_html(cls="listen-links", guid=None, prefix=""):
+    cfg = podcast_config()
     links = []
-    for key in ("spotify", "apple", "rss"):
-        link = (cfg.get("links") or {}).get(key) or {}
-        url = link.get("url", "")
-        if link.get("enabled") and url.startswith("https://"):
-            links.append(f'<a class="listen-link listen-{key}" href="{esc(url)}" target="_blank" rel="noopener">{icons[key]}{esc(link.get("label", key))}</a>')
+    for key in ("apple", "spotify", "rss"):
+        url = link_url(key, guid)
+        if not url:
+            continue
+        label = (cfg.get("links") or {}).get(key, {}).get("label", key)
+        text = f"{prefix}{label}" if key != "rss" else ("RSS feed" if prefix else label)
+        links.append(f'<a class="listen-link listen-{key}" href="{esc(url)}" target="_blank" rel="noopener">{LISTEN_ICONS[key]}{esc(text)}</a>')
+    if link_url("rss"):
+        links.append(f'<button type="button" class="listen-link listen-copy share-btn" data-url="{esc(link_url("rss"))}" data-toast="RSS link copied">Copy RSS link</button>')
     return f'<div class="{cls}">{"".join(links)}</div>' if links else ""
 
 
-def show_listen_band(audio_count):
+def audio_eps(all_eps):
+    """Archive episodes that have approved audio, newest first."""
+    return [e for e in all_eps if e["id"] in AUDIO]
+
+
+def audio_row(ep):
+    pod = AUDIO[ep["id"]]
+    meta = []
+    if pod.get("duration_seconds"):
+        meta.append(esc(dur_text(pod["duration_seconds"])))
+    if pod.get("published"):
+        meta.append(nice_date(pod["published"]))
+    if pod.get("explicit") is True:
+        meta.append('<span class="audio-flag">Explicit</span>')
+    return (
+        f'<article class="audio-row"><a class="audio-row-thumb" href="/watch/{ep["id"]}/"><img src="{card_thumb(ep["id"])}" alt="" loading="lazy" width="320" height="180" />'
+        f'<span class="ep-play" aria-hidden="true"></span></a>'
+        f'<div class="audio-row-body"><h3><a href="/watch/{ep["id"]}/">{esc(ep["title"])}</a></h3>'
+        f'<div class="ep-audio-meta">{" &middot; ".join(meta)}</div></div>'
+        f'<audio class="ep-audio-player" controls preload="none" src="{esc(pod["audio_url"])}" aria-label="Listen: {esc(ep["title"])}"></audio>'
+        f'<div class="audio-row-links"><a href="/watch/{ep["id"]}/">Watch the video</a>'
+        + "".join(f'<a href="{esc(link_url(k, pod["guid"]))}" target="_blank" rel="noopener">{lbl}</a>'
+                  for k, lbl in (("apple", "Apple Podcasts"), ("spotify", "Spotify")) if link_url(k, pod["guid"]))
+        + '</div></article>'
+    )
+
+
+def listen_section(all_eps, heading_tag="h2", rows=6):
     cfg = podcast_config()
     links = show_links_html()
     if not links:
         return ""
-    count = (f'<span class="listen-count">{audio_count} episode{"s" if audio_count != 1 else ""} ready to play on this site</span>'
-             if audio_count else "")
+    cover = cfg.get("cover", "")
+    eps = audio_eps(all_eps)
+    count = (f'<span class="listen-count">{len(eps)} episode{"s" if len(eps) != 1 else ""} ready to play right here, no account needed</span>'
+             if eps else "")
+    rows_html = "".join(audio_row(e) for e in eps[:rows])
+    more = (f'<div class="center-row"><a class="btn btn-outline" href="/watch/?topic=__audio#library">All {len(eps)} audio episodes</a></div>'
+            if len(eps) > rows else "")
     return (
-        '<div class="listen-band"><div class="listen-band-text">'
-        '<p class="section-label">Listen</p>'
-        f'<h2>Take Reality Check <span class="orange">anywhere.</span></h2>'
-        f'<p>{esc(cfg.get("bio", ""))}</p>{count}</div>{links}</div>'
+        '<div class="listen-band">'
+        + (f'<img class="listen-cover" src="{esc(cover)}" alt="Reality Check podcast cover" width="200" height="200" loading="lazy" />' if cover else "")
+        + '<div class="listen-band-text"><p class="section-label">Podcast</p>'
+        f'<{heading_tag}>Listen to <span class="orange">Reality Check.</span></{heading_tag}>'
+        f'<p>{esc(cfg.get("bio", ""))}</p>{count}{links}</div></div>'
+        + (f'<div class="audio-rows">{rows_html}</div>{more}' if rows_html else "")
     )
 
 
@@ -966,15 +1025,31 @@ def audio_block(pod, heading="Listen to this episode"):
             f'<span class="ch-time">{esc(dur_clock(c["t"]))}</span><span class="ch-label">{esc(c["label"])}</span></button></li>'
             for c in pod["chapters"]
         )
-        chapters = f'<details class="audio-chapters"><summary>Chapters</summary><ol>{items}</ol></details>'
+        chapters = f'<details class="audio-chapters" open><summary>Chapters</summary><ol>{items}</ol></details>'
     return (
-        f'<div class="ep-audio" data-guid="{esc(pod["guid"])}">'
+        f'<div class="ep-audio" id="listen" data-guid="{esc(pod["guid"])}">'
         f'<div class="ep-audio-head"><span class="ep-audio-icon" aria-hidden="true"></span><div><strong>{esc(heading)}</strong>'
         f'<div class="ep-audio-meta">{" &middot; ".join(meta)}</div></div></div>'
         f'<audio class="ep-audio-player" controls preload="none" src="{esc(pod["audio_url"])}" aria-label="Audio: {esc(pod.get("title") or "Reality Check episode")}">'
         f'<a href="{esc(pod["audio_url"])}">Download the audio</a></audio>'
-        f'{chapters}{show_links_html("listen-links small")}</div>'
+        f'{chapters}{show_links_html("listen-links small", guid=pod["guid"], prefix="Listen on ")}</div>'
     )
+
+
+ARCHIVE_SORTED = []  # all archive episodes newest first, filled in render()
+
+
+def audio_archive():
+    return ARCHIVE_SORTED
+
+
+def hero_listen_links():
+    out = ""
+    for key, label in (("apple", "Apple Podcasts"), ("spotify", "Spotify")):
+        url = link_url(key)
+        if url:
+            out += f'<a href="{esc(url)}" target="_blank" rel="noopener">{LISTEN_ICONS[key]}{label}</a>'
+    return out
 
 
 def dur_clock(sec):
@@ -1031,6 +1106,7 @@ def render():
         print("No episode data yet; nothing to render")
         return
     all_eps = sorted(archive.values(), key=lambda e: e.get("published", ""), reverse=True)
+    ARCHIVE_SORTED[:] = all_eps
     pages = 0
     for ep in all_eps:
         if write_if_changed(ROOT / "watch" / ep["id"] / "index.html", episode_page(ep, all_eps)):

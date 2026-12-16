@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Copy of the live feed fetched 2026-12-16 from https://reality-check-with-chesus.chesus02.chatgpt.site/feed.xml
+     Only change: the owner email is replaced with a placeholder so it never sits in this repo. -->
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Reality Check with Chesus</title>
+    <description>Chesus and the Reality Check crew talk crypto markets, NFTs, and gaming with the people behind the projects. Recorded live on weekdays. Question. Think. Verify.</description>
+    <language>en-US</language>
+    <link>https://www.youtube.com/@RealityCheckWeb3</link>
+    <atom:link href="https://reality-check-with-chesus.chesus02.chatgpt.site/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Chesus</itunes:author>
+    <itunes:category text="Technology" />
+    <itunes:image href="https://reality-check-with-chesus.chesus02.chatgpt.site/cover.jpg" />
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>true</itunes:explicit>
+    <podcast:guid>f0a15a8d-fb6d-50e9-a3f2-beadbe44d1c7</podcast:guid>
+    <itunes:owner>
+      <itunes:name>Chesus</itunes:name>
+      <itunes:email>owner-verification@example.invalid</itunes:email>
+    </itunes:owner>
+    <item>
+      <title>NFTs, Memecoins and Today’s Breaking Crypto News | Reality Check</title>
+      <description>Live NFT and memecoin talk with the Reality Check crew, plus the breaking news hitting crypto today.
+Plus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.
+
+Today's partners: The CardWall</description>
+      <guid isPermaLink="false">urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4</guid>
+      <pubDate>Tue, 03 Nov 2026 16:00:37 +0000</pubDate>
+      <enclosure url="https://reality-check-with-chesus.chesus02.chatgpt.site/media/6Z-ZmmsmE3M.mp3" length="94228992" type="audio/mpeg" />
+      <itunes:duration>5889</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>BOOKS and Robinhood Chain Talk | Reality Check</title>
+      <description>BOOKS and the latest Robinhood Chain talk, live with the Reality Check crew.
+Plus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.
+
+Today's partners: The CardWall</description>
+      <guid isPermaLink="false">urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d</guid>
+      <pubDate>Thu, 29 Oct 2026 15:00:34 +0000</pubDate>
+      <enclosure url="https://reality-check-with-chesus.chesus02.chatgpt.site/media/wxCVc4orEyY.mp3" length="89992320" type="audio/mpeg" />
+      <itunes:duration>5624</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>

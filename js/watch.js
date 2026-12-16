@@ -39,8 +39,8 @@
     var share = e.target.closest('.share-btn');
     if (share) {
       var url = share.dataset.url;
-      var done = function () { toast('Link copied'); };
-      if (navigator.share && /Mobi|Android|iPhone/i.test(navigator.userAgent)) {
+      var done = function () { toast(share.dataset.toast || 'Link copied'); };
+      if (!share.dataset.toast && navigator.share && /Mobi|Android|iPhone/i.test(navigator.userAgent)) {
         navigator.share({ title: document.title, url: url }).catch(function () {});
       } else if (navigator.clipboard) {
         navigator.clipboard.writeText(url).then(done, function () { window.prompt('Copy this link', url); });
@@ -129,7 +129,8 @@
     var filtered = function () {
       var words = fold(state.q).split(/\s+/).filter(Boolean);
       var list = eps.filter(function (e) {
-        if (state.topic && (e.tags || []).indexOf(state.topic) === -1) return false;
+        if (state.topic === '__audio') { if (!e.audio) return false; }
+        else if (state.topic && (e.tags || []).indexOf(state.topic) === -1) return false;
         var hay = e._hay;
         return words.every(function (w) { return hay.indexOf(w) !== -1; });
       });

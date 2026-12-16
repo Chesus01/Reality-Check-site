@@ -1,15 +1,39 @@
 {
-  "_note": "Show level podcast settings. Edit links or flip enabled here; the site picks it up on the next refresh.",
-  "feed_url": "https://reality-check-with-chesus.chesus01.chatgpt.site/feed.xml",
+  "_note": "Show level podcast settings: the one place for feed, origins and listen links. Flip enabled or add episode links here; the site picks it up on the next scheduled refresh.",
+  "feed_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/feed.xml",
   "approved_origins": [
-    "https://reality-check-with-chesus.chesus01.chatgpt.site"
+    "https://reality-check-with-chesus.chesus02.chatgpt.site"
   ],
   "podcast_guid": "f0a15a8d-fb6d-50e9-a3f2-beadbe44d1c7",
   "show_title": "Reality Check with Chesus",
   "bio": "Chesus and the Reality Check crew talk crypto markets, NFTs, and gaming with the people behind the projects. Recorded live on weekdays. Question. Think. Verify.",
   "links": {
-    "spotify": { "enabled": true, "label": "Spotify", "url": "https://open.spotify.com/show/6uKEvhJqYL16MQjRus6Ssp" },
-    "apple": { "enabled": true, "label": "Apple Podcasts", "url": "https://podcasts.apple.com/us/podcast/reality-check-with-chesus/id6848152798" },
-    "rss": { "enabled": true, "label": "RSS", "url": "https://reality-check-with-chesus.chesus01.chatgpt.site/feed.xml" }
+    "spotify": {
+      "enabled": true,
+      "label": "Spotify",
+      "url": "https://open.spotify.com/show/6uKEvhJqYL16MQjRus6Ssp"
+    },
+    "apple": {
+      "enabled": true,
+      "label": "Apple Podcasts",
+      "url": "https://podcasts.apple.com/us/podcast/reality-check-with-chesus/id6848152798"
+    },
+    "rss": {
+      "enabled": true,
+      "label": "RSS",
+      "url": "https://reality-check-with-chesus.chesus02.chatgpt.site/feed.xml"
+    }
+  },
+  "cover": "/assets/podcast-cover.jpg",
+  "episode_links": {
+    "_note": "Keyed by the permanent item GUID. Leave a link out and the show link is used instead.",
+    "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4": {
+      "spotify": "https://open.spotify.com/episode/2IHtFoNB8GYL7M4Tn5crOr",
+      "apple": "https://podcasts.apple.com/us/podcast/nfts-memecoins-and-todays-breaking-crypto-news/id6848152798?i=1000807845923"
+    },
+    "urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d": {
+      "spotify": "https://open.spotify.com/episode/1BwDnRMhJgjozSieKcCY9Q",
+      "apple": "https://podcasts.apple.com/us/podcast/books-and-robinhood-chain-talk-reality-check/id6848152798?i=1000807845922"
+    }
   }
 }

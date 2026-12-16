@@ -53,7 +53,7 @@ def load_module(site):
     return build_site
 
 
-pilot = FIX / "pilot-feed.xml"
+pilot = FIX / "live-feed-2026-12-16.xml"
 site = copy_repo()
 
 # 1. Pilot import maps both episodes by enclosure file name and GUID
@@ -68,6 +68,11 @@ check("player is native, no autoplay, preload none",
       '<audio class="ep-audio-player" controls preload="none"' in p1 and "autoplay" not in p1.split('<audio', 1)[1].split('>', 1)[0])
 check("duration, original date and explicit flag shown", "1h 38m" in p1 and "Released Nov 3, 2026" in p1 and ">Explicit<" in p1)
 check("Watch on YouTube kept", "Watch on YouTube" in p1)
+check("episode Spotify and Apple links used on the page",
+      "https://open.spotify.com/episode/2IHtFoNB8GYL7M4Tn5crOr" in p1 and "id6848152798?i=1000807845923" in p1)
+check("episode description still on the page", "About this episode" in p1)
+check("no chesus01 left in built pages", all("chesus01" not in (site / f).read_text() for f in
+      ["index.html", "watch/index.html", "watch/6Z-ZmmsmE3M/index.html", "watch/wxCVc4orEyY/index.html", "data/podcast.json"]))
 check("owner verification email never published",
       all("owner-verification@example.invalid" not in (site / f).read_text() for f in
           ["data/podcast.json", "index.html", "watch/index.html", "watch/6Z-ZmmsmE3M/index.html"]))
@@ -93,12 +98,32 @@ empty.write_text('<?xml version="1.0"?><rss version="2.0"><channel><title>x</tit
 build(site, empty)
 check("feed with zero approved items does not wipe listings", snapshot(site) == before)
 
+# 3b. A new release appears with no page edits, and an item pulled from the feed loses its player
+newfeed = site.parent / "new-release.xml"
+newfeed.write_text(pilot.read_text().replace("  </channel>",
+    '    <item><title>Kash live</title><guid isPermaLink="false">urn:uuid:test-new-release</guid>'
+    '<pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>'
+    '<enclosure url="https://reality-check-with-chesus.chesus02.chatgpt.site/media/7mr5FJ33MYU.mp3" length="1" type="audio/mpeg"/>'
+    '<itunes:duration>01:53:10</itunes:duration></item>\n  </channel>'))
+build(site, newfeed)
+np_ = (site / "watch/7mr5FJ33MYU/index.html").read_text()
+check("new release shows on its existing page automatically", "<audio" in np_ and "1h 53m" in np_)
+check("HH:MM:SS durations read", "1h 53m" in np_)
+check("no new page created for the release", not (site / "watch/urn").exists())
+build(site, pilot)
+check("item removed from the feed loses its player", "<audio" not in (site / "watch/7mr5FJ33MYU/index.html").read_text())
+old = site.parent / "old-host.xml"
+old.write_text(pilot.read_text().replace("chesus02", "chesus01"))
+before2 = snapshot(site)
+build(site, old)
+check("old chesus01 host is not an approved origin", snapshot(site) == before2)
+
 # 4. Hostile and edge case feeds, straight against the parser
 bs = load_module(site)
 cfg = bs.podcast_config()
 archive = set(json.loads((site / "data/episode-archive.json").read_text())["episodes"])
 prev = json.loads((site / "data/podcast.json").read_text())
-O = "https://reality-check-with-chesus.chesus01.chatgpt.site"
+O = "https://reality-check-with-chesus.chesus02.chatgpt.site"
 
 
 def feed(items, extra=""):
@@ -120,14 +145,15 @@ except ValueError as e:
     check("external entity feed refused", "DOCTYPE" in str(e))
 
 eps, hist, skipped = bs.parse_feed(feed(
-    item("g-ok", f"{O}/media/7mr5FJ33MYU.mp3", title="&lt;script&gt;alert(1)&lt;/script&gt;") +
-    item("g-case", f"{O}/media/7MR5FJ33MYU.mp3") +
+    item("g-ok", f"{O}/media/P14ZronBNpg.mp3", title="&lt;script&gt;alert(1)&lt;/script&gt;") +
+    item("g-case", f"{O}/media/p14ZronBNpg.mp3") +
     item("g-title", f"{O}/media/kash-live.mp3", title="Reality Check: Can a Post Become a Market? Live with Kash") +
     item("g-origin", "https://evil.example/media/BGHBmraabzc.mp3") +
-    item("g-http", "http://reality-check-with-chesus.chesus01.chatgpt.site/media/BGHBmraabzc.mp3") +
+    item("g-http", "http://reality-check-with-chesus.chesus02.chatgpt.site/media/BGHBmraabzc.mp3") +
     item("urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4", f"{O}/media/BGHBmraabzc.mp3") +
     item("g-dupe", f"{O}/media/6Z-ZmmsmE3M.mp3")), cfg, archive, prev)
-check("exact id match accepted", "g-ok" in eps and eps["g-ok"]["video_id"] == "7mr5FJ33MYU")
+check("exact id match accepted", "g-ok" in eps and eps["g-ok"]["video_id"] == "P14ZronBNpg")
+check("a released GUID stays pinned even after leaving the feed", "urn:uuid:test-new-release" in hist)
 check("case sensitive: wrong case refused", "g-case" not in eps)
 check("never matched on a similar title", "g-title" not in eps)
 check("unapproved origin refused", "g-origin" not in eps)
