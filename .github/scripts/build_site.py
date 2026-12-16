@@ -650,7 +650,7 @@ def render_home(episodes):
     if len(episodes) < 3 or "<!-- BUILD:home-latest -->" not in text:
         return False  # keep the last good list already in the page
     text = fill(text, "home-latest", "".join(ep_card(e) for e in episodes[:3]))
-    text = fill(text, "home-podcast", listen_section(audio_archive(), rows=3))
+    text = fill(text, "home-podcast", listen_section(audio_archive(), rows=3, portrait=True))
     text = fill(text, "hero-listen", hero_listen_links())
     return write_if_changed(path, text)
 
@@ -957,6 +957,13 @@ def show_links_html(cls="listen-links", guid=None, prefix=""):
     return f'<div class="{cls}">{"".join(links)}</div>' if links else ""
 
 
+def player_cover():
+    src = podcast_config().get("cover_small") or podcast_config().get("cover")
+    if not src:
+        return '<span class="ep-audio-icon" aria-hidden="true"></span>'
+    return f'<img class="ep-audio-cover" src="{esc(src)}" alt="" width="64" height="64" loading="lazy" decoding="async" />'
+
+
 def audio_eps(all_eps):
     """Archive episodes that have approved audio, newest first."""
     return [e for e in all_eps if e["id"] in AUDIO]
@@ -984,7 +991,7 @@ def audio_row(ep):
     )
 
 
-def listen_section(all_eps, heading_tag="h2", rows=6):
+def listen_section(all_eps, heading_tag="h2", rows=6, portrait=False):
     cfg = podcast_config()
     links = show_links_html()
     if not links:
@@ -996,9 +1003,19 @@ def listen_section(all_eps, heading_tag="h2", rows=6):
     rows_html = "".join(audio_row(e) for e in eps[:rows])
     more = (f'<div class="center-row"><a class="btn btn-outline" href="/watch/?topic=__audio#library">All {len(eps)} audio episodes</a></div>'
             if len(eps) > rows else "")
+    alt = "Reality Check with Chesus podcast cover"
+    tall = cfg.get("portrait", "") if portrait else ""
+    if tall and cover:
+        art = (f'<div class="listen-art is-portrait">'
+               f'<img class="listen-cover listen-portrait" src="{esc(tall)}" alt="{alt}" width="840" height="1120" loading="lazy" decoding="async" />'
+               f'<img class="listen-cover listen-square" src="{esc(cover)}" alt="{alt}" width="960" height="960" loading="lazy" decoding="async" /></div>')
+    elif cover:
+        art = f'<div class="listen-art"><img class="listen-cover" src="{esc(cover)}" alt="{alt}" width="960" height="960" loading="lazy" decoding="async" /></div>'
+    else:
+        art = ""
     return (
-        '<div class="listen-band">'
-        + (f'<img class="listen-cover" src="{esc(cover)}" alt="Reality Check podcast cover" width="200" height="200" loading="lazy" />' if cover else "")
+        f'<div class="listen-band{" has-portrait" if tall else ""}">'
+        + art
         + '<div class="listen-band-text"><p class="section-label">Podcast</p>'
         f'<{heading_tag}>Listen to <span class="orange">Reality Check.</span></{heading_tag}>'
         f'<p>{esc(cfg.get("bio", ""))}</p>{count}{links}</div></div>'
@@ -1028,7 +1045,7 @@ def audio_block(pod, heading="Listen to this episode"):
         chapters = f'<details class="audio-chapters" open><summary>Chapters</summary><ol>{items}</ol></details>'
     return (
         f'<div class="ep-audio" id="listen" data-guid="{esc(pod["guid"])}">'
-        f'<div class="ep-audio-head"><span class="ep-audio-icon" aria-hidden="true"></span><div><strong>{esc(heading)}</strong>'
+        f'<div class="ep-audio-head">{player_cover()}<div><strong>{esc(heading)}</strong>'
         f'<div class="ep-audio-meta">{" &middot; ".join(meta)}</div></div></div>'
         f'<audio class="ep-audio-player" controls preload="none" src="{esc(pod["audio_url"])}" aria-label="Audio: {esc(pod.get("title") or "Reality Check episode")}">'
         f'<a href="{esc(pod["audio_url"])}">Download the audio</a></audio>'

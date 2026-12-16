@@ -241,3 +241,21 @@
   .audio-row { grid-template-columns:1fr; }
   .ep-audio { padding:14px; }
 }
+
+/* Podcast artwork (Orange Starburst) */
+.listen-art { flex-shrink:0; display:block; line-height:0; }
+.listen-art .listen-cover { display:block; width:220px; height:220px; object-fit:contain; background:#000; }
+.listen-band.has-portrait { align-items:stretch; }
+.listen-art.is-portrait .listen-portrait { width:240px; height:320px; }
+.listen-art.is-portrait .listen-square { display:none; }
+.listen-band.has-portrait .listen-band-text { justify-content:center; }
+.ep-audio-cover { width:64px; height:64px; border-radius:10px; flex-shrink:0; object-fit:cover; box-shadow:0 0 0 1px rgba(249,115,22,0.4), 0 6px 20px rgba(249,115,22,0.18); }
+@media (max-width:900px) {
+  .listen-art.is-portrait .listen-portrait { display:none; }
+  .listen-art.is-portrait .listen-square { display:block; }
+}
+@media (max-width:700px) {
+  .listen-art { align-self:center; width:min(100%, 300px); }
+  .listen-art .listen-cover, .listen-art.is-portrait .listen-square { width:100%; height:auto; aspect-ratio:1/1; }
+  .ep-audio-cover { width:56px; height:56px; }
+}
