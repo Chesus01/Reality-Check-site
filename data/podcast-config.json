@@ -1,0 +1,21 @@
+{
+  "_note": "Podcast settings for the site refresh. Show links appear only when enabled and the URL is the verified public listing. Leave Apple disabled until the verified public Apple show URL is known.",
+  "feed_url": "https://reality-check-with-chesus.chesus01.chatgpt.site/feed.xml",
+  "allowed_origins": [
+    "https://reality-check-with-chesus.chesus01.chatgpt.site"
+  ],
+  "show_links": {
+    "spotify": {
+      "enabled": true,
+      "url": "https://open.spotify.com/show/6uKEvhJqYL16MQjRus6Ssp",
+      "verified": "2026-12-16: page shows Reality Check with Chesus by Chesus with both pilot episodes"
+    },
+    "apple": {
+      "enabled": false,
+      "url": ""
+    },
+    "rss": {
+      "enabled": true
+    }
+  }
+}

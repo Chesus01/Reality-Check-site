@@ -189,3 +189,34 @@
 .ep-shorts-links a { display:inline-flex; align-items:center; gap:7px; padding:8px 14px; border-radius:999px; border:1px solid var(--border); background:rgba(8,8,8,0.6); color:var(--text); font-size:13px; font-weight:600; text-decoration:none; transition:border-color .2s, color .2s; }
 .ep-shorts-links a svg { width:15px; height:15px; }
 .ep-shorts-links a:hover { border-color:var(--orange); color:var(--orange); }
+
+/* ── Podcast: Listen band, audio player, audio chapters ── */
+.ep-audio-tag { font-size:10px; font-weight:700; letter-spacing:.5px; text-transform:uppercase; color:#0b0b0b; background:var(--orange); border-radius:5px; padding:1px 6px; }
+.listen-band { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-top:28px; padding:18px 20px; border:1px solid rgba(249,115,22,0.35); border-radius:14px; background:linear-gradient(90deg, rgba(249,115,22,0.12), rgba(249,115,22,0.02)); }
+.listen-text { display:flex; flex-direction:column; gap:3px; max-width:560px; }
+.listen-text strong { font-size:16px; color:var(--text); }
+.listen-text span { font-size:13px; color:var(--muted); }
+.listen-links { display:flex; gap:8px; flex-wrap:wrap; }
+.listen-links a { display:inline-flex; align-items:center; gap:7px; padding:9px 15px; border-radius:999px; border:1px solid var(--border); background:rgba(8,8,8,0.6); color:var(--text); font-size:13px; font-weight:600; text-decoration:none; transition:border-color .2s, color .2s; }
+.listen-links a svg { width:16px; height:16px; }
+.listen-links a:hover, .listen-links a:focus-visible { border-color:var(--orange); color:var(--orange); }
+.listen-links a[data-listen="spotify"] svg { color:#1ed760; }
+.listen-links-sm { margin-top:14px; }
+.listen-links-sm a { padding:6px 12px; font-size:12px; }
+
+.ep-listen { margin-top:22px; padding:18px 20px; border:1px solid var(--border); border-radius:14px; background:var(--bg2); }
+.ep-listen-head { display:flex; align-items:baseline; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; margin-bottom:12px; }
+.ep-listen-head h2 { font-size:17px; margin:0; }
+.ep-listen-meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; font-size:13px; color:var(--muted); }
+.explicit-tag { font-size:10px; font-weight:700; letter-spacing:.5px; text-transform:uppercase; color:var(--text); border:1px solid rgba(255,255,255,0.35); border-radius:4px; padding:1px 6px; }
+.explicit-tag.clean { color:var(--muted); border-color:var(--border); }
+.ep-audio { display:block; width:100%; height:48px; border-radius:10px; color-scheme:dark; }
+.audio-chapters-h { font-size:13px; font-weight:700; letter-spacing:.5px; text-transform:uppercase; color:var(--muted); margin:16px 0 6px; }
+.audio-chapters { list-style:none; display:flex; flex-direction:column; gap:4px; max-height:260px; overflow:auto; padding:0 4px 0 0; margin:0; }
+.audio-chapter { width:100%; display:flex; gap:12px; align-items:baseline; text-align:left; background:transparent; border:1px solid transparent; border-radius:8px; padding:7px 10px; color:var(--text); font:inherit; font-size:13.5px; cursor:pointer; }
+.audio-chapter:hover, .audio-chapter.active, .audio-chapter:focus-visible { background:var(--bg3); border-color:rgba(249,115,22,0.3); }
+.audio-chapter .ch-time { font-family:'Space Mono', monospace; color:var(--orange); font-size:12.5px; flex-shrink:0; }
+@media (max-width:600px) {
+  .listen-band, .ep-listen { padding:14px; }
+  .listen-links a { padding:8px 12px; }
+}

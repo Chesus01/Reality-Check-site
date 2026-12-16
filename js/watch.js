@@ -35,6 +35,20 @@
       return;
     }
 
+    // Audio chapters seek the episode's audio player (podcast feed times only)
+    var ac = e.target.closest('.audio-chapter');
+    if (ac) {
+      var audio = (ac.closest('.ep-listen') || document).querySelector('audio.ep-audio');
+      var at = parseInt(ac.dataset.at, 10) || 0;
+      if (audio) {
+        if (audio.readyState >= 1) { audio.currentTime = at; }
+        else { audio.addEventListener('loadedmetadata', function () { audio.currentTime = at; }, { once: true }); }
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () {});
+      }
+      return;
+    }
+
     // Share: copy link
     var share = e.target.closest('.share-btn');
     if (share) {
@@ -58,6 +72,18 @@
     clearTimeout(t._h);
     t._h = setTimeout(function () { t.classList.remove('show'); }, 1800);
   }
+
+  // Highlight the audio chapter that is playing
+  document.querySelectorAll('.ep-listen').forEach(function (box) {
+    var audio = box.querySelector('audio.ep-audio');
+    var rows = Array.prototype.slice.call(box.querySelectorAll('.audio-chapter'));
+    if (!audio || !rows.length) return;
+    audio.addEventListener('timeupdate', function () {
+      var t = audio.currentTime, cur = null;
+      rows.forEach(function (r) { if (t >= (parseInt(r.dataset.at, 10) || 0)) cur = r; });
+      rows.forEach(function (r) { var on = r === cur; r.classList.toggle('active', on); if (on) r.setAttribute('aria-current', 'true'); else r.removeAttribute('aria-current'); });
+    });
+  });
 
   // ── Live badge: Monday to Friday, 11:00 AM to 12:30 PM Eastern ──
   var badge = document.getElementById('live-badge');
@@ -107,7 +133,7 @@
       return '<a class="ep-card" href="/watch/' + e.id + '/"><div class="ep-thumb"><img src="https://i.ytimg.com/vi/' + e.id + '/mqdefault.jpg" alt="' + esc(e.title) + '" loading="lazy" width="320" height="180" />' +
         '<span class="ep-dur">' + esc(e.dur) + '</span><span class="ep-play" aria-hidden="true"></span></div>' +
         '<div class="ep-card-body"><h3 class="ep-card-title">' + esc(e.title) + '</h3><div class="ep-meta">' + esc(e.date) +
-        (e.live ? '<span class="ep-live-tag">Live</span>' : '') + '</div></div></a>';
+        (e.live ? '<span class="ep-live-tag">Live</span>' : '') + (e.audio ? '<span class="ep-audio-tag">Audio</span>' : '') + '</div></div></a>';
     };
     // Lowercase and drop accents so "pokemon" finds "Pokémon"
     var fold = function (t) { return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };

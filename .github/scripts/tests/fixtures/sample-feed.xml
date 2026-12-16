@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TEST FIXTURE ONLY. Built from the Dec 16 2026 handoff (GUIDs, enclosure URLs, byte lengths)
+     and the Spotify listing (dates, durations, explicit). It is not the live feed. -->
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Reality Check with Chesus</title>
+    <podcast:guid>f0a15a8d-fb6d-50e9-a3f2-beadbe44d1c7</podcast:guid>
+    <itunes:owner><itunes:name>Chesus</itunes:name><itunes:email>owner@example.invalid</itunes:email></itunes:owner>
+    <item>
+      <title>NFTs, Memecoins and Today&#8217;s Breaking Crypto News | Reality Check &lt;script&gt;alert(1)&lt;/script&gt;</title>
+      <guid isPermaLink="false">urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4</guid>
+      <pubDate>Tue, 03 Nov 2026 16:00:37 GMT</pubDate>
+      <enclosure url="https://reality-check-with-chesus.chesus01.chatgpt.site/media/6Z-ZmmsmE3M.mp3" length="94228992" type="audio/mpeg"/>
+      <itunes:duration>01:38:08</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+    </item>
+    <item>
+      <title>BOOKS and Robinhood Chain Talk | Reality Check</title>
+      <guid isPermaLink="false">urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d</guid>
+      <pubDate>Thu, 29 Oct 2026 15:00:34 GMT</pubDate>
+      <enclosure url="https://reality-check-with-chesus.chesus01.chatgpt.site/media/wxCVc4orEyY.mp3" length="89992320" type="audio/mpeg"/>
+      <itunes:duration>5624</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+    </item>
+  </channel>
+</rss>

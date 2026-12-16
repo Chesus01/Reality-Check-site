@@ -15,7 +15,10 @@ on:
     paths:
       - '.github/workflows/fetch-videos.yml'
       - '.github/scripts/build_site.py'
+      - '.github/scripts/podcast.py'
+      - 'data/podcast-config.json'
       - 'watch/index.html'
+      - 'index.html'
 
 concurrency:
   group: fetch-videos
@@ -29,6 +32,9 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+
+      - name: Test the podcast import
+        run: python3 .github/scripts/tests/test_podcast.py
 
       - name: Fetch videos, build the Watch pages and push
         env:

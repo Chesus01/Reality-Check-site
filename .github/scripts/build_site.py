@@ -22,6 +22,9 @@ import sys
 import urllib.parse
 import urllib.request
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import podcast  # noqa: E402  (podcast RSS import, see podcast.py)
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 SITE = "https://rcweb3.xyz"
@@ -406,9 +409,11 @@ NEWSLETTER = f"""<section class="section nl-band" id="newsletter">
   </section>"""
 
 
-def ep_card(ep, heading="h3"):
+def ep_card(ep, heading="h3", audio=False):
     vid = ep["id"]
     live = '<span class="ep-live-tag">Live</span>' if ep.get("live_stream") else ""
+    if audio:
+        live += '<span class="ep-audio-tag">Audio</span>'
     return (
         f'<a class="ep-card" href="/watch/{vid}/">'
         f'<div class="ep-thumb"><img src="{card_thumb(vid)}" alt="{esc(ep["title"])}" loading="lazy" width="320" height="180" />'
@@ -471,8 +476,84 @@ def shorts_strip():
     )
 
 
+# ───────────────────────── podcast (listen) ─────────────────────────
+LISTEN_ICONS = {
+    "spotify": '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zm4.8 15.1a.65.65 0 0 1-.9.22c-2.47-1.5-5.57-1.85-9.23-1.01a.65.65 0 1 1-.29-1.27c4-.92 7.44-.52 10.2 1.17.31.19.41.59.22.89zm1.28-2.86a.82.82 0 0 1-1.12.27c-2.83-1.74-7.14-2.24-10.48-1.23a.82.82 0 0 1-.48-1.57c3.82-1.16 8.57-.6 11.81 1.4.39.23.51.74.27 1.13zm.11-2.98C14.8 8.74 9.2 8.55 5.96 9.53a.98.98 0 1 1-.57-1.88c3.72-1.13 9.9-.91 13.81 1.41a.98.98 0 0 1-1 1.69z"/></svg>',
+    "apple": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="10" r="2.2" fill="currentColor" stroke="none"/><path d="M11 14h2l-.4 7h-1.2z" fill="currentColor" stroke="none"/><path d="M8.2 14.2a5 5 0 1 1 7.6 0"/><path d="M5.6 17a8.5 8.5 0 1 1 12.8 0"/></svg>',
+    "rss": '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5.5" cy="18.5" r="2.5"/><path d="M3 10.5v3a7.5 7.5 0 0 1 7.5 7.5h3A10.5 10.5 0 0 0 3 10.5z"/><path d="M3 4v3a14 14 0 0 1 14 14h3A17 17 0 0 0 3 4z"/></svg>',
+}
+
+
+def hms(sec):
+    h, rem = divmod(int(sec), 3600)
+    m, s = divmod(rem, 60)
+    return f"{h:02d}:{m:02d}:{s:02d}"
+
+
+def listen_links(links, cls="listen-links"):
+    if not links:
+        return ""
+    items = "".join(
+        f'<a href="{esc(url)}" target="_blank" rel="noopener" data-listen="{key}">{LISTEN_ICONS[key]}{esc(label)}</a>'
+        for key, label, url in links
+    )
+    return f'<div class="{cls}">{items}</div>'
+
+
+def listen_band(links, count):
+    """Show level Listen section for the Watch page and the homepage."""
+    if not links and not count:
+        return ""
+    if count:
+        note = f'{count} episode{"s" if count != 1 else ""} so far, with more from the archive on the way. Play any episode marked Audio right here on the site.'
+    else:
+        note = "Follow the podcast feed for audio episodes."
+    return (
+        '<div class="listen-band" id="listen"><div class="listen-text"><strong>Listen to the podcast</strong>'
+        f'<span>{esc(note)}</span></div>{listen_links(links)}</div>'
+    )
+
+
+def explicit_tag(flag):
+    if flag is True:
+        return '<span class="explicit-tag" title="Explicit">Explicit</span>'
+    if flag is False:
+        return '<span class="explicit-tag clean">Clean</span>'
+    return ""
+
+
+def listen_block(pod, links):
+    """Native audio player for an episode page (only when the feed matched)."""
+    url = pod["audio_url"]
+    meta = []
+    if pod.get("duration_seconds"):
+        meta.append(f'<span>{esc(dur_text(pod["duration_seconds"]))}</span>')
+    if pod.get("published"):
+        meta.append(f'<span>Originally aired {esc(nice_date(pod["published"]))}</span>')
+    tag = explicit_tag(pod.get("explicit"))
+    if tag:
+        meta.append(tag)
+    chapters = ""
+    if pod.get("chapters"):
+        rows = "".join(
+            f'<li><button type="button" class="audio-chapter" data-at="{int(c["t"])}" aria-label="Play from {hms(c["t"])}: {esc(c["title"])}">'
+            f'<span class="ch-time">{hms(c["t"])}</span><span class="ch-label">{esc(c["title"])}</span></button></li>'
+            for c in pod["chapters"]
+        )
+        chapters = f'<h3 class="audio-chapters-h">Audio chapters</h3><ol class="audio-chapters">{rows}</ol>'
+    also = listen_links(links, "listen-links listen-links-sm")
+    return (
+        '<section class="ep-listen" aria-labelledby="ep-listen-h">'
+        '<div class="ep-listen-head"><h2 id="ep-listen-h">Listen to this episode</h2>'
+        f'<div class="ep-listen-meta">{" &middot; ".join(meta)}</div></div>'
+        f'<audio class="ep-audio" controls preload="none" src="{esc(url)}">'
+        f'Your browser can&#39;t play this audio. <a href="{esc(url)}">Open the MP3</a>.</audio>'
+        f'{chapters}{also}</section>'
+    )
+
+
 # ───────────────────────── episode pages ─────────────────────────
-def episode_page(ep, all_eps):
+def episode_page(ep, all_eps, pod=None, links=()):
     vid = ep["id"]
     url = f"{SITE}/watch/{vid}/"
     desc_full = ep.get("description_full") or ep.get("description", "")
@@ -503,6 +584,7 @@ def episode_page(ep, all_eps):
     chapters = chapters_list(ep)
     chapters_block = f'<aside class="ep-chapters"><h2>Chapters</h2>{chapters}</aside>' if chapters else ""
     title_t = esc(ep["title"])
+    audio_ids = {o["id"] for o in all_eps if o.get("_audio")}
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -543,7 +625,7 @@ def episode_page(ep, all_eps):
         <div class="tag-row">{tag_chips(ep)}</div>
         <h1 class="ep-title">{title_t}</h1>
         <div class="ep-meta-line">{meta_line}</div>
-        {share_buttons(ep)}
+        {share_buttons(ep)}{listen_block(pod, links) if pod else ""}
         {shorts_strip()}
       </div>
       <div class="ep-cols{' has-chapters' if chapters else ''}">
@@ -556,7 +638,7 @@ def episode_page(ep, all_eps):
     <div class="section-inner">
       <p class="section-label">Keep watching</p>
       <h2>More episodes <span class="orange">like this.</span></h2>
-      <div class="ep-grid">{''.join(ep_card(o) for o in related)}</div>
+      <div class="ep-grid">{''.join(ep_card(o, audio=o["id"] in audio_ids) for o in related)}</div>
       <div class="center-row"><a class="btn btn-outline" href="/watch/#library">See all episodes</a></div>
     </div>
   </section>
@@ -599,7 +681,8 @@ def interview_card(iv, archive_ids):
     )
 
 
-def render_watch(episodes, shorts, interviews, archive_ids):
+def render_watch(episodes, shorts, interviews, archive_ids, pod_eps=None, links=()):
+    pod_eps = pod_eps or {}
     path = ROOT / "watch" / "index.html"
     text = path.read_text(encoding="utf-8")
     if "<!-- BUILD:featured -->" not in text:
@@ -618,7 +701,7 @@ def render_watch(episodes, shorts, interviews, archive_ids):
     data = [{
         "id": e["id"], "title": e["title"], "published": e.get("published", ""), "date": nice_date(e.get("published", "")),
         "secs": e.get("duration_seconds", 0), "dur": e.get("duration", ""), "desc": e.get("description", ""),
-        "tags": e.get("tags", []), "live": e.get("live_stream", False),
+        "tags": e.get("tags", []), "live": e.get("live_stream", False), "audio": e["id"] in pod_eps,
     } for e in episodes]
     counts = {name: sum(1 for e in episodes if name in e.get("tags", [])) for name, _ in TOPICS}
     chips = '<button type="button" class="chip active" data-topic="">All</button>' + "".join(
@@ -626,7 +709,8 @@ def render_watch(episodes, shorts, interviews, archive_ids):
     )
     text = fill(text, "featured", featured)
     text = fill(text, "chips", chips)
-    text = fill(text, "library", "".join(ep_card(e) for e in episodes[:12]))
+    text = fill(text, "library", "".join(ep_card(e, audio=e["id"] in pod_eps) for e in episodes[:12]))
+    text = fill(text, "listen", listen_band(links, len(pod_eps)))
     data_json = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     text = fill(text, "library-data", '<script type="application/json" id="episodes-data">' + data_json + "</script>")
     text = fill(text, "interviews", "".join(interview_card(i, archive_ids) for i in interviews[:9]))
@@ -635,12 +719,14 @@ def render_watch(episodes, shorts, interviews, archive_ids):
     return write_if_changed(path, text)
 
 
-def render_home(episodes):
+def render_home(episodes, pod_eps=None, links=()):
+    pod_eps = pod_eps or {}
     path = ROOT / "index.html"
     text = path.read_text(encoding="utf-8")
     if len(episodes) < 3 or "<!-- BUILD:home-latest -->" not in text:
         return False  # keep the last good list already in the page
-    text = fill(text, "home-latest", "".join(ep_card(e) for e in episodes[:3]))
+    text = fill(text, "home-latest", "".join(ep_card(e, audio=e["id"] in pod_eps) for e in episodes[:3]))
+    text = fill(text, "home-listen", listen_band(links, len(pod_eps)))
     return write_if_changed(path, text)
 
 
@@ -719,13 +805,18 @@ def render():
     if not episodes:
         print("No episode data yet; nothing to render")
         return
+    pod_cache = podcast.load_cache()
+    pod_eps = pod_cache["episodes"]
+    links = podcast.show_links(podcast.load_config(), podcast.feed_ok(pod_cache))
     all_eps = sorted(archive.values(), key=lambda e: e.get("published", ""), reverse=True)
+    for e in all_eps:
+        e["_audio"] = e["id"] in pod_eps
     pages = 0
     for ep in all_eps:
-        if write_if_changed(ROOT / "watch" / ep["id"] / "index.html", episode_page(ep, all_eps)):
+        if write_if_changed(ROOT / "watch" / ep["id"] / "index.html", episode_page(ep, all_eps, pod_eps.get(ep["id"]), links)):
             pages += 1
-    render_watch(episodes, shorts, interviews, set(archive))
-    render_home(episodes)
+    render_watch(episodes, shorts, interviews, set(archive), pod_eps, links)
+    render_home(episodes, pod_eps, links)
     render_sitemap(archive)
     print(f"Rendered {len(all_eps)} episode pages ({pages} changed), watch page, home page, sitemap")
 
@@ -736,6 +827,9 @@ def main():
             fetch()
         except Exception as exc:  # keep last good data, still render
             print(f"::warning::YouTube fetch failed, keeping last good data: {exc}")
+    if "--no-podcast" not in sys.argv and "--no-fetch" not in sys.argv:
+        archive = read_json(DATA / "episode-archive.json", {"episodes": {}})["episodes"]
+        podcast.refresh(set(archive))  # never raises; keeps the last verified list on failure
     render()
 
 
