@@ -1,8 +1,13 @@
 {
   "videos": [
     {
+      "id": "7mr5FJ33MYU",
+      "title": "Reality Check: Can a Post Become a Market? Live with Kash",
+      "thumbnail": "https://i.ytimg.com/vi/7mr5FJ33MYU/maxresdefault.jpg"
+    },
+    {
       "id": "R21ikie2fcw",
-      "title": "Can Ethereum Survive AI? | Reality Check",
+      "title": "First Class Frenchies NFT Mint with Don Diablo | Reality Check",
       "thumbnail": "https://i.ytimg.com/vi/R21ikie2fcw/maxresdefault.jpg"
     },
     {
@@ -24,12 +29,7 @@
       "id": "Yp8rijFWFws",
       "title": "Reality Check: BTC Bottom or Fed Bounce, Ai & Web3 News",
       "thumbnail": "https://i.ytimg.com/vi/Yp8rijFWFws/maxresdefault.jpg"
-    },
-    {
-      "id": "GCX-o3Gm1iE",
-      "title": "Reality Check: BN254 Warning / BTC Quantum Plan / CollabLand",
-      "thumbnail": "https://i.ytimg.com/vi/GCX-o3Gm1iE/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-12-15T11:55:25Z"
+  "updated": "2026-12-16T05:47:45Z"
 }

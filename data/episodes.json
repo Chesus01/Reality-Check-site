@@ -1,18 +1,84 @@
 {
-  "updated": "2026-12-15T11:55:25Z",
+  "updated": "2026-12-16T05:47:45Z",
   "episodes": [
     {
-      "id": "R21ikie2fcw",
-      "title": "Can Ethereum Survive AI? | Reality Check",
-      "published": "2026-12-14T16:00:22Z",
-      "duration_seconds": 6873,
-      "duration": "1h 54m",
-      "description": "Can Ethereum Survive AI?\n\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings t",
-      "thumbnail": "https://i.ytimg.com/vi/R21ikie2fcw/maxresdefault.jpg",
+      "id": "7mr5FJ33MYU",
+      "title": "Reality Check: Can a Post Become a Market? Live with Kash",
+      "published": "2026-12-15T16:00:44Z",
+      "duration_seconds": 6835,
+      "duration": "1h 53m",
+      "description": "Reality Check: Can a Post Become a Market? Live with Kash\n\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and l",
+      "thumbnail": "https://i.ytimg.com/vi/7mr5FJ33MYU/maxresdefault.jpg",
       "live_stream": true,
       "chapters": [],
       "tags": [
+        "Crypto & Markets"
+      ]
+    },
+    {
+      "id": "R21ikie2fcw",
+      "title": "First Class Frenchies NFT Mint with Don Diablo | Reality Check",
+      "published": "2026-12-14T16:00:22Z",
+      "duration_seconds": 6873,
+      "duration": "1h 54m",
+      "description": "Don Diablo joins to talk the First Class Frenchies mint, the hand drawn art by Uncle Mac, the bounties and what comes next.\nAlso on the show: Vitalik's Ethereum comments, quantum proofing, the crypto market, running AI at home, Bearish and a Hooja update from Nova.\n\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\n0:00 Show start\n10:36 Wallet approvals a",
+      "thumbnail": "https://i.ytimg.com/vi/R21ikie2fcw/maxresdefault.jpg",
+      "live_stream": true,
+      "chapters": [
+        {
+          "t": 0,
+          "time": "0:00",
+          "label": "Show start"
+        },
+        {
+          "t": 636,
+          "time": "10:36",
+          "label": "Wallet approvals and the bridging exploit"
+        },
+        {
+          "t": 1048,
+          "time": "17:28",
+          "label": "Vitalik, Ethereum and quantum"
+        },
+        {
+          "t": 1413,
+          "time": "23:33",
+          "label": "Bitcoin, ETH and stock market update"
+        },
+        {
+          "t": 1778,
+          "time": "29:38",
+          "label": "Running AI models at home on DGX Spark"
+        },
+        {
+          "t": 2238,
+          "time": "37:18",
+          "label": "GPT 6.3 Astra and Grok bot usage limits"
+        },
+        {
+          "t": 2698,
+          "time": "44:58",
+          "label": "World of Women pump and NFT team comms"
+        },
+        {
+          "t": 3103,
+          "time": "51:43",
+          "label": "Bearish ice cube reveals with Nova"
+        },
+        {
+          "t": 3451,
+          "time": "57:31",
+          "label": "First Class Frenchies mint with Don Diablo"
+        },
+        {
+          "t": 5736,
+          "time": "1:35:36",
+          "label": "Hooja update with Nova"
+        }
+      ],
+      "tags": [
         "Crypto & Markets",
+        "NFTs & Culture",
         "AI & Tech"
       ]
     },
@@ -1043,22 +1109,6 @@
       "duration": "1h 20m",
       "description": "Reality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, gaming, and the daily chaos of the timeline.\n\nHosted live Monday through Friday at 11AM EST on X Spaces and stream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nWe question everything, verify the truth, talk through the noise, and t",
       "thumbnail": "https://i.ytimg.com/vi/OO1ATsMnNOE/maxresdefault.jpg",
-      "live_stream": true,
-      "chapters": [],
-      "tags": [
-        "Crypto & Markets",
-        "NFTs & Culture",
-        "Pokémon & TCG"
-      ]
-    },
-    {
-      "id": "bqVqu8ODlLw",
-      "title": "Reality Check: CardWall / $STONKBROKER / Upcoming Mints",
-      "published": "2026-09-28T15:00:34Z",
-      "duration_seconds": 4188,
-      "duration": "1h 9m",
-      "description": "Reality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, gaming, and the daily chaos of the timeline.\n\nHosted live Monday through Friday at 11AM EST on X Spaces and stream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nWe question everything, verify the truth, talk through the noise, and t",
-      "thumbnail": "https://i.ytimg.com/vi/bqVqu8ODlLw/maxresdefault.jpg",
       "live_stream": true,
       "chapters": [],
       "tags": [
