@@ -109,8 +109,30 @@ Total stays at roughly the storage line plus the optional Cloudflare plan (free 
 - Cloudflare Web Analytics token `e476f05ed2dd454f8c96043ebb957c77` in `js/main.js`: which Cloudflare
   account owns it. If CreatorOne's, recreate it in the Reality Check account.
 - Newsletter form posts to a Make.com webhook: confirm the Make account is Reality Check's.
-- Where Podcast Studio runs and whose credentials it uses.
-- Whether the ChatGPT Site can return a 301 for `/feed.xml` (needed at cutover).
+- Podcast Studio and the 301: answered by Codex on Dec 16 2026, see below.
+
+## Codex answers (Dec 16 2026)
+
+- Codex verified the production feed, cover, both MP3s with byte range seeking, both matching Watch
+  pages and Apple's two public audio records. Production uses the chesus02 address.
+- The `podcast-preview` branch (another chat's early test, built on chesus01) is obsolete.
+  Leave it untouched and never merge it. The live work came from `podcast-preview-2`.
+- 301 at cutover: the current Sites project has a programmable request handler, so Codex can add an
+  HTTP 301 for GET and HEAD on `/feed.xml` at an approved cutover while existing audio, cover and chapter
+  URLs stay available. It is not active or production tested yet. Keep serving the current XML until the
+  new feed and media pass verification, then verify the 301 on the public source URL at cutover.
+  The old chesus01 name no longer serves the site and cannot be relied on for redirects.
+- Podcast Studio runs on Chesus's Windows PC at `http://127.0.0.1:8765`. The public feed and media are
+  served by a dedicated ChatGPT Sites project with its own media storage, published through a
+  protected upload process; public uploads are disabled. Studio does not use Creator One's Cloudflare
+  credentials. The website reads the feed anonymously.
+- Any future Reality Check R2 publishing credentials must be separate and limited to the Reality Check
+  bucket. Never request secrets in chat or commit them to the site.
+- Keep the existing feed, show GUID, episode GUIDs, YouTube ID matching and per episode links. For new
+  episodes, show links stay as the fallback until exact Apple and Spotify episode URLs are verified and
+  supplied with the GUID.
+- Authorization: none of the following is approved yet: production changes, account creation, DNS
+  changes, hosting migration, feed resubmission or other deployment.
 
 ## Coordinated migration plan (Chesus, Codex, Claude)
 
@@ -127,7 +149,8 @@ Nothing below happens until Chesus approves.
    GUID, pubDate and explicit rating unchanged, enclosures and `atom:link` self on the new origin,
    `<itunes:new-feed-url>https://podcast.rcweb3.xyz/feed.xml</itunes:new-feed-url>`. Validate it.
 5. Test playback from the new feed in a podcast app and on rcweb3.xyz (preview build pointed at it).
-6. Cut over: old `/feed.xml` returns 301 to the new feed and the old feed also carries
+6. Cut over (Codex adds the 301 in the Sites request handler, then verifies it on the public chesus02
+   URL for GET and HEAD): old `/feed.xml` returns 301 to the new feed and the old feed also carries
    `itunes:new-feed-url`. Old media URLs keep working (301 or left in place). Keep both for at least four
    weeks, ideally for good.
 7. Site: in `data/podcast-config.json` set `feed_url` and the RSS link to the new feed and add
