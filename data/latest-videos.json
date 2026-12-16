@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "hGSFUJRYY8o",
+      "title": "Reality Check: Bitcoin Bottom or Trap?",
+      "thumbnail": "https://i.ytimg.com/vi/hGSFUJRYY8o/maxresdefault.jpg"
+    },
+    {
       "id": "7mr5FJ33MYU",
       "title": "Reality Check: Can a Post Become a Market? Live with Kash",
       "thumbnail": "https://i.ytimg.com/vi/7mr5FJ33MYU/maxresdefault.jpg"
@@ -24,12 +29,7 @@
       "id": "Zpm21mfnU3k",
       "title": "Reality Check: Fed Day, SOMO Airdrop, Ape Chain",
       "thumbnail": "https://i.ytimg.com/vi/Zpm21mfnU3k/maxresdefault.jpg"
-    },
-    {
-      "id": "Yp8rijFWFws",
-      "title": "Reality Check: BTC Bottom or Fed Bounce, Ai & Web3 News",
-      "thumbnail": "https://i.ytimg.com/vi/Yp8rijFWFws/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-12-16T05:47:45Z"
+  "updated": "2026-12-16T23:54:20Z"
 }

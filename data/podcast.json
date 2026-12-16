@@ -1,6 +1,214 @@
 {
   "source": "https://reality-check-with-chesus.chesus02.chatgpt.site/feed.xml",
   "episodes": {
+    "urn:uuid:1084588a-9619-5f9f-8452-3c542910d439": {
+      "guid": "urn:uuid:1084588a-9619-5f9f-8452-3c542910d439",
+      "video_id": "5On2lvVdLZs",
+      "title": "Reality Check: Nightshades by MeebCo / Smart LP / $STONKBROKER",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/5On2lvVdLZs.mp3",
+      "type": "audio/mpeg",
+      "length": 64382208,
+      "published": "2026-09-09T15:00:24Z",
+      "duration_seconds": 4024,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/5On2lvVdLZs.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 259.0,
+          "label": "Show Open and Sergito's NFT Story"
+        },
+        {
+          "t": 713.0,
+          "label": "How Nightshades and The Night Work"
+        },
+        {
+          "t": 1687.0,
+          "label": "The Four Nightshades Factions"
+        },
+        {
+          "t": 2076.0,
+          "label": "Tokenomics and the Sept 14 Launch"
+        },
+        {
+          "t": 2488.0,
+          "label": "Mint Access, NFTs and Night Timing"
+        },
+        {
+          "t": 3194.0,
+          "label": "Building Together and Meebits Upcycling"
+        }
+      ]
+    },
+    "urn:uuid:1c539de8-71f8-54ad-947b-345c65252b84": {
+      "guid": "urn:uuid:1c539de8-71f8-54ad-947b-345c65252b84",
+      "video_id": "RFgSIYqy4tc",
+      "title": "Reality Check: Hooja Reveal / Record ETF Outflows",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/RFgSIYqy4tc.mp3",
+      "type": "audio/mpeg",
+      "length": 132264960,
+      "published": "2026-12-02T16:00:43Z",
+      "duration_seconds": 8266,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/RFgSIYqy4tc.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 679.0,
+          "label": "Crypto and NFT Market Check"
+        },
+        {
+          "t": 1322.0,
+          "label": "Binance Onchain Legal Notices"
+        },
+        {
+          "t": 1540.0,
+          "label": "Remembering Warren Buffett"
+        },
+        {
+          "t": 2186.0,
+          "label": "Leverage Trading Liquidations"
+        },
+        {
+          "t": 2335.0,
+          "label": "OpenSea Airdrop Debate"
+        },
+        {
+          "t": 2625.0,
+          "label": "MetaMask Social Trading"
+        },
+        {
+          "t": 3070.0,
+          "label": "Why Token Launches Are Hard"
+        },
+        {
+          "t": 3568.0,
+          "label": "Stock Tokens in Apple Wallet"
+        },
+        {
+          "t": 4025.0,
+          "label": "Otherside Resource Game"
+        },
+        {
+          "t": 4309.0,
+          "label": "Hooja NFT Reveal"
+        },
+        {
+          "t": 5248.0,
+          "label": "Hooja Roadmap"
+        },
+        {
+          "t": 6410.0,
+          "label": "Launching in a Bear Market"
+        },
+        {
+          "t": 7740.0,
+          "label": "Pokemon Card Market Talk"
+        }
+      ]
+    },
+    "urn:uuid:2393b810-0690-559e-bce5-74363d84735e": {
+      "guid": "urn:uuid:2393b810-0690-559e-bce5-74363d84735e",
+      "video_id": "u_znX3OxQpo",
+      "title": "Reality Check: MDNA / Blur / The CardWall",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/u_znX3OxQpo.mp3",
+      "type": "audio/mpeg",
+      "length": 78313728,
+      "published": "2026-10-13T15:00:35Z",
+      "duration_seconds": 4895,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/u_znX3OxQpo.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 270.0,
+          "label": "Show Open and Blur Blend Loan Crisis"
+        },
+        {
+          "t": 1323.0,
+          "label": "Vlad AMA, Robinhood Chain and V4 Hooks"
+        },
+        {
+          "t": 1828.0,
+          "label": "Mint News and the Abstract Fallout"
+        },
+        {
+          "t": 2325.0,
+          "label": "Yield Fields Mint and Market Update"
+        },
+        {
+          "t": 2749.0,
+          "label": "Kairo Peng on His Background and MDNA"
+        },
+        {
+          "t": 3213.0,
+          "label": "MDNA Hand Drawn Pixel Art and Lore"
+        },
+        {
+          "t": 3882.0,
+          "label": "MDNA Blind Auction Mint Plans"
+        }
+      ]
+    },
+    "urn:uuid:265638fe-ef44-58e4-97fb-c0a3057a45ec": {
+      "guid": "urn:uuid:265638fe-ef44-58e4-97fb-c0a3057a45ec",
+      "video_id": "6LjPZWKql1k",
+      "title": "Zack Brenner of OpenSea Joins Reality Check",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/6LjPZWKql1k.mp3",
+      "type": "audio/mpeg",
+      "length": 83215872,
+      "published": "2026-11-05T16:01:53Z",
+      "duration_seconds": 5201,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/6LjPZWKql1k.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 259.0,
+          "label": "Show Open and X Spaces Audio Fixes"
+        },
+        {
+          "t": 645.0,
+          "label": "Zack Brenner on Floor and OpenSea"
+        },
+        {
+          "t": 1686.0,
+          "label": "OpenSea Shipping and Community Feedback"
+        },
+        {
+          "t": 2139.0,
+          "label": "OpenSea All in One App and Onchain TCGs"
+        },
+        {
+          "t": 2689.0,
+          "label": "App Store Rules on iOS NFT Trading"
+        },
+        {
+          "t": 2938.0,
+          "label": "Streaming, Signals and Social Trading"
+        },
+        {
+          "t": 3737.0,
+          "label": "2FA Security and Referral Rewards"
+        },
+        {
+          "t": 4135.0,
+          "label": "CardWall 151 Claw Pull Giveaway"
+        }
+      ]
+    },
     "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4": {
       "guid": "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4",
       "video_id": "6Z-ZmmsmE3M",
@@ -11,8 +219,61 @@
       "published": "2026-11-03T16:00:37Z",
       "duration_seconds": 5889,
       "explicit": true,
-      "chapters_url": "",
-      "chapters": []
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/6Z-ZmmsmE3M.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro Music"
+        },
+        {
+          "t": 200.0,
+          "label": "Show Open"
+        },
+        {
+          "t": 468.0,
+          "label": "Election Day Market Outlook"
+        },
+        {
+          "t": 958.0,
+          "label": "Pudgy Penguins Drama"
+        },
+        {
+          "t": 1217.0,
+          "label": "CardWall Giveaway Rules"
+        },
+        {
+          "t": 1638.0,
+          "label": "Perps Trading Bots"
+        },
+        {
+          "t": 1818.0,
+          "label": "Yield Fields Deed Staking"
+        },
+        {
+          "t": 2647.0,
+          "label": "Graded Card Mystery Boxes"
+        },
+        {
+          "t": 2976.0,
+          "label": "Clutch TV Beta Testing"
+        },
+        {
+          "t": 3601.0,
+          "label": "Stock Tokens and Perps"
+        },
+        {
+          "t": 4430.0,
+          "label": "Plinko Battle Royale"
+        },
+        {
+          "t": 4787.0,
+          "label": "Vaults and Gasless Trading"
+        },
+        {
+          "t": 5403.0,
+          "label": "Binance and Cybersecurity Risks"
+        }
+      ]
     },
     "urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d": {
       "guid": "urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d",
@@ -24,13 +285,746 @@
       "published": "2026-10-29T15:00:34Z",
       "duration_seconds": 5624,
       "explicit": true,
-      "chapters_url": "",
-      "chapters": []
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/wxCVc4orEyY.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro Music"
+        },
+        {
+          "t": 276.0,
+          "label": "Show Open and Abstract"
+        },
+        {
+          "t": 494.0,
+          "label": "Token Launch Under Scrutiny"
+        },
+        {
+          "t": 1002.0,
+          "label": "Robinhood Chain Liquidity Pools"
+        },
+        {
+          "t": 1442.0,
+          "label": "NFT Sales and OpenSea"
+        },
+        {
+          "t": 1858.0,
+          "label": "GTA 6 Coin Volatility"
+        },
+        {
+          "t": 2265.0,
+          "label": "How BOOKS Vaults Work"
+        },
+        {
+          "t": 2641.0,
+          "label": "How CardWall Auctions Work"
+        },
+        {
+          "t": 3320.0,
+          "label": "NFTs Versus Memecoin Trading"
+        },
+        {
+          "t": 3747.0,
+          "label": "How Few Tokens Survive"
+        },
+        {
+          "t": 4322.0,
+          "label": "Tokenizing Coffee and Wine"
+        },
+        {
+          "t": 4691.0,
+          "label": "Questioning a $50M Sale"
+        },
+        {
+          "t": 5303.0,
+          "label": "Making Crypto Payments Simpler"
+        }
+      ]
+    },
+    "urn:uuid:73f9c12b-84d3-579f-be2b-53cda3d904b4": {
+      "guid": "urn:uuid:73f9c12b-84d3-579f-be2b-53cda3d904b4",
+      "video_id": "DAeM8PG1VdA",
+      "title": "BaiBai on Prop AMMs, MEV and Tokenized Stocks",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/DAeM8PG1VdA.mp3",
+      "type": "audio/mpeg",
+      "length": 60515328,
+      "published": "2026-10-23T15:00:56Z",
+      "duration_seconds": 3782,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/DAeM8PG1VdA.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 405.0,
+          "label": "What BaiBai does"
+        },
+        {
+          "t": 505.0,
+          "label": "Prop AMMs and MEV explained"
+        },
+        {
+          "t": 825.0,
+          "label": "Pump Fun and FOMO competition"
+        },
+        {
+          "t": 1095.0,
+          "label": "0x and KyberSwap integrations"
+        },
+        {
+          "t": 1310.0,
+          "label": "Tokenized stocks on Base"
+        },
+        {
+          "t": 1875.0,
+          "label": "Trading campaigns and points"
+        },
+        {
+          "t": 2510.0,
+          "label": "Live swap and MEV receipt"
+        },
+        {
+          "t": 2985.0,
+          "label": "Token plans and SEC exemption"
+        },
+        {
+          "t": 3380.0,
+          "label": "How the 2x guarantee works"
+        }
+      ]
+    },
+    "urn:uuid:8e957720-1a6c-520d-bd4f-eeac0491f471": {
+      "guid": "urn:uuid:8e957720-1a6c-520d-bd4f-eeac0491f471",
+      "video_id": "xICjNHQCZyM",
+      "title": "Reality Check: CPI Day, Fed Hikes, Robinhood Perps",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/xICjNHQCZyM.mp3",
+      "type": "audio/mpeg",
+      "length": 67264896,
+      "published": "2026-12-10T16:13:25Z",
+      "duration_seconds": 4204,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/xICjNHQCZyM.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Show Open and X Spaces Audio Issues"
+        },
+        {
+          "t": 393.0,
+          "label": "Fed Rate Hikes and CPI Market Report"
+        },
+        {
+          "t": 748.0,
+          "label": "Otherside Resource Economy Launch"
+        },
+        {
+          "t": 1046.0,
+          "label": "Simple Farmer Books Launch Recap"
+        },
+        {
+          "t": 1838.0,
+          "label": "Solo Vaults, ETH and Anthropic Outlook"
+        },
+        {
+          "t": 2617.0,
+          "label": "ApeChain Returns and Otherside Economy"
+        },
+        {
+          "t": 2927.0,
+          "label": "Robinhood 24/7 Perps and PONS Listing"
+        },
+        {
+          "t": 3141.0,
+          "label": "Web3 Gaming, SOMO and GTA 6 Talk"
+        }
+      ]
+    },
+    "urn:uuid:b0cae25e-2cea-5e90-999a-9d67151c0b3e": {
+      "guid": "urn:uuid:b0cae25e-2cea-5e90-999a-9d67151c0b3e",
+      "video_id": "7mr5FJ33MYU",
+      "title": "Reality Check: Can a Post Become a Market? Live with Kash",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/7mr5FJ33MYU.mp3",
+      "type": "audio/mpeg",
+      "length": 109489920,
+      "published": "2026-12-15T16:00:44Z",
+      "duration_seconds": 6843,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/7mr5FJ33MYU.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 709.0,
+          "label": "Crypto and Stock Selloff"
+        },
+        {
+          "t": 919.0,
+          "label": "Anthropic vs Crypto Trades"
+        },
+        {
+          "t": 1536.0,
+          "label": "AI Robotics and Jobs"
+        },
+        {
+          "t": 2067.0,
+          "label": "Kash Team Joins"
+        },
+        {
+          "t": 2863.0,
+          "label": "Testing the Kash Market Builder"
+        },
+        {
+          "t": 3585.0,
+          "label": "Trading Predictions on X"
+        },
+        {
+          "t": 3973.0,
+          "label": "Kash Rewards Campaign"
+        },
+        {
+          "t": 4595.0,
+          "label": "Launching a SpaceX Market"
+        },
+        {
+          "t": 5357.0,
+          "label": "Getting Started on Kash"
+        },
+        {
+          "t": 5705.0,
+          "label": "AI Agents and Personal Data"
+        },
+        {
+          "t": 6278.0,
+          "label": "Abstract Bridge Closing"
+        }
+      ]
+    },
+    "urn:uuid:c3a1f6f3-c5e3-5dda-8cfe-52fed5a983fd": {
+      "guid": "urn:uuid:c3a1f6f3-c5e3-5dda-8cfe-52fed5a983fd",
+      "video_id": "Zpm21mfnU3k",
+      "title": "Reality Check: Fed Day, SOMO Airdrop, Ape Chain",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/Zpm21mfnU3k.mp3",
+      "type": "audio/mpeg",
+      "length": 83929344,
+      "published": "2026-12-09T16:00:32Z",
+      "duration_seconds": 5246,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/Zpm21mfnU3k.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 1212.0,
+          "label": "Bitcoin Rally on Fed Day"
+        },
+        {
+          "t": 1468.0,
+          "label": "AI Trading Agents"
+        },
+        {
+          "t": 2057.0,
+          "label": "Genuine Undead Rally"
+        },
+        {
+          "t": 2370.0,
+          "label": "SOMO Airdrop Checker"
+        },
+        {
+          "t": 2539.0,
+          "label": "Creepz Royalties and Sweeps"
+        },
+        {
+          "t": 3514.0,
+          "label": "Bearish Royalties and Liquidity"
+        },
+        {
+          "t": 3769.0,
+          "label": "Crypto Bottom and Quantum Doubts"
+        },
+        {
+          "t": 4299.0,
+          "label": "SOMO Allocation Checker Live"
+        },
+        {
+          "t": 4468.0,
+          "label": "Making Money Beyond Crypto"
+        }
+      ]
+    },
+    "urn:uuid:c4ed2675-a744-558c-8105-503a64afc2f3": {
+      "guid": "urn:uuid:c4ed2675-a744-558c-8105-503a64afc2f3",
+      "video_id": "GCX-o3Gm1iE",
+      "title": "Reality Check: BN254 Warning / BTC Quantum Plan / CollabLand",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/GCX-o3Gm1iE.mp3",
+      "type": "audio/mpeg",
+      "length": 92561280,
+      "published": "2026-12-07T16:02:19Z",
+      "duration_seconds": 5785,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/GCX-o3Gm1iE.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 571.0,
+          "label": "Bitcoin Weekend Swing"
+        },
+        {
+          "t": 1019.0,
+          "label": "23 Hour Stock Trading"
+        },
+        {
+          "t": 1254.0,
+          "label": "Pocket Dragons Buyback"
+        },
+        {
+          "t": 1540.0,
+          "label": "NFT Strategy Exploit"
+        },
+        {
+          "t": 1731.0,
+          "label": "CollabLand Security Breach"
+        },
+        {
+          "t": 2216.0,
+          "label": "Hooja Archery Game and Anvil"
+        },
+        {
+          "t": 3161.0,
+          "label": "BN254 Warning Explained"
+        },
+        {
+          "t": 3775.0,
+          "label": "Bearish and Abstract Migration"
+        },
+        {
+          "t": 4460.0,
+          "label": "Hooja Roadmap"
+        },
+        {
+          "t": 4746.0,
+          "label": "Robinhood Chain Memecoins"
+        }
+      ]
+    },
+    "urn:uuid:cd1ec2bd-54bc-5f6d-90dc-4f367d7d7a18": {
+      "guid": "urn:uuid:cd1ec2bd-54bc-5f6d-90dc-4f367d7d7a18",
+      "video_id": "lNKfx3UIIxU",
+      "title": "Kash: Prediction Markets You Trade From X Replies",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/lNKfx3UIIxU.mp3",
+      "type": "audio/mpeg",
+      "length": 64348032,
+      "published": "2026-10-22T15:00:04Z",
+      "duration_seconds": 4022,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/lNKfx3UIIxU.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 507.0,
+          "label": "Why Lucas built Kash"
+        },
+        {
+          "t": 912.0,
+          "label": "Markets native to social posts"
+        },
+        {
+          "t": 1132.0,
+          "label": "Regulation and Base to Solana"
+        },
+        {
+          "t": 1497.0,
+          "label": "Bonding curves vs order books"
+        },
+        {
+          "t": 1727.0,
+          "label": "Live demo creating a market"
+        },
+        {
+          "t": 2137.0,
+          "label": "AI resolution oracle"
+        },
+        {
+          "t": 2322.0,
+          "label": "Creator fees and spam controls"
+        },
+        {
+          "t": 2827.0,
+          "label": "Trading from X replies"
+        },
+        {
+          "t": 3157.0,
+          "label": "Kash token plans"
+        }
+      ]
+    },
+    "urn:uuid:db94bb01-1c85-55f9-b3f1-4c95b0bc4cb0": {
+      "guid": "urn:uuid:db94bb01-1c85-55f9-b3f1-4c95b0bc4cb0",
+      "video_id": "R21ikie2fcw",
+      "title": "First Class Frenchies NFT Mint with Don Diablo | Reality Check",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/R21ikie2fcw.mp3",
+      "type": "audio/mpeg",
+      "length": 109968768,
+      "published": "2026-12-14T16:00:22Z",
+      "duration_seconds": 6873,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/R21ikie2fcw.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Show start"
+        },
+        {
+          "t": 636.0,
+          "label": "Wallet approvals and the bridging exploit"
+        },
+        {
+          "t": 1048.0,
+          "label": "Vitalik, Ethereum and quantum"
+        },
+        {
+          "t": 1413.0,
+          "label": "Bitcoin, ETH and stock market update"
+        },
+        {
+          "t": 1778.0,
+          "label": "Running AI models at home on DGX Spark"
+        },
+        {
+          "t": 2238.0,
+          "label": "GPT 6.3 Astra and Grok bot usage limits"
+        },
+        {
+          "t": 2698.0,
+          "label": "World of Women pump and NFT team comms"
+        },
+        {
+          "t": 3103.0,
+          "label": "Bearish ice cube reveals with Nova"
+        },
+        {
+          "t": 3451.0,
+          "label": "First Class Frenchies mint with Don Diablo"
+        },
+        {
+          "t": 5736.0,
+          "label": "Hooja update with Nova"
+        }
+      ]
+    },
+    "urn:uuid:debd81e7-d439-5063-80e7-eded507c400d": {
+      "guid": "urn:uuid:debd81e7-d439-5063-80e7-eded507c400d",
+      "video_id": "aijAlXaz_QM",
+      "title": "Reality Check: Quantum Panic / $BTC / ApeChain Bounty Deadline",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/aijAlXaz_QM.mp3",
+      "type": "audio/mpeg",
+      "length": 106090752,
+      "published": "2026-12-04T16:01:55Z",
+      "duration_seconds": 6631,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/aijAlXaz_QM.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 451.0,
+          "label": "CardWall Claw Pull Giveaways"
+        },
+        {
+          "t": 1162.0,
+          "label": "Jobs Report and Market Drop"
+        },
+        {
+          "t": 1581.0,
+          "label": "Unvault Mint Backlash"
+        },
+        {
+          "t": 3073.0,
+          "label": "Unvault Royalty Fee Questions"
+        },
+        {
+          "t": 3491.0,
+          "label": "Standard Reserve Refunds"
+        },
+        {
+          "t": 4128.0,
+          "label": "Nakamigos Dark Agents Mint"
+        },
+        {
+          "t": 5236.0,
+          "label": "Genuine Undead Comic Kickstarter"
+        },
+        {
+          "t": 5820.0,
+          "label": "Final CardWall Giveaway"
+        }
+      ]
+    },
+    "urn:uuid:edfbee05-bc32-5353-ad7f-141e154956d4": {
+      "guid": "urn:uuid:edfbee05-bc32-5353-ad7f-141e154956d4",
+      "video_id": "dAZsxfC2iHM",
+      "title": "Reality Check: $BTC Exposed / Ledger / Ai",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/dAZsxfC2iHM.mp3",
+      "type": "audio/mpeg",
+      "length": 86358528,
+      "published": "2026-12-11T16:00:38Z",
+      "duration_seconds": 5397,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/dAZsxfC2iHM.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "OpenSea mobile wallet"
+        },
+        {
+          "t": 356.0,
+          "label": "Books day one with Simple Farmer"
+        },
+        {
+          "t": 711.0,
+          "label": "Anthropic and AI stocks"
+        },
+        {
+          "t": 1371.0,
+          "label": "Privacy, AI and Monero"
+        },
+        {
+          "t": 1731.0,
+          "label": "Extreme fear and weekend trading"
+        },
+        {
+          "t": 2451.0,
+          "label": "Bad Buns and NFT PFPs"
+        },
+        {
+          "t": 3051.0,
+          "label": "Otherside day one"
+        },
+        {
+          "t": 4251.0,
+          "label": "Trump accounts for kids"
+        },
+        {
+          "t": 4611.0,
+          "label": "Tokenized stocks on Robinhood"
+        }
+      ]
+    },
+    "urn:uuid:f1e6e6fb-b276-5124-941b-ab48249534c2": {
+      "guid": "urn:uuid:f1e6e6fb-b276-5124-941b-ab48249534c2",
+      "video_id": "aOkYEheoh_w",
+      "title": "RYFT: Building Games With AI on Robinhood Chain",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/aOkYEheoh_w.mp3",
+      "type": "audio/mpeg",
+      "length": 74002560,
+      "published": "2026-10-21T15:00:16Z",
+      "duration_seconds": 4625,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/aOkYEheoh_w.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 417.0,
+          "label": "Neuro's background"
+        },
+        {
+          "t": 597.0,
+          "label": "From Neural to RYFT"
+        },
+        {
+          "t": 1097.0,
+          "label": "What RYFT solves for gaming"
+        },
+        {
+          "t": 1422.0,
+          "label": "Building a game with AI"
+        },
+        {
+          "t": 1657.0,
+          "label": "Game tokens and launchpad"
+        },
+        {
+          "t": 1947.0,
+          "label": "Playing games on X"
+        },
+        {
+          "t": 2382.0,
+          "label": "RYFT tokenomics and buybacks"
+        },
+        {
+          "t": 2527.0,
+          "label": "TGE, presale and Robinhood Chain"
+        },
+        {
+          "t": 3757.0,
+          "label": "Season 1 game contest"
+        }
+      ]
+    },
+    "urn:uuid:f795aa55-4967-5189-aeee-66bed961c9ad": {
+      "guid": "urn:uuid:f795aa55-4967-5189-aeee-66bed961c9ad",
+      "video_id": "hGSFUJRYY8o",
+      "title": "Reality Check: Bitcoin Bottom or Trap?",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/hGSFUJRYY8o.mp3",
+      "type": "audio/mpeg",
+      "length": 96652032,
+      "published": "2026-12-16T16:01:11Z",
+      "duration_seconds": 6041,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/hGSFUJRYY8o.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro Music"
+        },
+        {
+          "t": 253.0,
+          "label": "The Show Opens"
+        },
+        {
+          "t": 443.0,
+          "label": "Trading With Stop Losses"
+        },
+        {
+          "t": 785.0,
+          "label": "Bitcoin and ETF Outflows"
+        },
+        {
+          "t": 1061.0,
+          "label": "AI Agents on L2s"
+        },
+        {
+          "t": 1715.0,
+          "label": "Is Bitcoin Becoming Centralized?"
+        },
+        {
+          "t": 2013.0,
+          "label": "The Abstract Shutdown"
+        },
+        {
+          "t": 2552.0,
+          "label": "Building Games With AI"
+        },
+        {
+          "t": 3181.0,
+          "label": "Who Benefits From Collabs?"
+        },
+        {
+          "t": 3680.0,
+          "label": "What Gives NFTs Value?"
+        },
+        {
+          "t": 4508.0,
+          "label": "Testing a Roblox Game"
+        },
+        {
+          "t": 4748.0,
+          "label": "Why Collectors Return Daily"
+        },
+        {
+          "t": 5447.0,
+          "label": "Family Christmas Traditions"
+        }
+      ]
+    },
+    "urn:uuid:fee74b06-92e7-55db-b324-f4924157f913": {
+      "guid": "urn:uuid:fee74b06-92e7-55db-b324-f4924157f913",
+      "video_id": "Yp8rijFWFws",
+      "title": "Reality Check: BTC Bottom or Fed Bounce, Ai & Web3 News",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/Yp8rijFWFws.mp3",
+      "type": "audio/mpeg",
+      "length": 100462080,
+      "published": "2026-12-08T16:01:42Z",
+      "duration_seconds": 6279,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/Yp8rijFWFws.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 423.0,
+          "label": "SOMO Airdrop Checker Preview"
+        },
+        {
+          "t": 1014.0,
+          "label": "Bitcoin Slips Before Fed Day"
+        },
+        {
+          "t": 1695.0,
+          "label": "Fear Index and Quantum FUD"
+        },
+        {
+          "t": 2292.0,
+          "label": "Hooja Studio Launch"
+        },
+        {
+          "t": 2639.0,
+          "label": "New StonkBrokers Website"
+        },
+        {
+          "t": 3009.0,
+          "label": "NFT Fighters on XRP"
+        },
+        {
+          "t": 3339.0,
+          "label": "Leverage and Market Education"
+        },
+        {
+          "t": 3760.0,
+          "label": "Omnichain NFT Debate"
+        },
+        {
+          "t": 4684.0,
+          "label": "Onchain Trading Books"
+        },
+        {
+          "t": 4971.0,
+          "label": "Post Quantum Wallets"
+        },
+        {
+          "t": 5207.0,
+          "label": "AI vs Post Quantum Encryption"
+        }
+      ]
     }
   },
   "guid_history": {
+    "urn:uuid:1084588a-9619-5f9f-8452-3c542910d439": "5On2lvVdLZs",
+    "urn:uuid:1c539de8-71f8-54ad-947b-345c65252b84": "RFgSIYqy4tc",
+    "urn:uuid:2393b810-0690-559e-bce5-74363d84735e": "u_znX3OxQpo",
+    "urn:uuid:265638fe-ef44-58e4-97fb-c0a3057a45ec": "6LjPZWKql1k",
     "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4": "6Z-ZmmsmE3M",
-    "urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d": "wxCVc4orEyY"
+    "urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d": "wxCVc4orEyY",
+    "urn:uuid:73f9c12b-84d3-579f-be2b-53cda3d904b4": "DAeM8PG1VdA",
+    "urn:uuid:8e957720-1a6c-520d-bd4f-eeac0491f471": "xICjNHQCZyM",
+    "urn:uuid:b0cae25e-2cea-5e90-999a-9d67151c0b3e": "7mr5FJ33MYU",
+    "urn:uuid:c3a1f6f3-c5e3-5dda-8cfe-52fed5a983fd": "Zpm21mfnU3k",
+    "urn:uuid:c4ed2675-a744-558c-8105-503a64afc2f3": "GCX-o3Gm1iE",
+    "urn:uuid:cd1ec2bd-54bc-5f6d-90dc-4f367d7d7a18": "lNKfx3UIIxU",
+    "urn:uuid:db94bb01-1c85-55f9-b3f1-4c95b0bc4cb0": "R21ikie2fcw",
+    "urn:uuid:debd81e7-d439-5063-80e7-eded507c400d": "aijAlXaz_QM",
+    "urn:uuid:edfbee05-bc32-5353-ad7f-141e154956d4": "dAZsxfC2iHM",
+    "urn:uuid:f1e6e6fb-b276-5124-941b-ab48249534c2": "aOkYEheoh_w",
+    "urn:uuid:f795aa55-4967-5189-aeee-66bed961c9ad": "hGSFUJRYY8o",
+    "urn:uuid:fee74b06-92e7-55db-b324-f4924157f913": "Yp8rijFWFws"
   },
-  "verified_at": "2026-12-16T14:24:02Z"
+  "verified_at": "2026-12-16T23:54:20Z"
 }
