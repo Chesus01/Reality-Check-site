@@ -1,5 +1,5 @@
 {
-  "source": "fixture",
+  "source": "https://reality-check-with-chesus.chesus02.chatgpt.site/feed.xml",
   "episodes": {
     "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4": {
       "guid": "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4",
@@ -32,5 +32,5 @@
     "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4": "6Z-ZmmsmE3M",
     "urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d": "wxCVc4orEyY"
   },
-  "verified_at": "2026-12-16T14:15:46Z"
+  "verified_at": "2026-12-16T14:24:02Z"
 }
