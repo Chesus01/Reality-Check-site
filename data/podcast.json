@@ -275,6 +275,134 @@
         }
       ]
     },
+    "urn:uuid:3d8a8741-2c0d-5736-a0bf-af2643fe026a": {
+      "guid": "urn:uuid:3d8a8741-2c0d-5736-a0bf-af2643fe026a",
+      "video_id": "BGHBmraabzc",
+      "title": "Clutch TV, GVC and Market News | Reality Check",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/BGHBmraabzc.mp3",
+      "type": "audio/mpeg",
+      "length": 83753472,
+      "published": "2026-11-04T16:00:22Z",
+      "duration_seconds": 5235,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/BGHBmraabzc.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 632.0,
+          "label": "YouTube vs TikTok Views"
+        },
+        {
+          "t": 854.0,
+          "label": "Midterm Results and Markets"
+        },
+        {
+          "t": 1196.0,
+          "label": "StonkBrokers on Robinhood Chain"
+        },
+        {
+          "t": 1497.0,
+          "label": "GVC Moods Claim Opens"
+        },
+        {
+          "t": 1901.0,
+          "label": "How GVC Moods Work"
+        },
+        {
+          "t": 2734.0,
+          "label": "Streaming and Tips on Clutch TV"
+        },
+        {
+          "t": 3284.0,
+          "label": "Pump Fun Squads Debate"
+        },
+        {
+          "t": 3479.0,
+          "label": "Backstage Pass Marble Race"
+        },
+        {
+          "t": 3642.0,
+          "label": "NFT Picks and Mutant Apes"
+        },
+        {
+          "t": 3843.0,
+          "label": "$5.8 Million Mega Mutant Serum"
+        },
+        {
+          "t": 4287.0,
+          "label": "CardWall Claw Pull Giveaways"
+        }
+      ]
+    },
+    "urn:uuid:4b5f97c4-0570-5564-af75-21756943d6fc": {
+      "guid": "urn:uuid:4b5f97c4-0570-5564-af75-21756943d6fc",
+      "video_id": "oc8Njnr-Gvw",
+      "title": "Kash Is Back: Social Markets on Everything Your Timeline Argues About",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/oc8Njnr-Gvw.mp3",
+      "type": "audio/mpeg",
+      "length": 85965696,
+      "published": "2026-11-02T16:00:14Z",
+      "duration_seconds": 5373,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/oc8Njnr-Gvw.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 306.0,
+          "label": "Binance Hack Reaction"
+        },
+        {
+          "t": 683.0,
+          "label": "What Is Kash"
+        },
+        {
+          "t": 852.0,
+          "label": "Finding Alpha on X vs FOMO"
+        },
+        {
+          "t": 1332.0,
+          "label": "Kash Creator Studio"
+        },
+        {
+          "t": 1524.0,
+          "label": "Rise of Social Trading"
+        },
+        {
+          "t": 1966.0,
+          "label": "Permissionless Prediction Markets"
+        },
+        {
+          "t": 2309.0,
+          "label": "How Markets Get Created"
+        },
+        {
+          "t": 2812.0,
+          "label": "Creator Fees and AI Agents"
+        },
+        {
+          "t": 3200.0,
+          "label": "Trading From the Timeline"
+        },
+        {
+          "t": 3541.0,
+          "label": "White Label Markets for Creators"
+        },
+        {
+          "t": 3857.0,
+          "label": "What Is Next for Kash"
+        },
+        {
+          "t": 4302.0,
+          "label": "Market Rules and Moderation"
+        }
+      ]
+    },
     "urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d": {
       "guid": "urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d",
       "video_id": "wxCVc4orEyY",
@@ -392,6 +520,64 @@
         {
           "t": 3393.0,
           "label": "Backstage Pass CardWall Pulls"
+        }
+      ]
+    },
+    "urn:uuid:69c4cfc3-bde7-55c9-b397-9e6b7955b0af": {
+      "guid": "urn:uuid:69c4cfc3-bde7-55c9-b397-9e6b7955b0af",
+      "video_id": "kMv00fTVAW8",
+      "title": "The GVC Reveal | Reality Check",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/kMv00fTVAW8.mp3",
+      "type": "audio/mpeg",
+      "length": 67387008,
+      "published": "2026-11-09T16:00:29Z",
+      "duration_seconds": 4212,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/kMv00fTVAW8.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 654.0,
+          "label": "Nvidia CEO News and Stock Drop"
+        },
+        {
+          "t": 1127.0,
+          "label": "Quantum Computing Stocks"
+        },
+        {
+          "t": 1539.0,
+          "label": "Pump Fun Callout Drama"
+        },
+        {
+          "t": 2085.0,
+          "label": "Tokenizing Traders With Books"
+        },
+        {
+          "t": 2342.0,
+          "label": "Pudgy Penguins Flake Finder"
+        },
+        {
+          "t": 2559.0,
+          "label": "Blur Shutdown and NFT Loans"
+        },
+        {
+          "t": 2746.0,
+          "label": "Machi and Bored Ape Sales"
+        },
+        {
+          "t": 3133.0,
+          "label": "GVC Moods Reveal"
+        },
+        {
+          "t": 3526.0,
+          "label": "NYSE Picks Avalanche"
+        },
+        {
+          "t": 3928.0,
+          "label": "Rare GVC Moods Revealed"
         }
       ]
     },
@@ -1422,8 +1608,11 @@
     "urn:uuid:2393b810-0690-559e-bce5-74363d84735e": "u_znX3OxQpo",
     "urn:uuid:265638fe-ef44-58e4-97fb-c0a3057a45ec": "6LjPZWKql1k",
     "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4": "6Z-ZmmsmE3M",
+    "urn:uuid:3d8a8741-2c0d-5736-a0bf-af2643fe026a": "BGHBmraabzc",
+    "urn:uuid:4b5f97c4-0570-5564-af75-21756943d6fc": "oc8Njnr-Gvw",
     "urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d": "wxCVc4orEyY",
     "urn:uuid:5691f690-5c60-5f5b-a29f-8e681327beba": "QPq92x4iWWQ",
+    "urn:uuid:69c4cfc3-bde7-55c9-b397-9e6b7955b0af": "kMv00fTVAW8",
     "urn:uuid:73f9c12b-84d3-579f-be2b-53cda3d904b4": "DAeM8PG1VdA",
     "urn:uuid:8e957720-1a6c-520d-bd4f-eeac0491f471": "xICjNHQCZyM",
     "urn:uuid:a6cee768-6358-56ac-b8e1-ade71b9f5df7": "QZmr7XTeLv4",
@@ -1443,5 +1632,5 @@
     "urn:uuid:f795aa55-4967-5189-aeee-66bed961c9ad": "hGSFUJRYY8o",
     "urn:uuid:fee74b06-92e7-55db-b324-f4924157f913": "Yp8rijFWFws"
   },
-  "verified_at": "2026-12-17T11:41:03Z"
+  "verified_at": "2026-12-17T12:43:57Z"
 }
