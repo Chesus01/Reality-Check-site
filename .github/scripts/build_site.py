@@ -650,7 +650,7 @@ def render_home(episodes):
     if len(episodes) < 3 or "<!-- BUILD:home-latest -->" not in text:
         return False  # keep the last good list already in the page
     text = fill(text, "home-latest", "".join(ep_card(e) for e in episodes[:3]))
-    text = fill(text, "home-podcast", listen_section(audio_archive(), rows=3, portrait=True))
+    text = fill(text, "home-podcast", listen_section(audio_archive(), rows=3))
     text = fill(text, "hero-listen", hero_listen_links())
     return write_if_changed(path, text)
 

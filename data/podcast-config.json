@@ -24,7 +24,7 @@
       "url": "https://reality-check-with-chesus.chesus02.chatgpt.site/feed.xml"
     }
   },
-  "cover": "/assets/podcast-cover-square.jpg",
+  "cover": "/assets/podcast-cover-rc.jpg",
   "episode_links": {
     "_note": "Keyed by the permanent item GUID. Leave a link out and the show link is used instead.",
     "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4": {
@@ -36,6 +36,5 @@
       "apple": "https://podcasts.apple.com/us/podcast/books-and-robinhood-chain-talk-reality-check/id6848152798?i=1000807845922"
     }
   },
-  "cover_small": "/assets/podcast-cover-160.jpg",
-  "portrait": "/assets/podcast-portrait.jpg"
+  "cover_small": "/assets/podcast-cover-rc-160.jpg"
 }
