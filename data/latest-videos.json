@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "4ViaO8YA5IA",
+      "title": "Reality Check: AI vs Quantum",
+      "thumbnail": "https://i.ytimg.com/vi/4ViaO8YA5IA/maxresdefault.jpg"
+    },
+    {
       "id": "hGSFUJRYY8o",
       "title": "Reality Check: Bitcoin Bottom or Trap?",
       "thumbnail": "https://i.ytimg.com/vi/hGSFUJRYY8o/maxresdefault.jpg"
@@ -24,12 +29,7 @@
       "id": "xICjNHQCZyM",
       "title": "Reality Check: CPI Day, Fed Hikes, Robinhood Perps",
       "thumbnail": "https://i.ytimg.com/vi/xICjNHQCZyM/maxresdefault.jpg"
-    },
-    {
-      "id": "Zpm21mfnU3k",
-      "title": "Reality Check: Fed Day, SOMO Airdrop, Ape Chain",
-      "thumbnail": "https://i.ytimg.com/vi/Zpm21mfnU3k/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-12-16T23:54:20Z"
+  "updated": "2026-12-17T19:38:09Z"
 }
