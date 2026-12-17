@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:54:20Z",
+  "updated": "2026-12-17T05:25:19Z",
   "episodes": [
     {
       "id": "hGSFUJRYY8o",
@@ -717,10 +717,56 @@
       "published": "2026-12-01T16:00:56Z",
       "duration_seconds": 5093,
       "duration": "1h 24m",
-      "description": "Reality Check: Hooja Mint / Stocks for Xmas & Anthropic\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and live",
+      "description": "Reality Check: Hooja Mint / Stocks for Xmas & Anthropic\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nChapters\n00:00:00 Intro\n00:15:16 Bitcoin Relief Rally\n00:20:31 CardWall Prize Campaigns\n00:30:45 One Piece Fan Service Debate\n00:33:50 Million Dollar Pokemon Collections\n00:44:24 CardWall Kiosks in Stores\n00:53:02 Cards as a Crypto Safety Net\n01:01:46",
       "thumbnail": "https://i.ytimg.com/vi/q1vKaR1mxVs/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 916,
+          "time": "00:15:16",
+          "label": "Bitcoin Relief Rally"
+        },
+        {
+          "t": 1231,
+          "time": "00:20:31",
+          "label": "CardWall Prize Campaigns"
+        },
+        {
+          "t": 1845,
+          "time": "00:30:45",
+          "label": "One Piece Fan Service Debate"
+        },
+        {
+          "t": 2030,
+          "time": "00:33:50",
+          "label": "Million Dollar Pokemon Collections"
+        },
+        {
+          "t": 2664,
+          "time": "00:44:24",
+          "label": "CardWall Kiosks in Stores"
+        },
+        {
+          "t": 3182,
+          "time": "00:53:02",
+          "label": "Cards as a Crypto Safety Net"
+        },
+        {
+          "t": 3706,
+          "time": "01:01:46",
+          "label": "Gifting Tokenized Stocks by Email"
+        },
+        {
+          "t": 4536,
+          "time": "01:15:36",
+          "label": "Hooja Mint and Anvil Launch"
+        }
+      ],
       "tags": [
         "Crypto & Markets",
         "NFTs & Culture",
@@ -733,10 +779,56 @@
       "published": "2026-11-30T16:01:35Z",
       "duration_seconds": 3726,
       "duration": "1h 2m",
-      "description": "Extreme fear, Q Day, Monero and WLFI, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X",
+      "description": "Extreme fear, Q Day, Monero and WLFI, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nChapters\n00:00:00 Intro\n00:10:20 WLFI Token Crash\n00:16:03 Bitcoin and Monero Prices\n00:19:47 AI Cryptography Rumors and Q Day\n00:29:13 AI Stocks and Market Risk\n00:31:19 NFT Mints and Suited Apes\n00:35:50 Hooja Mint Preview\n00:41:09 O",
       "thumbnail": "https://i.ytimg.com/vi/Ds5SlL4ppdE/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 620,
+          "time": "00:10:20",
+          "label": "WLFI Token Crash"
+        },
+        {
+          "t": 963,
+          "time": "00:16:03",
+          "label": "Bitcoin and Monero Prices"
+        },
+        {
+          "t": 1187,
+          "time": "00:19:47",
+          "label": "AI Cryptography Rumors and Q Day"
+        },
+        {
+          "t": 1753,
+          "time": "00:29:13",
+          "label": "AI Stocks and Market Risk"
+        },
+        {
+          "t": 1879,
+          "time": "00:31:19",
+          "label": "NFT Mints and Suited Apes"
+        },
+        {
+          "t": 2150,
+          "time": "00:35:50",
+          "label": "Hooja Mint Preview"
+        },
+        {
+          "t": 2469,
+          "time": "00:41:09",
+          "label": "Otherside Racing NFTs"
+        },
+        {
+          "t": 2757,
+          "time": "00:45:57",
+          "label": "Onchain Heroes Update"
+        }
+      ],
       "tags": []
     },
     {
@@ -745,10 +837,61 @@
       "published": "2026-11-28T18:41:38Z",
       "duration_seconds": 4387,
       "duration": "1h 13m",
-      "description": "Markets down, vibes up, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and li",
+      "description": "Markets down, vibes up, live with the Reality Check crew.\n\nChapters\n00:00:00 Intro\n00:11:11 Smart LP V2 Launch\n00:13:29 Trump Token Selloff\n00:16:11 AI Cryptography Market Fears\n00:25:48 How Bitcoin Upgrades Work\n00:37:44 Trading the Bear Market\n00:45:11 Smart LP V2 and Trading Books\n00:55:00 NFTs and VeeFriends\n01:02:22 Lost Crypto Wallets\n01:05:21 Trading Crypto Full Time\n\nToday's partners: The ",
       "thumbnail": "https://i.ytimg.com/vi/4V5QB8D7DFc/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 671,
+          "time": "00:11:11",
+          "label": "Smart LP V2 Launch"
+        },
+        {
+          "t": 809,
+          "time": "00:13:29",
+          "label": "Trump Token Selloff"
+        },
+        {
+          "t": 971,
+          "time": "00:16:11",
+          "label": "AI Cryptography Market Fears"
+        },
+        {
+          "t": 1548,
+          "time": "00:25:48",
+          "label": "How Bitcoin Upgrades Work"
+        },
+        {
+          "t": 2264,
+          "time": "00:37:44",
+          "label": "Trading the Bear Market"
+        },
+        {
+          "t": 2711,
+          "time": "00:45:11",
+          "label": "Smart LP V2 and Trading Books"
+        },
+        {
+          "t": 3300,
+          "time": "00:55:00",
+          "label": "NFTs and VeeFriends"
+        },
+        {
+          "t": 3742,
+          "time": "01:02:22",
+          "label": "Lost Crypto Wallets"
+        },
+        {
+          "t": 3921,
+          "time": "01:05:21",
+          "label": "Trading Crypto Full Time"
+        }
+      ],
       "tags": [
         "Crypto & Markets"
       ]
@@ -759,10 +902,71 @@
       "published": "2026-11-27T16:01:15Z",
       "duration_seconds": 5354,
       "duration": "1h 29m",
-      "description": "Black Friday $BTC and the day's news, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X",
+      "description": "Black Friday $BTC and the day's news, live with the Reality Check crew.\n\nChapters\n00:00:00 Intro\n00:09:33 Black Friday Market Check\n00:13:07 Why Memecoins Stopped Running\n00:24:02 SpaceX Trade and Memecoin Risk\n00:33:29 Monero Delisting and Privacy Coins\n00:38:38 Community Cancer Fundraiser\n00:46:03 Bearish Feed the Bear Game\n00:59:43 Black Friday Shopping Stories\n01:05:12 XRP NFT Ecosystem\n01:07:",
       "thumbnail": "https://i.ytimg.com/vi/JJo2WJFWg1o/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 573,
+          "time": "00:09:33",
+          "label": "Black Friday Market Check"
+        },
+        {
+          "t": 787,
+          "time": "00:13:07",
+          "label": "Why Memecoins Stopped Running"
+        },
+        {
+          "t": 1442,
+          "time": "00:24:02",
+          "label": "SpaceX Trade and Memecoin Risk"
+        },
+        {
+          "t": 2009,
+          "time": "00:33:29",
+          "label": "Monero Delisting and Privacy Coins"
+        },
+        {
+          "t": 2318,
+          "time": "00:38:38",
+          "label": "Community Cancer Fundraiser"
+        },
+        {
+          "t": 2763,
+          "time": "00:46:03",
+          "label": "Bearish Feed the Bear Game"
+        },
+        {
+          "t": 3583,
+          "time": "00:59:43",
+          "label": "Black Friday Shopping Stories"
+        },
+        {
+          "t": 3912,
+          "time": "01:05:12",
+          "label": "XRP NFT Ecosystem"
+        },
+        {
+          "t": 4063,
+          "time": "01:07:43",
+          "label": "Stock Tokens on Robinhood Chain"
+        },
+        {
+          "t": 4644,
+          "time": "01:17:24",
+          "label": "Upcoming Launches"
+        },
+        {
+          "t": 4877,
+          "time": "01:21:17",
+          "label": "Cowboys Thanksgiving Loss"
+        }
+      ],
       "tags": [
         "Crypto & Markets"
       ]
@@ -773,10 +977,101 @@
       "published": "2026-11-25T15:01:58Z",
       "duration_seconds": 10567,
       "duration": "2h 56m",
-      "description": "Trading with SimpleFarmer, plus SOMO is back, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM ",
+      "description": "Trading with SimpleFarmer, plus SOMO is back, live with the Reality Check crew.\n\nChapters\n00:00:00 Intro\n00:07:30 StonkBrokers Trading Platform\n00:17:34 Solo Vaults Explained\n00:26:30 Staking and Strike Prices\n00:37:05 Earning ETH on Stock Tokens\n00:46:20 Why Trade ETH Options\n00:49:20 Live ETH Options Trade\n01:08:04 Back Live on Spaces\n01:10:09 SOMO Is Back\n01:42:19 Ansem Wallet Hack Questions\n01",
       "thumbnail": "https://i.ytimg.com/vi/GUE1QRg4l2k/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 450,
+          "time": "00:07:30",
+          "label": "StonkBrokers Trading Platform"
+        },
+        {
+          "t": 1054,
+          "time": "00:17:34",
+          "label": "Solo Vaults Explained"
+        },
+        {
+          "t": 1590,
+          "time": "00:26:30",
+          "label": "Staking and Strike Prices"
+        },
+        {
+          "t": 2225,
+          "time": "00:37:05",
+          "label": "Earning ETH on Stock Tokens"
+        },
+        {
+          "t": 2780,
+          "time": "00:46:20",
+          "label": "Why Trade ETH Options"
+        },
+        {
+          "t": 2960,
+          "time": "00:49:20",
+          "label": "Live ETH Options Trade"
+        },
+        {
+          "t": 4084,
+          "time": "01:08:04",
+          "label": "Back Live on Spaces"
+        },
+        {
+          "t": 4209,
+          "time": "01:10:09",
+          "label": "SOMO Is Back"
+        },
+        {
+          "t": 6139,
+          "time": "01:42:19",
+          "label": "Ansem Wallet Hack Questions"
+        },
+        {
+          "t": 6437,
+          "time": "01:47:17",
+          "label": "Government Agency Hacks"
+        },
+        {
+          "t": 6853,
+          "time": "01:54:13",
+          "label": "SOMO and Portal History"
+        },
+        {
+          "t": 7448,
+          "time": "02:04:08",
+          "label": "Trading Books vs Copy Trading"
+        },
+        {
+          "t": 7595,
+          "time": "02:06:35",
+          "label": "Decentralization Debate"
+        },
+        {
+          "t": 7946,
+          "time": "02:12:26",
+          "label": "Jobs and Global Finance"
+        },
+        {
+          "t": 8439,
+          "time": "02:20:39",
+          "label": "AI and GPUs as Currency"
+        },
+        {
+          "t": 8882,
+          "time": "02:28:02",
+          "label": "Thanksgiving Plans"
+        },
+        {
+          "t": 9087,
+          "time": "02:31:27",
+          "label": "Testing the Stream Chat Ticker"
+        }
+      ],
       "tags": [
         "Crypto & Markets"
       ]
@@ -787,10 +1082,66 @@
       "published": "2026-11-24T16:01:13Z",
       "duration_seconds": 4484,
       "duration": "1h 14m",
-      "description": "The Ansem hack and whether $BTC has hit a bottom, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 1",
+      "description": "The Ansem hack and whether $BTC has hit a bottom, live with the Reality Check crew.\n\nChapters\n00:00:00 Intro\n00:07:21 US Stock Market Selloff\n00:11:34 Memecoin Market Struggles\n00:20:57 Ansem Wallet Hack Questions\n00:27:16 Korea Crypto Regulation\n00:30:23 Backpack and Stock Tokens\n00:34:59 Building a Cash Reserve\n00:37:51 Onchain Options Trading\n00:45:12 NFT Mints and Hooja Date\n00:51:16 Future of",
       "thumbnail": "https://i.ytimg.com/vi/nBQ0bEtS57s/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 441,
+          "time": "00:07:21",
+          "label": "US Stock Market Selloff"
+        },
+        {
+          "t": 694,
+          "time": "00:11:34",
+          "label": "Memecoin Market Struggles"
+        },
+        {
+          "t": 1257,
+          "time": "00:20:57",
+          "label": "Ansem Wallet Hack Questions"
+        },
+        {
+          "t": 1636,
+          "time": "00:27:16",
+          "label": "Korea Crypto Regulation"
+        },
+        {
+          "t": 1823,
+          "time": "00:30:23",
+          "label": "Backpack and Stock Tokens"
+        },
+        {
+          "t": 2099,
+          "time": "00:34:59",
+          "label": "Building a Cash Reserve"
+        },
+        {
+          "t": 2271,
+          "time": "00:37:51",
+          "label": "Onchain Options Trading"
+        },
+        {
+          "t": 2712,
+          "time": "00:45:12",
+          "label": "NFT Mints and Hooja Date"
+        },
+        {
+          "t": 3076,
+          "time": "00:51:16",
+          "label": "Future of Tokenized Stocks"
+        },
+        {
+          "t": 4044,
+          "time": "01:07:24",
+          "label": "Options Trading Lesson Preview"
+        }
+      ],
       "tags": [
         "Crypto & Markets"
       ]
@@ -801,10 +1152,81 @@
       "published": "2026-11-23T16:01:20Z",
       "duration_seconds": 5681,
       "duration": "1h 34m",
-      "description": "Hooja on OS, Jensen reinstated by Nvidia and Kraken's $17K $BTC, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday thro",
+      "description": "Hooja on OS, Jensen reinstated by Nvidia and Kraken's $17K $BTC, live with the Reality Check crew.\n\nChapters\n00:00:00 Intro\n00:06:58 Jensen Huang Back at Nvidia\n00:14:32 AI in Everyday Life\n00:20:55 Bitcoin and Crypto Rally\n00:23:49 NFT Market and Bored Apes\n00:29:18 Kraken $17K Bitcoin Wick\n00:32:13 Hooja Moves to OpenSea\n00:40:49 Hooja Mint Phases and Supply\n00:43:27 Growing the Hooja IP\n00:55:4",
       "thumbnail": "https://i.ytimg.com/vi/QZmr7XTeLv4/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 418,
+          "time": "00:06:58",
+          "label": "Jensen Huang Back at Nvidia"
+        },
+        {
+          "t": 872,
+          "time": "00:14:32",
+          "label": "AI in Everyday Life"
+        },
+        {
+          "t": 1255,
+          "time": "00:20:55",
+          "label": "Bitcoin and Crypto Rally"
+        },
+        {
+          "t": 1429,
+          "time": "00:23:49",
+          "label": "NFT Market and Bored Apes"
+        },
+        {
+          "t": 1758,
+          "time": "00:29:18",
+          "label": "Kraken $17K Bitcoin Wick"
+        },
+        {
+          "t": 1933,
+          "time": "00:32:13",
+          "label": "Hooja Moves to OpenSea"
+        },
+        {
+          "t": 2449,
+          "time": "00:40:49",
+          "label": "Hooja Mint Phases and Supply"
+        },
+        {
+          "t": 2607,
+          "time": "00:43:27",
+          "label": "Growing the Hooja IP"
+        },
+        {
+          "t": 3344,
+          "time": "00:55:44",
+          "label": "Avoiding Mint Day Problems"
+        },
+        {
+          "t": 3999,
+          "time": "01:06:39",
+          "label": "Hooja Merch and Fantasy Fans"
+        },
+        {
+          "t": 4370,
+          "time": "01:12:50",
+          "label": "Hooja Badges and Community"
+        },
+        {
+          "t": 4549,
+          "time": "01:15:49",
+          "label": "AI Content Backlash"
+        },
+        {
+          "t": 5262,
+          "time": "01:27:42",
+          "label": "Robinhood Chain Mint Timing"
+        }
+      ],
       "tags": [
         "Crypto & Markets",
         "AI & Tech"

@@ -441,6 +441,76 @@
         }
       ]
     },
+    "urn:uuid:a6cee768-6358-56ac-b8e1-ade71b9f5df7": {
+      "guid": "urn:uuid:a6cee768-6358-56ac-b8e1-ade71b9f5df7",
+      "video_id": "QZmr7XTeLv4",
+      "title": "Jensen Reinstated by Nvidia and Kraken's $17K $BTC | Reality Check",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/QZmr7XTeLv4.mp3",
+      "type": "audio/mpeg",
+      "length": 90897024,
+      "published": "2026-11-23T16:01:20Z",
+      "duration_seconds": 5681,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/QZmr7XTeLv4.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 418.0,
+          "label": "Jensen Huang Back at Nvidia"
+        },
+        {
+          "t": 872.0,
+          "label": "AI in Everyday Life"
+        },
+        {
+          "t": 1255.0,
+          "label": "Bitcoin and Crypto Rally"
+        },
+        {
+          "t": 1429.0,
+          "label": "NFT Market and Bored Apes"
+        },
+        {
+          "t": 1758.0,
+          "label": "Kraken $17K Bitcoin Wick"
+        },
+        {
+          "t": 1933.0,
+          "label": "Hooja Moves to OpenSea"
+        },
+        {
+          "t": 2449.0,
+          "label": "Hooja Mint Phases and Supply"
+        },
+        {
+          "t": 2607.0,
+          "label": "Growing the Hooja IP"
+        },
+        {
+          "t": 3344.0,
+          "label": "Avoiding Mint Day Problems"
+        },
+        {
+          "t": 3999.0,
+          "label": "Hooja Merch and Fantasy Fans"
+        },
+        {
+          "t": 4370.0,
+          "label": "Hooja Badges and Community"
+        },
+        {
+          "t": 4549.0,
+          "label": "AI Content Backlash"
+        },
+        {
+          "t": 5262.0,
+          "label": "Robinhood Chain Mint Timing"
+        }
+      ]
+    },
     "urn:uuid:b0cae25e-2cea-5e90-999a-9d67151c0b3e": {
       "guid": "urn:uuid:b0cae25e-2cea-5e90-999a-9d67151c0b3e",
       "video_id": "7mr5FJ33MYU",
@@ -615,6 +685,56 @@
         }
       ]
     },
+    "urn:uuid:c543150d-5536-549d-a3af-2544897402f4": {
+      "guid": "urn:uuid:c543150d-5536-549d-a3af-2544897402f4",
+      "video_id": "q1vKaR1mxVs",
+      "title": "Reality Check: Hooja Mint / Stocks for Xmas & Anthropic",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/q1vKaR1mxVs.mp3",
+      "type": "audio/mpeg",
+      "length": 81480192,
+      "published": "2026-12-01T16:00:56Z",
+      "duration_seconds": 5092,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/q1vKaR1mxVs.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 916.0,
+          "label": "Bitcoin Relief Rally"
+        },
+        {
+          "t": 1231.0,
+          "label": "CardWall Prize Campaigns"
+        },
+        {
+          "t": 1845.0,
+          "label": "One Piece Fan Service Debate"
+        },
+        {
+          "t": 2030.0,
+          "label": "Million Dollar Pokemon Collections"
+        },
+        {
+          "t": 2664.0,
+          "label": "CardWall Kiosks in Stores"
+        },
+        {
+          "t": 3182.0,
+          "label": "Cards as a Crypto Safety Net"
+        },
+        {
+          "t": 3706.0,
+          "label": "Gifting Tokenized Stocks by Email"
+        },
+        {
+          "t": 4536.0,
+          "label": "Hooja Mint and Anvil Launch"
+        }
+      ]
+    },
     "urn:uuid:cd1ec2bd-54bc-5f6d-90dc-4f367d7d7a18": {
       "guid": "urn:uuid:cd1ec2bd-54bc-5f6d-90dc-4f367d7d7a18",
       "video_id": "lNKfx3UIIxU",
@@ -773,6 +893,64 @@
         }
       ]
     },
+    "urn:uuid:eb15237d-4f85-59e3-b158-7815ed0d93fe": {
+      "guid": "urn:uuid:eb15237d-4f85-59e3-b158-7815ed0d93fe",
+      "video_id": "nBQ0bEtS57s",
+      "title": "Ansem Hack and a $BTC Bottom? | Reality Check",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/nBQ0bEtS57s.mp3",
+      "type": "audio/mpeg",
+      "length": 71734272,
+      "published": "2026-11-24T16:01:13Z",
+      "duration_seconds": 4483,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/nBQ0bEtS57s.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 441.0,
+          "label": "US Stock Market Selloff"
+        },
+        {
+          "t": 694.0,
+          "label": "Memecoin Market Struggles"
+        },
+        {
+          "t": 1257.0,
+          "label": "Ansem Wallet Hack Questions"
+        },
+        {
+          "t": 1636.0,
+          "label": "Korea Crypto Regulation"
+        },
+        {
+          "t": 1823.0,
+          "label": "Backpack and Stock Tokens"
+        },
+        {
+          "t": 2099.0,
+          "label": "Building a Cash Reserve"
+        },
+        {
+          "t": 2271.0,
+          "label": "Onchain Options Trading"
+        },
+        {
+          "t": 2712.0,
+          "label": "NFT Mints and Hooja Date"
+        },
+        {
+          "t": 3076.0,
+          "label": "Future of Tokenized Stocks"
+        },
+        {
+          "t": 4044.0,
+          "label": "Options Trading Lesson Preview"
+        }
+      ]
+    },
     "urn:uuid:edfbee05-bc32-5353-ad7f-141e154956d4": {
       "guid": "urn:uuid:edfbee05-bc32-5353-ad7f-141e154956d4",
       "video_id": "dAZsxfC2iHM",
@@ -874,6 +1052,122 @@
         {
           "t": 3757.0,
           "label": "Season 1 game contest"
+        }
+      ]
+    },
+    "urn:uuid:f4c63c0d-cc8d-5c77-819f-a3cb8dab326a": {
+      "guid": "urn:uuid:f4c63c0d-cc8d-5c77-819f-a3cb8dab326a",
+      "video_id": "JJo2WJFWg1o",
+      "title": "Black Friday $BTC and News | Reality Check",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/JJo2WJFWg1o.mp3",
+      "type": "audio/mpeg",
+      "length": 85616640,
+      "published": "2026-11-27T16:01:15Z",
+      "duration_seconds": 5351,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/JJo2WJFWg1o.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 570.0,
+          "label": "Black Friday Market Check"
+        },
+        {
+          "t": 784.0,
+          "label": "Why Memecoins Stopped Running"
+        },
+        {
+          "t": 1439.0,
+          "label": "SpaceX Trade and Memecoin Risk"
+        },
+        {
+          "t": 2006.0,
+          "label": "Monero Delisting and Privacy Coins"
+        },
+        {
+          "t": 2315.0,
+          "label": "Community Cancer Fundraiser"
+        },
+        {
+          "t": 2760.0,
+          "label": "Bearish Feed the Bear Game"
+        },
+        {
+          "t": 3580.0,
+          "label": "Black Friday Shopping Stories"
+        },
+        {
+          "t": 3909.0,
+          "label": "XRP NFT Ecosystem"
+        },
+        {
+          "t": 4060.0,
+          "label": "Stock Tokens on Robinhood Chain"
+        },
+        {
+          "t": 4641.0,
+          "label": "Upcoming Launches"
+        },
+        {
+          "t": 4874.0,
+          "label": "Cowboys Thanksgiving Loss"
+        }
+      ]
+    },
+    "urn:uuid:f776034a-cfad-54dd-bf5c-d22d17f5b8b1": {
+      "guid": "urn:uuid:f776034a-cfad-54dd-bf5c-d22d17f5b8b1",
+      "video_id": "4V5QB8D7DFc",
+      "title": "Markets Down, Vibes Up | Reality Check",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/4V5QB8D7DFc.mp3",
+      "type": "audio/mpeg",
+      "length": 70189440,
+      "published": "2026-11-28T18:41:38Z",
+      "duration_seconds": 4387,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/4V5QB8D7DFc.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 671.0,
+          "label": "Smart LP V2 Launch"
+        },
+        {
+          "t": 809.0,
+          "label": "Trump Token Selloff"
+        },
+        {
+          "t": 971.0,
+          "label": "AI Cryptography Market Fears"
+        },
+        {
+          "t": 1548.0,
+          "label": "How Bitcoin Upgrades Work"
+        },
+        {
+          "t": 2264.0,
+          "label": "Trading the Bear Market"
+        },
+        {
+          "t": 2711.0,
+          "label": "Smart LP V2 and Trading Books"
+        },
+        {
+          "t": 3300.0,
+          "label": "NFTs and VeeFriends"
+        },
+        {
+          "t": 3742.0,
+          "label": "Lost Crypto Wallets"
+        },
+        {
+          "t": 3921.0,
+          "label": "Trading Crypto Full Time"
         }
       ]
     },
@@ -1015,16 +1309,21 @@
     "urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d": "wxCVc4orEyY",
     "urn:uuid:73f9c12b-84d3-579f-be2b-53cda3d904b4": "DAeM8PG1VdA",
     "urn:uuid:8e957720-1a6c-520d-bd4f-eeac0491f471": "xICjNHQCZyM",
+    "urn:uuid:a6cee768-6358-56ac-b8e1-ade71b9f5df7": "QZmr7XTeLv4",
     "urn:uuid:b0cae25e-2cea-5e90-999a-9d67151c0b3e": "7mr5FJ33MYU",
     "urn:uuid:c3a1f6f3-c5e3-5dda-8cfe-52fed5a983fd": "Zpm21mfnU3k",
     "urn:uuid:c4ed2675-a744-558c-8105-503a64afc2f3": "GCX-o3Gm1iE",
+    "urn:uuid:c543150d-5536-549d-a3af-2544897402f4": "q1vKaR1mxVs",
     "urn:uuid:cd1ec2bd-54bc-5f6d-90dc-4f367d7d7a18": "lNKfx3UIIxU",
     "urn:uuid:db94bb01-1c85-55f9-b3f1-4c95b0bc4cb0": "R21ikie2fcw",
     "urn:uuid:debd81e7-d439-5063-80e7-eded507c400d": "aijAlXaz_QM",
+    "urn:uuid:eb15237d-4f85-59e3-b158-7815ed0d93fe": "nBQ0bEtS57s",
     "urn:uuid:edfbee05-bc32-5353-ad7f-141e154956d4": "dAZsxfC2iHM",
     "urn:uuid:f1e6e6fb-b276-5124-941b-ab48249534c2": "aOkYEheoh_w",
+    "urn:uuid:f4c63c0d-cc8d-5c77-819f-a3cb8dab326a": "JJo2WJFWg1o",
+    "urn:uuid:f776034a-cfad-54dd-bf5c-d22d17f5b8b1": "4V5QB8D7DFc",
     "urn:uuid:f795aa55-4967-5189-aeee-66bed961c9ad": "hGSFUJRYY8o",
     "urn:uuid:fee74b06-92e7-55db-b324-f4924157f913": "Yp8rijFWFws"
   },
-  "verified_at": "2026-12-16T23:54:20Z"
+  "verified_at": "2026-12-17T05:25:19Z"
 }
