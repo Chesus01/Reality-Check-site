@@ -614,12 +614,13 @@ def render_watch(episodes, shorts, interviews, archive_ids):
     latest = episodes[0]
     latest_desc = esc(summary(latest.get("description", "")))
     featured = (
-        f'<div class="featured-grid"><div>{lite_player(latest, "lite-yt featured-player")}</div>'
+        f'<div class="featured-grid"><div class="featured-main">{lite_player(latest, "lite-yt featured-player")}</div>'
         f'<div class="featured-info"><div class="featured-label">&#9654; Latest episode</div>'
         f'<h2 class="featured-title"><a href="/watch/{latest["id"]}/">{esc(latest["title"])}</a></h2>'
         f'<div class="ep-meta-line">{nice_date(latest.get("published", ""))} &middot; {esc(latest.get("duration", ""))}</div>'
         f'<p class="featured-desc">{latest_desc}</p>'
-        f'{chapters_list(latest)}{share_buttons(latest)}{audio_block(AUDIO.get(latest["id"]))}{shorts_strip()}</div></div>'
+        f'{chapters_list(latest)}{share_buttons(latest)}{shorts_strip()}</div></div>'
+        f'{audio_block(AUDIO.get(latest["id"])).replace('class="ep-audio"', 'class="ep-audio featured-audio"', 1)}'
     )
     data = [{
         "id": e["id"], "title": e["title"], "published": e.get("published", ""), "date": nice_date(e.get("published", "")),

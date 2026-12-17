@@ -259,3 +259,15 @@
   .listen-art .listen-cover, .listen-art.is-portrait .listen-square { width:100%; height:auto; aspect-ratio:1/1; }
   .ep-audio-cover { width:56px; height:56px; }
 }
+
+/* Audio card under the video; compact two column chapters */
+.featured-main { display:flex; flex-direction:column; gap:18px; min-width:0; }
+.featured-audio { margin-top:28px; }
+.audio-chapters ol { display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:2px 10px; max-height:232px; color-scheme:dark; scrollbar-width:thin; scrollbar-color:rgba(249,115,22,0.55) transparent; padding-right:4px; }
+.audio-chapters ol::-webkit-scrollbar { width:6px; }
+.audio-chapters ol::-webkit-scrollbar-thumb { background:rgba(249,115,22,0.55); border-radius:6px; }
+.audio-chapters ol::-webkit-scrollbar-track { background:transparent; }
+.audio-chapter { padding:6px 10px; font-size:13.5px; align-items:baseline; }
+.audio-chapter .ch-time { min-width:58px; font-size:12.5px; }
+.audio-chapter .ch-label { min-width:0; line-height:1.35; }
+@media (max-width:700px) { .audio-chapters ol { grid-template-columns:1fr; } }
