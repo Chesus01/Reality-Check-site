@@ -341,6 +341,60 @@
         }
       ]
     },
+    "urn:uuid:5691f690-5c60-5f5b-a29f-8e681327beba": {
+      "guid": "urn:uuid:5691f690-5c60-5f5b-a29f-8e681327beba",
+      "video_id": "QPq92x4iWWQ",
+      "title": "Anthropic $ANT and GTA 6 | Reality Check",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/QPq92x4iWWQ.mp3",
+      "type": "audio/mpeg",
+      "length": 66544512,
+      "published": "2026-11-19T16:01:31Z",
+      "duration_seconds": 4159,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/QPq92x4iWWQ.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 461.0,
+          "label": "Playing GTA 6 on Launch Night"
+        },
+        {
+          "t": 662.0,
+          "label": "Bitcoin and ETF Outflows"
+        },
+        {
+          "t": 1304.0,
+          "label": "GTA 6 Memecoins"
+        },
+        {
+          "t": 1832.0,
+          "label": "CardWall YouTube Giveaway"
+        },
+        {
+          "t": 2028.0,
+          "label": "189 ETH Mutant Ape Sale"
+        },
+        {
+          "t": 2391.0,
+          "label": "CardWall Duck Race and Pulls"
+        },
+        {
+          "t": 2854.0,
+          "label": "AMD Stock Drop"
+        },
+        {
+          "t": 3028.0,
+          "label": "Anthropic IPO Starts Trading"
+        },
+        {
+          "t": 3393.0,
+          "label": "Backstage Pass CardWall Pulls"
+        }
+      ]
+    },
     "urn:uuid:73f9c12b-84d3-579f-be2b-53cda3d904b4": {
       "guid": "urn:uuid:73f9c12b-84d3-579f-be2b-53cda3d904b4",
       "video_id": "DAeM8PG1VdA",
@@ -893,6 +947,68 @@
         }
       ]
     },
+    "urn:uuid:df56a381-b0ec-5d7b-9a5a-7413b86f2ace": {
+      "guid": "urn:uuid:df56a381-b0ec-5d7b-9a5a-7413b86f2ace",
+      "video_id": "h1o6ZNFyR_M",
+      "title": "The Anthropic IPO and Nvidia | Reality Check",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/h1o6ZNFyR_M.mp3",
+      "type": "audio/mpeg",
+      "length": 83726592,
+      "published": "2026-11-18T16:00:40Z",
+      "duration_seconds": 5233,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/h1o6ZNFyR_M.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 519.0,
+          "label": "GTA 6 Release Hype"
+        },
+        {
+          "t": 1044.0,
+          "label": "Unvault Mint Issues"
+        },
+        {
+          "t": 1198.0,
+          "label": "StonkBrokers Options Platform"
+        },
+        {
+          "t": 1580.0,
+          "label": "Backpack and Stock Tokens"
+        },
+        {
+          "t": 1853.0,
+          "label": "Banks and Tokenized Stocks"
+        },
+        {
+          "t": 2294.0,
+          "label": "Stock Token Rules in the US"
+        },
+        {
+          "t": 3091.0,
+          "label": "Stock Token Liquidity"
+        },
+        {
+          "t": 3411.0,
+          "label": "Are Memecoins Dead"
+        },
+        {
+          "t": 3842.0,
+          "label": "Bearish Thanksgiving Game"
+        },
+        {
+          "t": 4108.0,
+          "label": "GTA 6 City Coin Frenzy"
+        },
+        {
+          "t": 4500.0,
+          "label": "CardWall Giveaway"
+        }
+      ]
+    },
     "urn:uuid:eb15237d-4f85-59e3-b158-7815ed0d93fe": {
       "guid": "urn:uuid:eb15237d-4f85-59e3-b158-7815ed0d93fe",
       "video_id": "nBQ0bEtS57s",
@@ -1307,6 +1423,7 @@
     "urn:uuid:265638fe-ef44-58e4-97fb-c0a3057a45ec": "6LjPZWKql1k",
     "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4": "6Z-ZmmsmE3M",
     "urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d": "wxCVc4orEyY",
+    "urn:uuid:5691f690-5c60-5f5b-a29f-8e681327beba": "QPq92x4iWWQ",
     "urn:uuid:73f9c12b-84d3-579f-be2b-53cda3d904b4": "DAeM8PG1VdA",
     "urn:uuid:8e957720-1a6c-520d-bd4f-eeac0491f471": "xICjNHQCZyM",
     "urn:uuid:a6cee768-6358-56ac-b8e1-ade71b9f5df7": "QZmr7XTeLv4",
@@ -1317,6 +1434,7 @@
     "urn:uuid:cd1ec2bd-54bc-5f6d-90dc-4f367d7d7a18": "lNKfx3UIIxU",
     "urn:uuid:db94bb01-1c85-55f9-b3f1-4c95b0bc4cb0": "R21ikie2fcw",
     "urn:uuid:debd81e7-d439-5063-80e7-eded507c400d": "aijAlXaz_QM",
+    "urn:uuid:df56a381-b0ec-5d7b-9a5a-7413b86f2ace": "h1o6ZNFyR_M",
     "urn:uuid:eb15237d-4f85-59e3-b158-7815ed0d93fe": "nBQ0bEtS57s",
     "urn:uuid:edfbee05-bc32-5353-ad7f-141e154956d4": "dAZsxfC2iHM",
     "urn:uuid:f1e6e6fb-b276-5124-941b-ab48249534c2": "aOkYEheoh_w",
@@ -1325,5 +1443,5 @@
     "urn:uuid:f795aa55-4967-5189-aeee-66bed961c9ad": "hGSFUJRYY8o",
     "urn:uuid:fee74b06-92e7-55db-b324-f4924157f913": "Yp8rijFWFws"
   },
-  "verified_at": "2026-12-17T05:25:19Z"
+  "verified_at": "2026-12-17T11:41:03Z"
 }

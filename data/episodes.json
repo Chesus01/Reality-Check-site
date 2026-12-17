@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17T05:25:19Z",
+  "updated": "2026-12-17T11:41:03Z",
   "episodes": [
     {
       "id": "hGSFUJRYY8o",
       "title": "Reality Check: Bitcoin Bottom or Trap?",
       "published": "2026-12-16T16:01:11Z",
-      "duration_seconds": 6034,
+      "duration_seconds": 6041,
       "duration": "1h 40m",
       "description": "Reality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nEvery show includes 10 to 15 minutes on Pokémon, One Piece and spor",
       "thumbnail": "https://i.ytimg.com/vi/hGSFUJRYY8o/maxresdefault.jpg",
@@ -1238,10 +1238,76 @@
       "published": "2026-11-20T16:01:56Z",
       "duration_seconds": 6754,
       "duration": "1h 52m",
-      "description": "Anthropic's $ANT, crypto bleeding while AI feasts, and building great DeFi tech, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\n",
+      "description": "Anthropic's $ANT, crypto bleeding while AI feasts, and building great DeFi tech, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nChapters\n00:00:00 Intro\n00:08:30 Night Spaces Idea\n00:24:08 GTA 6 Token Crash\n00:26:40 Unvault Debugs Mint Reaction\n00:29:17 Fixing the Stream Audio\n00:38:48 Why the Debugs Mint Struggled\n00:4",
       "thumbnail": "https://i.ytimg.com/vi/wQvQxAfNVbs/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 510,
+          "time": "00:08:30",
+          "label": "Night Spaces Idea"
+        },
+        {
+          "t": 1448,
+          "time": "00:24:08",
+          "label": "GTA 6 Token Crash"
+        },
+        {
+          "t": 1600,
+          "time": "00:26:40",
+          "label": "Unvault Debugs Mint Reaction"
+        },
+        {
+          "t": 1757,
+          "time": "00:29:17",
+          "label": "Fixing the Stream Audio"
+        },
+        {
+          "t": 2328,
+          "time": "00:38:48",
+          "label": "Why the Debugs Mint Struggled"
+        },
+        {
+          "t": 2833,
+          "time": "00:47:13",
+          "label": "Should Projects Mint on Unvault"
+        },
+        {
+          "t": 3369,
+          "time": "00:56:09",
+          "label": "Anvil Launches vs Free Mints"
+        },
+        {
+          "t": 3814,
+          "time": "01:03:34",
+          "label": "StonkBrokers Roadmap"
+        },
+        {
+          "t": 4223,
+          "time": "01:10:23",
+          "label": "Supporting Community Launches"
+        },
+        {
+          "t": 4702,
+          "time": "01:18:22",
+          "label": "Sunrise and Stock Tokens"
+        },
+        {
+          "t": 5291,
+          "time": "01:28:11",
+          "label": "StonkBrokers Token Outlook"
+        },
+        {
+          "t": 5590,
+          "time": "01:33:10",
+          "label": "CardWall Giveaways"
+        }
+      ],
       "tags": [
         "Crypto & Markets",
         "AI & Tech"
@@ -1253,10 +1319,61 @@
       "published": "2026-11-19T16:01:31Z",
       "duration_seconds": 4159,
       "duration": "1h 9m",
-      "description": "Anthropic's $ANT and the GTA 6 news, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X ",
+      "description": "Anthropic's $ANT and the GTA 6 news, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nChapters\n00:00:00 Intro\n00:07:41 Playing GTA 6 on Launch Night\n00:11:02 Bitcoin and ETF Outflows\n00:21:44 GTA 6 Memecoins\n00:30:32 CardWall YouTube Giveaway\n00:33:48 189 ETH Mutant Ape Sale\n00:39:51 CardWall Duck Race and Pulls\n00:47:34",
       "thumbnail": "https://i.ytimg.com/vi/QPq92x4iWWQ/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 461,
+          "time": "00:07:41",
+          "label": "Playing GTA 6 on Launch Night"
+        },
+        {
+          "t": 662,
+          "time": "00:11:02",
+          "label": "Bitcoin and ETF Outflows"
+        },
+        {
+          "t": 1304,
+          "time": "00:21:44",
+          "label": "GTA 6 Memecoins"
+        },
+        {
+          "t": 1832,
+          "time": "00:30:32",
+          "label": "CardWall YouTube Giveaway"
+        },
+        {
+          "t": 2028,
+          "time": "00:33:48",
+          "label": "189 ETH Mutant Ape Sale"
+        },
+        {
+          "t": 2391,
+          "time": "00:39:51",
+          "label": "CardWall Duck Race and Pulls"
+        },
+        {
+          "t": 2854,
+          "time": "00:47:34",
+          "label": "AMD Stock Drop"
+        },
+        {
+          "t": 3028,
+          "time": "00:50:28",
+          "label": "Anthropic IPO Starts Trading"
+        },
+        {
+          "t": 3393,
+          "time": "00:56:33",
+          "label": "Backstage Pass CardWall Pulls"
+        }
+      ],
       "tags": [
         "Crypto & Markets",
         "Gaming",
@@ -1269,10 +1386,71 @@
       "published": "2026-11-18T16:00:40Z",
       "duration_seconds": 5233,
       "duration": "1h 27m",
-      "description": "The Anthropic IPO and Nvidia, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces ",
+      "description": "The Anthropic IPO and Nvidia, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nChapters\n00:00:00 Intro\n00:08:39 GTA 6 Release Hype\n00:17:24 Unvault Mint Issues\n00:19:58 StonkBrokers Options Platform\n00:26:20 Backpack and Stock Tokens\n00:30:53 Banks and Tokenized Stocks\n00:38:14 Stock Token Rules in the US\n00:51:31 Stock ",
       "thumbnail": "https://i.ytimg.com/vi/h1o6ZNFyR_M/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 519,
+          "time": "00:08:39",
+          "label": "GTA 6 Release Hype"
+        },
+        {
+          "t": 1044,
+          "time": "00:17:24",
+          "label": "Unvault Mint Issues"
+        },
+        {
+          "t": 1198,
+          "time": "00:19:58",
+          "label": "StonkBrokers Options Platform"
+        },
+        {
+          "t": 1580,
+          "time": "00:26:20",
+          "label": "Backpack and Stock Tokens"
+        },
+        {
+          "t": 1853,
+          "time": "00:30:53",
+          "label": "Banks and Tokenized Stocks"
+        },
+        {
+          "t": 2294,
+          "time": "00:38:14",
+          "label": "Stock Token Rules in the US"
+        },
+        {
+          "t": 3091,
+          "time": "00:51:31",
+          "label": "Stock Token Liquidity"
+        },
+        {
+          "t": 3411,
+          "time": "00:56:51",
+          "label": "Are Memecoins Dead"
+        },
+        {
+          "t": 3842,
+          "time": "01:04:02",
+          "label": "Bearish Thanksgiving Game"
+        },
+        {
+          "t": 4108,
+          "time": "01:08:28",
+          "label": "GTA 6 City Coin Frenzy"
+        },
+        {
+          "t": 4500,
+          "time": "01:15:00",
+          "label": "CardWall Giveaway"
+        }
+      ],
       "tags": [
         "AI & Tech"
       ]
@@ -1283,10 +1461,71 @@
       "published": "2026-11-17T16:01:08Z",
       "duration_seconds": 5374,
       "duration": "1h 29m",
-      "description": "Is $60K Bitcoin next? Plus Clutch TV, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X",
+      "description": "Is $60K Bitcoin next? Plus Clutch TV, live with the Reality Check crew.\n\nChapters\n00:00:00 Intro\n00:14:32 Bitcoin and Stock Market Check\n00:18:40 Will Jensen Huang Return\n00:22:26 Unvault Debugs Mint\n00:26:58 NFT Royalties After Blur\n00:30:28 Creepz Gotcha Mechanic\n00:43:53 Robinhood Social Launch\n00:54:57 Bearish Blinko Season 2\n01:06:02 Bearish Poker League\n01:13:14 Hacks and Outages\n01:15:53 Mi",
       "thumbnail": "https://i.ytimg.com/vi/EQUSArSfB-k/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 872,
+          "time": "00:14:32",
+          "label": "Bitcoin and Stock Market Check"
+        },
+        {
+          "t": 1120,
+          "time": "00:18:40",
+          "label": "Will Jensen Huang Return"
+        },
+        {
+          "t": 1346,
+          "time": "00:22:26",
+          "label": "Unvault Debugs Mint"
+        },
+        {
+          "t": 1618,
+          "time": "00:26:58",
+          "label": "NFT Royalties After Blur"
+        },
+        {
+          "t": 1828,
+          "time": "00:30:28",
+          "label": "Creepz Gotcha Mechanic"
+        },
+        {
+          "t": 2633,
+          "time": "00:43:53",
+          "label": "Robinhood Social Launch"
+        },
+        {
+          "t": 3297,
+          "time": "00:54:57",
+          "label": "Bearish Blinko Season 2"
+        },
+        {
+          "t": 3962,
+          "time": "01:06:02",
+          "label": "Bearish Poker League"
+        },
+        {
+          "t": 4394,
+          "time": "01:13:14",
+          "label": "Hacks and Outages"
+        },
+        {
+          "t": 4553,
+          "time": "01:15:53",
+          "label": "Migrating Bearish NFTs"
+        },
+        {
+          "t": 5074,
+          "time": "01:24:34",
+          "label": "William Shatner Charity Coin"
+        }
+      ],
       "tags": [
         "Crypto & Markets"
       ]
@@ -1297,10 +1536,51 @@
       "published": "2026-11-16T16:00:41Z",
       "duration_seconds": 2657,
       "duration": "44m",
-      "description": "Is this the bottom for crypto? Plus the weekend news, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday ",
+      "description": "Is this the bottom for crypto? Plus the weekend news, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nChapters\n00:00:00 Intro\n00:09:20 CardWall Stream Recap\n00:12:56 Lighter Hack and Other Exploits\n00:17:13 Bitcoin and Altcoin Prices\n00:20:36 Week Ahead for Markets\n00:25:19 Adam Weitsman Buys NFT Grails\n00:31:06 Unvault",
       "thumbnail": "https://i.ytimg.com/vi/x7TVziRZeSA/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 560,
+          "time": "00:09:20",
+          "label": "CardWall Stream Recap"
+        },
+        {
+          "t": 776,
+          "time": "00:12:56",
+          "label": "Lighter Hack and Other Exploits"
+        },
+        {
+          "t": 1033,
+          "time": "00:17:13",
+          "label": "Bitcoin and Altcoin Prices"
+        },
+        {
+          "t": 1236,
+          "time": "00:20:36",
+          "label": "Week Ahead for Markets"
+        },
+        {
+          "t": 1519,
+          "time": "00:25:19",
+          "label": "Adam Weitsman Buys NFT Grails"
+        },
+        {
+          "t": 1866,
+          "time": "00:31:06",
+          "label": "Unvault Bugs Mint Details"
+        },
+        {
+          "t": 2014,
+          "time": "00:33:34",
+          "label": "X Spaces Problems"
+        }
+      ],
       "tags": [
         "Crypto & Markets"
       ]
@@ -1325,10 +1605,71 @@
       "published": "2026-11-13T16:00:24Z",
       "duration_seconds": 4789,
       "duration": "1h 19m",
-      "description": "The Nvidia aftermath, a bleeding market and a CardWall giveaway, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday thro",
+      "description": "The Nvidia aftermath, a bleeding market and a CardWall giveaway, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nChapters\n00:00:00 Intro\n00:09:27 Nvidia Without Jensen Huang\n00:18:34 StonkBrokers NFT Lending\n00:29:33 DeFi Builders Coming Back\n00:37:16 Memecoins and AI Agents\n00:45:19 Pump Fun Call Out Rewards\n00:50:35 H",
       "thumbnail": "https://i.ytimg.com/vi/MHCuxPBWvj0/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 567,
+          "time": "00:09:27",
+          "label": "Nvidia Without Jensen Huang"
+        },
+        {
+          "t": 1114,
+          "time": "00:18:34",
+          "label": "StonkBrokers NFT Lending"
+        },
+        {
+          "t": 1773,
+          "time": "00:29:33",
+          "label": "DeFi Builders Coming Back"
+        },
+        {
+          "t": 2236,
+          "time": "00:37:16",
+          "label": "Memecoins and AI Agents"
+        },
+        {
+          "t": 2719,
+          "time": "00:45:19",
+          "label": "Pump Fun Call Out Rewards"
+        },
+        {
+          "t": 3035,
+          "time": "00:50:35",
+          "label": "Hooja Mint News"
+        },
+        {
+          "t": 3223,
+          "time": "00:53:43",
+          "label": "Memecoin Influencer Drama"
+        },
+        {
+          "t": 3531,
+          "time": "00:58:51",
+          "label": "Board Apes and Mutants Rally"
+        },
+        {
+          "t": 3708,
+          "time": "01:01:48",
+          "label": "Bitcoin Support Levels"
+        },
+        {
+          "t": 3994,
+          "time": "01:06:34",
+          "label": "Doodles Bought at the Top"
+        },
+        {
+          "t": 4131,
+          "time": "01:08:51",
+          "label": "CardWall Giveaway"
+        }
+      ],
       "tags": [
         "Crypto & Markets",
         "Pokémon & TCG",
@@ -1341,10 +1682,66 @@
       "published": "2026-11-12T16:00:31Z",
       "duration_seconds": 5622,
       "duration": "1h 33m",
-      "description": "Jensen Huang quits Nvidia, plus CT news and Clutch TV, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday",
+      "description": "Jensen Huang quits Nvidia, plus CT news and Clutch TV, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nChapters\n00:00:00 Intro\n00:14:43 Jensen Huang Leaves Nvidia\n00:21:12 Crypto Prices and Monad\n00:27:21 Blur Shutdown and NFT Loans\n00:34:59 Tendies and Robinhood Chain Mints\n00:38:59 Polymarket Bets on Nvidia CEO\n00:43:",
       "thumbnail": "https://i.ytimg.com/vi/nkvr97Rj0zo/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 883,
+          "time": "00:14:43",
+          "label": "Jensen Huang Leaves Nvidia"
+        },
+        {
+          "t": 1272,
+          "time": "00:21:12",
+          "label": "Crypto Prices and Monad"
+        },
+        {
+          "t": 1641,
+          "time": "00:27:21",
+          "label": "Blur Shutdown and NFT Loans"
+        },
+        {
+          "t": 2099,
+          "time": "00:34:59",
+          "label": "Tendies and Robinhood Chain Mints"
+        },
+        {
+          "t": 2339,
+          "time": "00:38:59",
+          "label": "Polymarket Bets on Nvidia CEO"
+        },
+        {
+          "t": 2593,
+          "time": "00:43:13",
+          "label": "Digital Humans NFT Game"
+        },
+        {
+          "t": 3041,
+          "time": "00:50:41",
+          "label": "Backstage Pass and Stream Tests"
+        },
+        {
+          "t": 3995,
+          "time": "01:06:35",
+          "label": "Jensen Huang Memecoin"
+        },
+        {
+          "t": 4178,
+          "time": "01:09:38",
+          "label": "Testing New Stream Layouts"
+        },
+        {
+          "t": 4773,
+          "time": "01:19:33",
+          "label": "CardWall Backstage Giveaway"
+        }
+      ],
       "tags": [
         "AI & Tech"
       ]
@@ -1355,10 +1752,66 @@
       "published": "2026-11-11T16:00:42Z",
       "duration_seconds": 4729,
       "duration": "1h 18m",
-      "description": "Market pain and the latest CT news, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nToday's partners: The CardWall\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X S",
+      "description": "Market pain and the latest CT news, live with the Reality Check crew.\nPlus our daily CardWall segment: Pokémon, One Piece and sports card news, prices and pulls.\n\nChapters\n00:00:00 Intro\n00:07:45 Clutch TV Creator Channels\n00:11:57 StonkBrokers Solo Vaults\n00:18:03 How Solo Vaults Work\n00:23:06 Getting Tokens Listed\n00:31:21 Learning Options Trading\n00:45:14 Mancer Trading Books\n00:55:54 Blur Shut",
       "thumbnail": "https://i.ytimg.com/vi/BT7h9LA-aW8/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 465,
+          "time": "00:07:45",
+          "label": "Clutch TV Creator Channels"
+        },
+        {
+          "t": 717,
+          "time": "00:11:57",
+          "label": "StonkBrokers Solo Vaults"
+        },
+        {
+          "t": 1083,
+          "time": "00:18:03",
+          "label": "How Solo Vaults Work"
+        },
+        {
+          "t": 1386,
+          "time": "00:23:06",
+          "label": "Getting Tokens Listed"
+        },
+        {
+          "t": 1881,
+          "time": "00:31:21",
+          "label": "Learning Options Trading"
+        },
+        {
+          "t": 2714,
+          "time": "00:45:14",
+          "label": "Mancer Trading Books"
+        },
+        {
+          "t": 3354,
+          "time": "00:55:54",
+          "label": "Blur Shutdown and NFT Loans"
+        },
+        {
+          "t": 3590,
+          "time": "00:59:50",
+          "label": "Adam Weitsman NFT Buys"
+        },
+        {
+          "t": 4012,
+          "time": "01:06:52",
+          "label": "Mega Mutant Sales History"
+        },
+        {
+          "t": 4151,
+          "time": "01:09:11",
+          "label": "CardWall Pokemon Pull"
+        }
+      ],
       "tags": [
         "Crypto & Markets"
       ]
