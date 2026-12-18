@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "HhxPj-AIPsc",
+      "title": "Reality Check: AI Agents Take Over?",
+      "thumbnail": "https://i.ytimg.com/vi/HhxPj-AIPsc/maxresdefault.jpg"
+    },
+    {
       "id": "4ViaO8YA5IA",
       "title": "Reality Check: AI vs Quantum",
       "thumbnail": "https://i.ytimg.com/vi/4ViaO8YA5IA/maxresdefault.jpg"
@@ -24,12 +29,7 @@
       "id": "dAZsxfC2iHM",
       "title": "Reality Check: $BTC Exposed / Ledger / Ai",
       "thumbnail": "https://i.ytimg.com/vi/dAZsxfC2iHM/maxresdefault.jpg"
-    },
-    {
-      "id": "xICjNHQCZyM",
-      "title": "Reality Check: CPI Day, Fed Hikes, Robinhood Perps",
-      "thumbnail": "https://i.ytimg.com/vi/xICjNHQCZyM/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-12-17T19:38:09Z"
+  "updated": "2026-12-18T21:47:22Z"
 }

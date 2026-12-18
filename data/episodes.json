@@ -1,17 +1,104 @@
 {
-  "updated": "2026-12-18T17:35:40Z",
+  "updated": "2026-12-18T21:47:22Z",
   "episodes": [
+    {
+      "id": "HhxPj-AIPsc",
+      "title": "Reality Check: AI Agents Take Over?",
+      "published": "2026-12-18T16:00:52Z",
+      "duration_seconds": 6615,
+      "duration": "1h 50m",
+      "description": "Reality Check: AI Agents Take Over?\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nEvery show includes 10 to 15 m",
+      "thumbnail": "https://i.ytimg.com/vi/HhxPj-AIPsc/maxresdefault.jpg",
+      "live_stream": true,
+      "chapters": [],
+      "tags": [
+        "AI & Tech"
+      ]
+    },
     {
       "id": "4ViaO8YA5IA",
       "title": "Reality Check: AI vs Quantum",
       "published": "2026-12-17T16:01:20Z",
       "duration_seconds": 6073,
       "duration": "1h 41m",
-      "description": "Reality Check: AI vs Quantum\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nEvery show includes 10 to 15 minutes ",
+      "description": "AI takes over the show: the best AI models for coding, AI animation for Hooja, and the debate over whether AI is something to fear.\nPlus crypto and stocks rally together, the Hooja and Unvault truce, Pudgy Penguins vs Bored Apes, and Vitalik's Ethereum 3.0 post.\n\nChapters\n00:00:00 Intro\n00:06:38 Crypto and Stock Rally\n00:10:20 Cancer Vaccine and AI Stocks\n00:15:01 NFT Market Roundup\n00:23:46 Pudgy",
       "thumbnail": "https://i.ytimg.com/vi/4ViaO8YA5IA/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 398,
+          "time": "00:06:38",
+          "label": "Crypto and Stock Rally"
+        },
+        {
+          "t": 620,
+          "time": "00:10:20",
+          "label": "Cancer Vaccine and AI Stocks"
+        },
+        {
+          "t": 901,
+          "time": "00:15:01",
+          "label": "NFT Market Roundup"
+        },
+        {
+          "t": 1426,
+          "time": "00:23:46",
+          "label": "Pudgy Penguins vs Bored Apes"
+        },
+        {
+          "t": 1921,
+          "time": "00:32:01",
+          "label": "Hooja and Unvault Make Peace"
+        },
+        {
+          "t": 2249,
+          "time": "00:37:29",
+          "label": "Hooja Studio AI Animation"
+        },
+        {
+          "t": 2763,
+          "time": "00:46:03",
+          "label": "Best AI Models for Coding"
+        },
+        {
+          "t": 3403,
+          "time": "00:56:43",
+          "label": "AI Fears Debate"
+        },
+        {
+          "t": 3771,
+          "time": "01:02:51",
+          "label": "Are X Badges Worth It"
+        },
+        {
+          "t": 4526,
+          "time": "01:15:26",
+          "label": "Skate Park Auction Mint"
+        },
+        {
+          "t": 4824,
+          "time": "01:20:24",
+          "label": "Pokemon Cards Over NFTs"
+        },
+        {
+          "t": 5172,
+          "time": "01:26:12",
+          "label": "ETH Rally and Ethereum 3.0"
+        },
+        {
+          "t": 5444,
+          "time": "01:30:44",
+          "label": "Bearish Wallets and Stranded Funds"
+        }
+      ],
       "tags": [
+        "Crypto & Markets",
+        "NFTs & Culture",
         "AI & Tech"
       ]
     },
@@ -3870,94 +3957,6 @@
       ],
       "tags": [
         "Pokémon & TCG"
-      ]
-    },
-    {
-      "id": "n9xFS-lXjew",
-      "title": "Reality Check: The CardWall Giveaway / Abstract FUD",
-      "published": "2026-10-01T15:00:12Z",
-      "duration_seconds": 7450,
-      "duration": "2h 4m",
-      "description": "Chapters\n00:00:00 Intro\n00:08:41 Bitcoin Range and NFT Sales\n00:17:08 Halo Nodes Explained\n00:21:58 OpenSea Signals Feature\n00:26:21 CardWall Mystery Box Giveaway\n00:37:42 Abstract FUD Breakdown\n00:47:21 Abstract Long Game Debate\n01:02:44 CardWall Founder Joins\n01:05:34 Big Platforms Add Card Packs\n01:13:01 Is Card Collecting Mainstream\n01:20:41 Vintage Pokemon Price Swings\n01:32:14 Wheel Spin and",
-      "thumbnail": "https://i.ytimg.com/vi/n9xFS-lXjew/maxresdefault.jpg",
-      "live_stream": true,
-      "chapters": [
-        {
-          "t": 0,
-          "time": "00:00:00",
-          "label": "Intro"
-        },
-        {
-          "t": 521,
-          "time": "00:08:41",
-          "label": "Bitcoin Range and NFT Sales"
-        },
-        {
-          "t": 1028,
-          "time": "00:17:08",
-          "label": "Halo Nodes Explained"
-        },
-        {
-          "t": 1318,
-          "time": "00:21:58",
-          "label": "OpenSea Signals Feature"
-        },
-        {
-          "t": 1581,
-          "time": "00:26:21",
-          "label": "CardWall Mystery Box Giveaway"
-        },
-        {
-          "t": 2262,
-          "time": "00:37:42",
-          "label": "Abstract FUD Breakdown"
-        },
-        {
-          "t": 2841,
-          "time": "00:47:21",
-          "label": "Abstract Long Game Debate"
-        },
-        {
-          "t": 3764,
-          "time": "01:02:44",
-          "label": "CardWall Founder Joins"
-        },
-        {
-          "t": 3934,
-          "time": "01:05:34",
-          "label": "Big Platforms Add Card Packs"
-        },
-        {
-          "t": 4381,
-          "time": "01:13:01",
-          "label": "Is Card Collecting Mainstream"
-        },
-        {
-          "t": 4841,
-          "time": "01:20:41",
-          "label": "Vintage Pokemon Price Swings"
-        },
-        {
-          "t": 5534,
-          "time": "01:32:14",
-          "label": "Wheel Spin and Duck Race"
-        },
-        {
-          "t": 6434,
-          "time": "01:47:14",
-          "label": "StonkBrokers Update"
-        },
-        {
-          "t": 6795,
-          "time": "01:53:15",
-          "label": "Frankie Blind Box Giveaway"
-        }
-      ],
-      "tags": [
-        "Crypto & Markets",
-        "NFTs & Culture",
-        "Pokémon & TCG",
-        "Gaming"
       ]
     }
   ]
