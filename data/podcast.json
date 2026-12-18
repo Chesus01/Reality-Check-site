@@ -43,6 +43,52 @@
         }
       ]
     },
+    "urn:uuid:152e0618-0773-5bf2-8af2-761a6e8c74a0": {
+      "guid": "urn:uuid:152e0618-0773-5bf2-8af2-761a6e8c74a0",
+      "video_id": "Hr6VshFopM4",
+      "title": "Reality Check: ApeFest / Migrations / The CardWall",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/Hr6VshFopM4.mp3",
+      "type": "audio/mpeg",
+      "length": 84038400,
+      "published": "2026-10-19T15:00:32Z",
+      "duration_seconds": 5252,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/Hr6VshFopM4.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 430.0,
+          "label": "ApeFest and Bored Ape TCG"
+        },
+        {
+          "t": 1422.0,
+          "label": "Books on Mancer Explained"
+        },
+        {
+          "t": 2038.0,
+          "label": "Tokenized Stocks and TickerYard"
+        },
+        {
+          "t": 2287.0,
+          "label": "Bearish Migration Plans"
+        },
+        {
+          "t": 3171.0,
+          "label": "US Rules and Multichain Plans"
+        },
+        {
+          "t": 3560.0,
+          "label": "Bearish Casino and Blinko"
+        },
+        {
+          "t": 3911.0,
+          "label": "AI and Game Development"
+        }
+      ]
+    },
     "urn:uuid:1c539de8-71f8-54ad-947b-345c65252b84": {
       "guid": "urn:uuid:1c539de8-71f8-54ad-947b-345c65252b84",
       "video_id": "RFgSIYqy4tc",
@@ -156,6 +202,60 @@
         {
           "t": 3882.0,
           "label": "MDNA Blind Auction Mint Plans"
+        }
+      ]
+    },
+    "urn:uuid:24bd2c31-e115-56a1-ba3c-7648ecfbeb23": {
+      "guid": "urn:uuid:24bd2c31-e115-56a1-ba3c-7648ecfbeb23",
+      "video_id": "tySfeZRxfbI",
+      "title": "Reality Check: Abstract Shutdown",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/tySfeZRxfbI.mp3",
+      "type": "audio/mpeg",
+      "length": 90070272,
+      "published": "2026-10-07T15:00:13Z",
+      "duration_seconds": 5629,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/tySfeZRxfbI.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 300.0,
+          "label": "Abstract Shutdown Reactions"
+        },
+        {
+          "t": 1143.0,
+          "label": "Brands Plan Their Exits"
+        },
+        {
+          "t": 1695.0,
+          "label": "Unvault Offer and Lawsuits"
+        },
+        {
+          "t": 2198.0,
+          "label": "Lessons From the Shutdown"
+        },
+        {
+          "t": 3010.0,
+          "label": "XP Farming and Inner Igloo"
+        },
+        {
+          "t": 3565.0,
+          "label": "Which Chains Survive"
+        },
+        {
+          "t": 3868.0,
+          "label": "Bull Case for Pudgy Penguins"
+        },
+        {
+          "t": 4254.0,
+          "label": "Calls for Accountability"
+        },
+        {
+          "t": 4651.0,
+          "label": "Pudgy IP Value Debate"
         }
       ]
     },
@@ -523,6 +623,72 @@
         }
       ]
     },
+    "urn:uuid:5e6d7994-2e37-5f9a-9d6d-e4dd246ab1c6": {
+      "guid": "urn:uuid:5e6d7994-2e37-5f9a-9d6d-e4dd246ab1c6",
+      "video_id": "ipg0D19JHqw",
+      "title": "GVC The Cryo Chamber + Live CardWall Claw Pulls",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/ipg0D19JHqw.mp3",
+      "type": "audio/mpeg",
+      "length": 119418624,
+      "published": "2026-10-14T15:01:08Z",
+      "duration_seconds": 7464,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/ipg0D19JHqw.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 553.0,
+          "label": "GVC Mint Memories"
+        },
+        {
+          "t": 753.0,
+          "label": "New Collection Art Tease"
+        },
+        {
+          "t": 1335.0,
+          "label": "Why StonkBrokers and Cryo Chamber"
+        },
+        {
+          "t": 1683.0,
+          "label": "Freeze for Mint Credits"
+        },
+        {
+          "t": 2114.0,
+          "label": "Rewards Pool and Badges"
+        },
+        {
+          "t": 2807.0,
+          "label": "Dynamic Collection Hints"
+        },
+        {
+          "t": 3080.0,
+          "label": "AI Tools for Holders"
+        },
+        {
+          "t": 3575.0,
+          "label": "ApeFest and Merch Drop"
+        },
+        {
+          "t": 4031.0,
+          "label": "Merch Giveaways"
+        },
+        {
+          "t": 4784.0,
+          "label": "Football Pull and Fantasy Bets"
+        },
+        {
+          "t": 5564.0,
+          "label": "Dragon Ball Z Card Pull"
+        },
+        {
+          "t": 6310.0,
+          "label": "Pokemon Pulls and Wrap Up"
+        }
+      ]
+    },
     "urn:uuid:69c4cfc3-bde7-55c9-b397-9e6b7955b0af": {
       "guid": "urn:uuid:69c4cfc3-bde7-55c9-b397-9e6b7955b0af",
       "video_id": "kMv00fTVAW8",
@@ -635,6 +801,60 @@
         }
       ]
     },
+    "urn:uuid:7991a8ec-8e1b-590b-8b2b-55e5a17ad038": {
+      "guid": "urn:uuid:7991a8ec-8e1b-590b-8b2b-55e5a17ad038",
+      "video_id": "aB6jzeByQ7I",
+      "title": "Reality Check: Abstract/ SB & Moonbirds / Market Updates",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/aB6jzeByQ7I.mp3",
+      "type": "audio/mpeg",
+      "length": 77481216,
+      "published": "2026-10-08T15:00:16Z",
+      "duration_seconds": 4843,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/aB6jzeByQ7I.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 370.0,
+          "label": "Market Dump and Quantum Fears"
+        },
+        {
+          "t": 954.0,
+          "label": "Abstract Brands Exit Plans"
+        },
+        {
+          "t": 1423.0,
+          "label": "Abstract Fees and Game Futures"
+        },
+        {
+          "t": 1953.0,
+          "label": "Stolen NFT Flags Lifted"
+        },
+        {
+          "t": 2353.0,
+          "label": "NFT Prices and Market Dip"
+        },
+        {
+          "t": 3005.0,
+          "label": "Trading Contest and Collab News"
+        },
+        {
+          "t": 3321.0,
+          "label": "CardWall Giveaway Recap"
+        },
+        {
+          "t": 3545.0,
+          "label": "Buying the Dip"
+        },
+        {
+          "t": 3751.0,
+          "label": "Unvault Abstract Offer"
+        }
+      ]
+    },
     "urn:uuid:8e957720-1a6c-520d-bd4f-eeac0491f471": {
       "guid": "urn:uuid:8e957720-1a6c-520d-bd4f-eeac0491f471",
       "video_id": "xICjNHQCZyM",
@@ -678,6 +898,106 @@
         {
           "t": 3141.0,
           "label": "Web3 Gaming, SOMO and GTA 6 Talk"
+        }
+      ]
+    },
+    "urn:uuid:8feb9961-e300-537d-acb7-4d77aefb3530": {
+      "guid": "urn:uuid:8feb9961-e300-537d-acb7-4d77aefb3530",
+      "video_id": "IBAyj333Ehk",
+      "title": "Reality Check: Yield Fields / Abs Chicken / The CardWall",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/IBAyj333Ehk.mp3",
+      "type": "audio/mpeg",
+      "length": 78610176,
+      "published": "2026-10-12T15:00:27Z",
+      "duration_seconds": 4913,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/IBAyj333Ehk.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 465.0,
+          "label": "Pudgy Penguins Sweep Debate"
+        },
+        {
+          "t": 1434.0,
+          "label": "Hyperliquid Listing Crowdfund"
+        },
+        {
+          "t": 1727.0,
+          "label": "Abstract Shutdown What Ifs"
+        },
+        {
+          "t": 2016.0,
+          "label": "StonkBrokers Site Updates"
+        },
+        {
+          "t": 2402.0,
+          "label": "Touch Grass and AI Wallets"
+        },
+        {
+          "t": 2771.0,
+          "label": "Bearish Founder Joins"
+        },
+        {
+          "t": 3287.0,
+          "label": "Abstract Chicken Mint"
+        },
+        {
+          "t": 3905.0,
+          "label": "Yield Fields Mint"
+        },
+        {
+          "t": 4336.0,
+          "label": "Bearish and 404 Tokens"
+        }
+      ]
+    },
+    "urn:uuid:99c3d285-ff96-5717-9bed-09b78bfed09c": {
+      "guid": "urn:uuid:99c3d285-ff96-5717-9bed-09b78bfed09c",
+      "video_id": "i8_M4M7qqmI",
+      "title": "Reality Check: TMF Mint / Marfa / The CardWall",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/i8_M4M7qqmI.mp3",
+      "type": "audio/mpeg",
+      "length": 65003904,
+      "published": "2026-10-26T15:00:45Z",
+      "duration_seconds": 4063,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/i8_M4M7qqmI.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 493.0,
+          "label": "Markets and Fed Week"
+        },
+        {
+          "t": 1243.0,
+          "label": "OpenSea App Debate"
+        },
+        {
+          "t": 1566.0,
+          "label": "Anthropic IPO Filing"
+        },
+        {
+          "t": 2075.0,
+          "label": "Mutual Fund Mint Day"
+        },
+        {
+          "t": 2484.0,
+          "label": "StonkBrokers Raise and GVC Moods"
+        },
+        {
+          "t": 2803.0,
+          "label": "Pump Fun Squads Competition"
+        },
+        {
+          "t": 3556.0,
+          "label": "Bearish Games and Marfa"
         }
       ]
     },
@@ -810,6 +1130,80 @@
         {
           "t": 6278.0,
           "label": "Abstract Bridge Closing"
+        }
+      ]
+    },
+    "urn:uuid:b19214d4-18ca-56e4-a7a5-7d947c5b2df1": {
+      "guid": "urn:uuid:b19214d4-18ca-56e4-a7a5-7d947c5b2df1",
+      "video_id": "LNOPYHGiEHo",
+      "title": "Reality Check: Ledger Hack / GVC x Stonkbrokers / Market Updates",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/LNOPYHGiEHo.mp3",
+      "type": "audio/mpeg",
+      "length": 129234432,
+      "published": "2026-10-09T15:00:38Z",
+      "duration_seconds": 8077,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/LNOPYHGiEHo.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 382.0,
+          "label": "Abstract Streaming Shut Off"
+        },
+        {
+          "t": 635.0,
+          "label": "Abstract Fees and Chain Costs"
+        },
+        {
+          "t": 981.0,
+          "label": "GVC Cloud Factory Collab"
+        },
+        {
+          "t": 1473.0,
+          "label": "GVC Token and Trade In"
+        },
+        {
+          "t": 2058.0,
+          "label": "GVC Rewards and Special Projects"
+        },
+        {
+          "t": 2756.0,
+          "label": "Robinhood ETF Stock Token"
+        },
+        {
+          "t": 2922.0,
+          "label": "New CardWall Claw Machines"
+        },
+        {
+          "t": 3325.0,
+          "label": "Starlink and Market Update"
+        },
+        {
+          "t": 3598.0,
+          "label": "Chicken NFT and XP Proof Mint"
+        },
+        {
+          "t": 3778.0,
+          "label": "Ledger Exploit and NFT News"
+        },
+        {
+          "t": 4171.0,
+          "label": "Wallet Hack and ApeFest Trip"
+        },
+        {
+          "t": 4783.0,
+          "label": "AR Slab Contest and Giveaways"
+        },
+        {
+          "t": 5483.0,
+          "label": "CardWall Founder and Pulls"
+        },
+        {
+          "t": 6268.0,
+          "label": "Duck Race Giveaways"
         }
       ]
     },
@@ -1029,6 +1423,52 @@
         }
       ]
     },
+    "urn:uuid:ce8cc397-88ff-50b7-a7fd-af96271dfbc4": {
+      "guid": "urn:uuid:ce8cc397-88ff-50b7-a7fd-af96271dfbc4",
+      "video_id": "rluPooGgKcg",
+      "title": "Reality Check: Standard Reserve / PumpFun / The CardWall",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/rluPooGgKcg.mp3",
+      "type": "audio/mpeg",
+      "length": 65089152,
+      "published": "2026-10-15T15:00:39Z",
+      "duration_seconds": 4068,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/rluPooGgKcg.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 565.0,
+          "label": "Markets After Hot CPI"
+        },
+        {
+          "t": 1035.0,
+          "label": "Standard Reserve Launchpad"
+        },
+        {
+          "t": 1464.0,
+          "label": "Inactive Charters Burned"
+        },
+        {
+          "t": 2022.0,
+          "label": "Hot Potato Trading and Abstract"
+        },
+        {
+          "t": 2651.0,
+          "label": "Casino Hack and Ledger Exploit"
+        },
+        {
+          "t": 3201.0,
+          "label": "Crypto Home Security Tips"
+        },
+        {
+          "t": 3752.0,
+          "label": "Ledger Phone and GTA 6 Trailer"
+        }
+      ]
+    },
     "urn:uuid:db94bb01-1c85-55f9-b3f1-4c95b0bc4cb0": {
       "guid": "urn:uuid:db94bb01-1c85-55f9-b3f1-4c95b0bc4cb0",
       "video_id": "R21ikie2fcw",
@@ -1192,6 +1632,72 @@
         {
           "t": 4500.0,
           "label": "CardWall Giveaway"
+        }
+      ]
+    },
+    "urn:uuid:e1d30691-fe0e-5460-91c3-a95b22cd5d04": {
+      "guid": "urn:uuid:e1d30691-fe0e-5460-91c3-a95b22cd5d04",
+      "video_id": "O2XoAjyU8mA",
+      "title": "Reality Check: Bearish on ETH / Books / The CardWall",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/O2XoAjyU8mA.mp3",
+      "type": "audio/mpeg",
+      "length": 138038400,
+      "published": "2026-10-20T15:00:21Z",
+      "duration_seconds": 8627,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/O2XoAjyU8mA.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 461.0,
+          "label": "Pump Fun Gotcha Packs"
+        },
+        {
+          "t": 1246.0,
+          "label": "Paid Promos and CT Culture"
+        },
+        {
+          "t": 1669.0,
+          "label": "Pack Odds and Card Prices"
+        },
+        {
+          "t": 2357.0,
+          "label": "Mutual Fund Applications"
+        },
+        {
+          "t": 2572.0,
+          "label": "GVC Moods Reveal"
+        },
+        {
+          "t": 3557.0,
+          "label": "Bearish Migration to Ethereum"
+        },
+        {
+          "t": 4520.0,
+          "label": "Invisible Friends Acquired"
+        },
+        {
+          "t": 4836.0,
+          "label": "CardWall Founder Joins"
+        },
+        {
+          "t": 5929.0,
+          "label": "CardWall Binder Deals"
+        },
+        {
+          "t": 6512.0,
+          "label": "Vintage Sports Cards"
+        },
+        {
+          "t": 6794.0,
+          "label": "Bring a Bear Sale"
+        },
+        {
+          "t": 7789.0,
+          "label": "Okay Bears and OpenSea Mobile"
         }
       ]
     },
@@ -1604,26 +2110,35 @@
   },
   "guid_history": {
     "urn:uuid:1084588a-9619-5f9f-8452-3c542910d439": "5On2lvVdLZs",
+    "urn:uuid:152e0618-0773-5bf2-8af2-761a6e8c74a0": "Hr6VshFopM4",
     "urn:uuid:1c539de8-71f8-54ad-947b-345c65252b84": "RFgSIYqy4tc",
     "urn:uuid:2393b810-0690-559e-bce5-74363d84735e": "u_znX3OxQpo",
+    "urn:uuid:24bd2c31-e115-56a1-ba3c-7648ecfbeb23": "tySfeZRxfbI",
     "urn:uuid:265638fe-ef44-58e4-97fb-c0a3057a45ec": "6LjPZWKql1k",
     "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4": "6Z-ZmmsmE3M",
     "urn:uuid:3d8a8741-2c0d-5736-a0bf-af2643fe026a": "BGHBmraabzc",
     "urn:uuid:4b5f97c4-0570-5564-af75-21756943d6fc": "oc8Njnr-Gvw",
     "urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d": "wxCVc4orEyY",
     "urn:uuid:5691f690-5c60-5f5b-a29f-8e681327beba": "QPq92x4iWWQ",
+    "urn:uuid:5e6d7994-2e37-5f9a-9d6d-e4dd246ab1c6": "ipg0D19JHqw",
     "urn:uuid:69c4cfc3-bde7-55c9-b397-9e6b7955b0af": "kMv00fTVAW8",
     "urn:uuid:73f9c12b-84d3-579f-be2b-53cda3d904b4": "DAeM8PG1VdA",
+    "urn:uuid:7991a8ec-8e1b-590b-8b2b-55e5a17ad038": "aB6jzeByQ7I",
     "urn:uuid:8e957720-1a6c-520d-bd4f-eeac0491f471": "xICjNHQCZyM",
+    "urn:uuid:8feb9961-e300-537d-acb7-4d77aefb3530": "IBAyj333Ehk",
+    "urn:uuid:99c3d285-ff96-5717-9bed-09b78bfed09c": "i8_M4M7qqmI",
     "urn:uuid:a6cee768-6358-56ac-b8e1-ade71b9f5df7": "QZmr7XTeLv4",
     "urn:uuid:b0cae25e-2cea-5e90-999a-9d67151c0b3e": "7mr5FJ33MYU",
+    "urn:uuid:b19214d4-18ca-56e4-a7a5-7d947c5b2df1": "LNOPYHGiEHo",
     "urn:uuid:c3a1f6f3-c5e3-5dda-8cfe-52fed5a983fd": "Zpm21mfnU3k",
     "urn:uuid:c4ed2675-a744-558c-8105-503a64afc2f3": "GCX-o3Gm1iE",
     "urn:uuid:c543150d-5536-549d-a3af-2544897402f4": "q1vKaR1mxVs",
     "urn:uuid:cd1ec2bd-54bc-5f6d-90dc-4f367d7d7a18": "lNKfx3UIIxU",
+    "urn:uuid:ce8cc397-88ff-50b7-a7fd-af96271dfbc4": "rluPooGgKcg",
     "urn:uuid:db94bb01-1c85-55f9-b3f1-4c95b0bc4cb0": "R21ikie2fcw",
     "urn:uuid:debd81e7-d439-5063-80e7-eded507c400d": "aijAlXaz_QM",
     "urn:uuid:df56a381-b0ec-5d7b-9a5a-7413b86f2ace": "h1o6ZNFyR_M",
+    "urn:uuid:e1d30691-fe0e-5460-91c3-a95b22cd5d04": "O2XoAjyU8mA",
     "urn:uuid:eb15237d-4f85-59e3-b158-7815ed0d93fe": "nBQ0bEtS57s",
     "urn:uuid:edfbee05-bc32-5353-ad7f-141e154956d4": "dAZsxfC2iHM",
     "urn:uuid:f1e6e6fb-b276-5124-941b-ab48249534c2": "aOkYEheoh_w",
@@ -1632,5 +2147,5 @@
     "urn:uuid:f795aa55-4967-5189-aeee-66bed961c9ad": "hGSFUJRYY8o",
     "urn:uuid:fee74b06-92e7-55db-b324-f4924157f913": "Yp8rijFWFws"
   },
-  "verified_at": "2026-12-17T12:43:57Z"
+  "verified_at": "2026-12-18T09:20:50Z"
 }
