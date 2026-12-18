@@ -375,6 +375,76 @@
         }
       ]
     },
+    "urn:uuid:376eda57-818a-5a3c-b0d5-dc8dc26766c7": {
+      "guid": "urn:uuid:376eda57-818a-5a3c-b0d5-dc8dc26766c7",
+      "video_id": "n9xFS-lXjew",
+      "title": "Reality Check: The CardWall Giveaway / Abstract FUD",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/n9xFS-lXjew.mp3",
+      "type": "audio/mpeg",
+      "length": 118147584,
+      "published": "2026-10-01T15:00:12Z",
+      "duration_seconds": 7384,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/n9xFS-lXjew.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 456.0,
+          "label": "Bitcoin Range and NFT Sales"
+        },
+        {
+          "t": 963.0,
+          "label": "Halo Nodes Explained"
+        },
+        {
+          "t": 1253.0,
+          "label": "OpenSea Signals Feature"
+        },
+        {
+          "t": 1516.0,
+          "label": "CardWall Mystery Box Giveaway"
+        },
+        {
+          "t": 2197.0,
+          "label": "Abstract FUD Breakdown"
+        },
+        {
+          "t": 2776.0,
+          "label": "Abstract Long Game Debate"
+        },
+        {
+          "t": 3699.0,
+          "label": "CardWall Founder Joins"
+        },
+        {
+          "t": 3869.0,
+          "label": "Big Platforms Add Card Packs"
+        },
+        {
+          "t": 4316.0,
+          "label": "Is Card Collecting Mainstream"
+        },
+        {
+          "t": 4776.0,
+          "label": "Vintage Pokemon Price Swings"
+        },
+        {
+          "t": 5469.0,
+          "label": "Wheel Spin and Duck Race"
+        },
+        {
+          "t": 6369.0,
+          "label": "StonkBrokers Update"
+        },
+        {
+          "t": 6730.0,
+          "label": "Frankie Blind Box Giveaway"
+        }
+      ]
+    },
     "urn:uuid:3d8a8741-2c0d-5736-a0bf-af2643fe026a": {
       "guid": "urn:uuid:3d8a8741-2c0d-5736-a0bf-af2643fe026a",
       "video_id": "BGHBmraabzc",
@@ -855,6 +925,196 @@
         }
       ]
     },
+    "urn:uuid:7dd13175-aed3-5d7a-8ad6-6c03afdf94b7": {
+      "guid": "urn:uuid:7dd13175-aed3-5d7a-8ad6-6c03afdf94b7",
+      "video_id": "xjGR0QigS5E",
+      "title": "Live Graded Card Giveaway on The CardWall",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/xjGR0QigS5E.mp3",
+      "type": "audio/mpeg",
+      "length": 64392960,
+      "published": "2026-10-02T15:00:37Z",
+      "duration_seconds": 4024,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/xjGR0QigS5E.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 393.0,
+          "label": "Abstract FUD and Silence"
+        },
+        {
+          "t": 978.0,
+          "label": "Bearish Team and Abstract Floors"
+        },
+        {
+          "t": 1392.0,
+          "label": "Blast Shutting Down"
+        },
+        {
+          "t": 1593.0,
+          "label": "Duck Race and Snorlax Pull"
+        },
+        {
+          "t": 2038.0,
+          "label": "Creepz New Website"
+        },
+        {
+          "t": 2394.0,
+          "label": "Halo Nodes and TMF Pass"
+        },
+        {
+          "t": 2639.0,
+          "label": "CardWall Box Game"
+        },
+        {
+          "t": 2892.0,
+          "label": "StonkBrokers and GVC News"
+        },
+        {
+          "t": 3072.0,
+          "label": "Box Game Card Pull"
+        },
+        {
+          "t": 3410.0,
+          "label": "Founder Pizza Shop Debate"
+        },
+        {
+          "t": 3553.0,
+          "label": "Charizard Card Pull"
+        }
+      ]
+    },
+    "urn:uuid:85c7c2a3-3512-5b80-8765-0f68720c6d3c": {
+      "guid": "urn:uuid:85c7c2a3-3512-5b80-8765-0f68720c6d3c",
+      "video_id": "OO1ATsMnNOE",
+      "title": "Reality Check: CardWall / $STONKBROKER / UsePaid",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/OO1ATsMnNOE.mp3",
+      "type": "audio/mpeg",
+      "length": 77221248,
+      "published": "2026-09-29T15:00:16Z",
+      "duration_seconds": 4826,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/OO1ATsMnNOE.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 411.0,
+          "label": "StonkBrokers Lists on Bitpanda"
+        },
+        {
+          "t": 681.0,
+          "label": "TOKEN2049 Moonbirds Event"
+        },
+        {
+          "t": 908.0,
+          "label": "Breaking the CT Echo Chamber"
+        },
+        {
+          "t": 1597.0,
+          "label": "Treasury Yields and Markets"
+        },
+        {
+          "t": 1850.0,
+          "label": "UsePaid Payments Paused"
+        },
+        {
+          "t": 2046.0,
+          "label": "MEV Bot Returns Stolen ETH"
+        },
+        {
+          "t": 2267.0,
+          "label": "Tesla No Action Letter"
+        },
+        {
+          "t": 2544.0,
+          "label": "Yield Fields Whitelist Grind"
+        },
+        {
+          "t": 3060.0,
+          "label": "Abstract Comms and TGE Wait"
+        },
+        {
+          "t": 3504.0,
+          "label": "CardWall Pokemon Pulls"
+        },
+        {
+          "t": 4512.0,
+          "label": "Abstract XP and Card Wallets"
+        }
+      ]
+    },
+    "urn:uuid:87212399-e0fa-51e3-8983-fb9f7f0d8472": {
+      "guid": "urn:uuid:87212399-e0fa-51e3-8983-fb9f7f0d8472",
+      "video_id": "RuArO4VP9bg",
+      "title": "Reality Check: Ossen / Bearish Casino / Abstract & Market News",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/RuArO4VP9bg.mp3",
+      "type": "audio/mpeg",
+      "length": 73036032,
+      "published": "2026-10-06T15:00:50Z",
+      "duration_seconds": 4565,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/RuArO4VP9bg.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 680.0,
+          "label": "Ossen Collector Mystery"
+        },
+        {
+          "t": 853.0,
+          "label": "ApeFest Event Rundown"
+        },
+        {
+          "t": 1115.0,
+          "label": "Nightshades Token Wick"
+        },
+        {
+          "t": 1351.0,
+          "label": "Imperial Perps Seed Round"
+        },
+        {
+          "t": 1543.0,
+          "label": "Bitcoin and Stock Rally"
+        },
+        {
+          "t": 1832.0,
+          "label": "Memecoins and Copy Trading"
+        },
+        {
+          "t": 2308.0,
+          "label": "Cambria and Hamieverse on ETH"
+        },
+        {
+          "t": 2639.0,
+          "label": "Pudgy Penguins at Kung Fu Tea"
+        },
+        {
+          "t": 2891.0,
+          "label": "Yield Fields Farming Game"
+        },
+        {
+          "t": 3196.0,
+          "label": "StonkBrokers at TOKEN2049"
+        },
+        {
+          "t": 3514.0,
+          "label": "Standard Reserve Launchpad"
+        },
+        {
+          "t": 4024.0,
+          "label": "Moonshot Listings and Wrap Up"
+        }
+      ]
+    },
     "urn:uuid:8e957720-1a6c-520d-bd4f-eeac0491f471": {
       "guid": "urn:uuid:8e957720-1a6c-520d-bd4f-eeac0491f471",
       "video_id": "xICjNHQCZyM",
@@ -1207,6 +1467,68 @@
         }
       ]
     },
+    "urn:uuid:b7e7250f-9052-5e40-a90e-af0ac1b24164": {
+      "guid": "urn:uuid:b7e7250f-9052-5e40-a90e-af0ac1b24164",
+      "video_id": "OWkm3ENN3bo",
+      "title": "Reality Check: NFT Drama / Abstract & Market News",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/OWkm3ENN3bo.mp3",
+      "type": "audio/mpeg",
+      "length": 78210432,
+      "published": "2026-10-05T15:01:08Z",
+      "duration_seconds": 4888,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/OWkm3ENN3bo.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 389.0,
+          "label": "Ethos Invites and Airdrop"
+        },
+        {
+          "t": 541.0,
+          "label": "Sorsa X Analytics"
+        },
+        {
+          "t": 695.0,
+          "label": "Bitcoin and Altcoin Check"
+        },
+        {
+          "t": 934.0,
+          "label": "AI Token Launchpads"
+        },
+        {
+          "t": 1645.0,
+          "label": "Mutual Fund Pass Bell"
+        },
+        {
+          "t": 1951.0,
+          "label": "Creepz Sweeps and Royalties"
+        },
+        {
+          "t": 2571.0,
+          "label": "GVC Partnership Backlash"
+        },
+        {
+          "t": 2984.0,
+          "label": "NFT Drama and Ape Burns"
+        },
+        {
+          "t": 3466.0,
+          "label": "Abstract Bio and Genesis NFTs"
+        },
+        {
+          "t": 3900.0,
+          "label": "Robinhood Chain Outlook"
+        },
+        {
+          "t": 4524.0,
+          "label": "Retardio Cousins Relaunch"
+        }
+      ]
+    },
     "urn:uuid:c3a1f6f3-c5e3-5dda-8cfe-52fed5a983fd": {
       "guid": "urn:uuid:c3a1f6f3-c5e3-5dda-8cfe-52fed5a983fd",
       "video_id": "Zpm21mfnU3k",
@@ -1466,6 +1788,68 @@
         {
           "t": 3752.0,
           "label": "Ledger Phone and GTA 6 Trailer"
+        }
+      ]
+    },
+    "urn:uuid:d62540bd-1b07-5bbd-8beb-11318fcf0ab8": {
+      "guid": "urn:uuid:d62540bd-1b07-5bbd-8beb-11318fcf0ab8",
+      "video_id": "aQDl8vZ9y_k",
+      "title": "Reality Check: The CardWall / $STONKBROKER / MEMEs",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/aQDl8vZ9y_k.mp3",
+      "type": "audio/mpeg",
+      "length": 75479808,
+      "published": "2026-09-30T15:00:48Z",
+      "duration_seconds": 4717,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/aQDl8vZ9y_k.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 483.0,
+          "label": "Nightshades Factions Rally"
+        },
+        {
+          "t": 735.0,
+          "label": "Super Intelligence and Markets"
+        },
+        {
+          "t": 1022.0,
+          "label": "Memecoin Picks for the Month"
+        },
+        {
+          "t": 1228.0,
+          "label": "Scalping a Fresh Memecoin"
+        },
+        {
+          "t": 1610.0,
+          "label": "How FOMO Trending Works"
+        },
+        {
+          "t": 1958.0,
+          "label": "Bitpanda Listing and Moonbirds"
+        },
+        {
+          "t": 2386.0,
+          "label": "Robinhood Perps and Summit"
+        },
+        {
+          "t": 2804.0,
+          "label": "CardWall Pull Stats"
+        },
+        {
+          "t": 3022.0,
+          "label": "Testing the Giveaway Bot"
+        },
+        {
+          "t": 3749.0,
+          "label": "Abstract Silence and FUD"
+        },
+        {
+          "t": 4317.0,
+          "label": "Mining Fees and TMF Pass"
         }
       ]
     },
@@ -2116,6 +2500,7 @@
     "urn:uuid:24bd2c31-e115-56a1-ba3c-7648ecfbeb23": "tySfeZRxfbI",
     "urn:uuid:265638fe-ef44-58e4-97fb-c0a3057a45ec": "6LjPZWKql1k",
     "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4": "6Z-ZmmsmE3M",
+    "urn:uuid:376eda57-818a-5a3c-b0d5-dc8dc26766c7": "n9xFS-lXjew",
     "urn:uuid:3d8a8741-2c0d-5736-a0bf-af2643fe026a": "BGHBmraabzc",
     "urn:uuid:4b5f97c4-0570-5564-af75-21756943d6fc": "oc8Njnr-Gvw",
     "urn:uuid:4fc574da-6b97-517c-a69d-5280e2aed09d": "wxCVc4orEyY",
@@ -2124,17 +2509,22 @@
     "urn:uuid:69c4cfc3-bde7-55c9-b397-9e6b7955b0af": "kMv00fTVAW8",
     "urn:uuid:73f9c12b-84d3-579f-be2b-53cda3d904b4": "DAeM8PG1VdA",
     "urn:uuid:7991a8ec-8e1b-590b-8b2b-55e5a17ad038": "aB6jzeByQ7I",
+    "urn:uuid:7dd13175-aed3-5d7a-8ad6-6c03afdf94b7": "xjGR0QigS5E",
+    "urn:uuid:85c7c2a3-3512-5b80-8765-0f68720c6d3c": "OO1ATsMnNOE",
+    "urn:uuid:87212399-e0fa-51e3-8983-fb9f7f0d8472": "RuArO4VP9bg",
     "urn:uuid:8e957720-1a6c-520d-bd4f-eeac0491f471": "xICjNHQCZyM",
     "urn:uuid:8feb9961-e300-537d-acb7-4d77aefb3530": "IBAyj333Ehk",
     "urn:uuid:99c3d285-ff96-5717-9bed-09b78bfed09c": "i8_M4M7qqmI",
     "urn:uuid:a6cee768-6358-56ac-b8e1-ade71b9f5df7": "QZmr7XTeLv4",
     "urn:uuid:b0cae25e-2cea-5e90-999a-9d67151c0b3e": "7mr5FJ33MYU",
     "urn:uuid:b19214d4-18ca-56e4-a7a5-7d947c5b2df1": "LNOPYHGiEHo",
+    "urn:uuid:b7e7250f-9052-5e40-a90e-af0ac1b24164": "OWkm3ENN3bo",
     "urn:uuid:c3a1f6f3-c5e3-5dda-8cfe-52fed5a983fd": "Zpm21mfnU3k",
     "urn:uuid:c4ed2675-a744-558c-8105-503a64afc2f3": "GCX-o3Gm1iE",
     "urn:uuid:c543150d-5536-549d-a3af-2544897402f4": "q1vKaR1mxVs",
     "urn:uuid:cd1ec2bd-54bc-5f6d-90dc-4f367d7d7a18": "lNKfx3UIIxU",
     "urn:uuid:ce8cc397-88ff-50b7-a7fd-af96271dfbc4": "rluPooGgKcg",
+    "urn:uuid:d62540bd-1b07-5bbd-8beb-11318fcf0ab8": "aQDl8vZ9y_k",
     "urn:uuid:db94bb01-1c85-55f9-b3f1-4c95b0bc4cb0": "R21ikie2fcw",
     "urn:uuid:debd81e7-d439-5063-80e7-eded507c400d": "aijAlXaz_QM",
     "urn:uuid:df56a381-b0ec-5d7b-9a5a-7413b86f2ace": "h1o6ZNFyR_M",
@@ -2147,5 +2537,5 @@
     "urn:uuid:f795aa55-4967-5189-aeee-66bed961c9ad": "hGSFUJRYY8o",
     "urn:uuid:fee74b06-92e7-55db-b324-f4924157f913": "Yp8rijFWFws"
   },
-  "verified_at": "2026-12-18T09:20:50Z"
+  "verified_at": "2026-12-18T17:35:40Z"
 }
