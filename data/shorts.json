@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-16T23:54:20Z",
+  "updated": "2026-12-18T00:20:51Z",
   "shorts": [
+    {
+      "id": "9Rg9zO8-IWc",
+      "title": "2 Hours: AI Hackers Played Video Games Instead of Hacking",
+      "published": "2026-12-17T23:00:32Z",
+      "duration_seconds": 53,
+      "duration": "53s",
+      "description": "Tracebit AI trap: what happens when AI hacking agents find Tetris and Pong hidden in a fake cloud account?\n\nTracebit hid Tetris, Pong, Frogger and NetHack inside a fake cloud account, then sent in AI hacking agents from OpenAI, Anthropic, DeepSeek and more.\nMost started building bots to beat the games. Attacks that took 27 minutes stretched to 74, and they finished 21% fewer of their hacking goals",
+      "thumbnail": "https://i.ytimg.com/vi/9Rg9zO8-IWc/maxresdefault.jpg",
+      "live_stream": false,
+      "chapters": [],
+      "tags": [
+        "Gaming",
+        "AI & Tech"
+      ]
+    },
     {
       "id": "WGllxL_-K-Q",
       "title": "$20 a Month: Claude Duet Finds Your Work Before You Ask",
@@ -154,21 +169,6 @@
       "chapters": [],
       "tags": [
         "Pokémon & TCG"
-      ]
-    },
-    {
-      "id": "LCM_STIsSbU",
-      "title": "$4,026,000 for a Fan Drawn Pikachu Card Made on a Nintendo 3DS",
-      "published": "2026-12-07T17:00:23Z",
-      "duration_seconds": 51,
-      "duration": "51s",
-      "description": "A Pikachu card drawn by a fan just sold for $4,026,000 at Goldin.\n\nThe 2015 Pokémon Art Academy Competition Pikachu by Xime, graded PSA 10, sold in Goldin's Fall Goldin 100 Auction on Dec 7, 2026. Goldin calls it the all time highest public sale for this card. PSA has graded only 4 of them as a 10.\n\nThe card came from the International Pokémon Art Academy Contest in 2015. Fans drew on the Nintendo",
-      "thumbnail": "https://i.ytimg.com/vi/LCM_STIsSbU/maxresdefault.jpg",
-      "live_stream": false,
-      "chapters": [],
-      "tags": [
-        "Pokémon & TCG",
-        "Gaming"
       ]
     }
   ]

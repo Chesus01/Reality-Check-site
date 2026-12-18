@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:38:09Z",
+  "updated": "2026-12-18T00:20:51Z",
   "episodes": [
     {
       "id": "4ViaO8YA5IA",
@@ -21,14 +21,75 @@
       "published": "2026-12-16T16:01:11Z",
       "duration_seconds": 6041,
       "duration": "1h 40m",
-      "description": "Reality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nEvery show includes 10 to 15 minutes on Pokémon, One Piece and spor",
+      "description": "Is Bitcoin near a bottom or is it a trap? The crew looks at ETF outflows, weak demand and trading ETH on the way down.\nPlus AI agents and layer 2s, the NFT collab manager debate, and NFTs that live in your Apple Wallet.\n\nChapters\n00:00:00 Intro\n00:06:48 Trading ETH With Onchain Books\n00:13:05 Bitcoin Selloff and ETF Outflows\n00:16:19 AI Agents and Layer 2s\n00:28:36 Is Bitcoin Too Centralized\n00:33",
       "thumbnail": "https://i.ytimg.com/vi/hGSFUJRYY8o/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 408,
+          "time": "00:06:48",
+          "label": "Trading ETH With Onchain Books"
+        },
+        {
+          "t": 785,
+          "time": "00:13:05",
+          "label": "Bitcoin Selloff and ETF Outflows"
+        },
+        {
+          "t": 979,
+          "time": "00:16:19",
+          "label": "AI Agents and Layer 2s"
+        },
+        {
+          "t": 1716,
+          "time": "00:28:36",
+          "label": "Is Bitcoin Too Centralized"
+        },
+        {
+          "t": 2016,
+          "time": "00:33:36",
+          "label": "Funds Left on a Closing Layer 2"
+        },
+        {
+          "t": 2656,
+          "time": "00:44:16",
+          "label": "AI as an IQ Amplifier"
+        },
+        {
+          "t": 3193,
+          "time": "00:53:13",
+          "label": "NFT Collab Managers Debate"
+        },
+        {
+          "t": 3617,
+          "time": "01:00:17",
+          "label": "NFT Market Cap at 2021 Lows"
+        },
+        {
+          "t": 4497,
+          "time": "01:14:57",
+          "label": "Building a Roblox Game With AI"
+        },
+        {
+          "t": 4745,
+          "time": "01:19:05",
+          "label": "NFTs in Apple Wallet"
+        },
+        {
+          "t": 5427,
+          "time": "01:30:27",
+          "label": "Christmas Plans"
+        }
+      ],
       "tags": [
         "Crypto & Markets",
         "NFTs & Culture",
-        "Pokémon & TCG"
+        "AI & Tech"
       ]
     },
     {
