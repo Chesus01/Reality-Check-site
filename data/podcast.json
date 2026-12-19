@@ -367,6 +367,56 @@
         }
       ]
     },
+    "urn:uuid:28c88034-3d4b-5db4-bdfd-3f1b5f349cbf": {
+      "guid": "urn:uuid:28c88034-3d4b-5db4-bdfd-3f1b5f349cbf",
+      "video_id": "gHY4ALgtR5Q",
+      "title": "Reality Check: Fortune Foes / L.A.U.R.A. / $STONKBROKER",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/gHY4ALgtR5Q.mp3",
+      "type": "audio/mpeg",
+      "length": 85568640,
+      "published": "2026-09-11T15:00:20Z",
+      "duration_seconds": 5348,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/gHY4ALgtR5Q.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 360.0,
+          "label": "AI Runners and Week Ahead"
+        },
+        {
+          "t": 981.0,
+          "label": "L.A.U.R.A. AI Agent Swarm"
+        },
+        {
+          "t": 1330.0,
+          "label": "Fortune Foes and Gas Wars"
+        },
+        {
+          "t": 2007.0,
+          "label": "How Fortune Foes Works"
+        },
+        {
+          "t": 2425.0,
+          "label": "Island Wars and Jail Rules"
+        },
+        {
+          "t": 3389.0,
+          "label": "Auction Caps and Roadmap"
+        },
+        {
+          "t": 4168.0,
+          "label": "Why Web3 Gaming Fails"
+        },
+        {
+          "t": 5048.0,
+          "label": "Weekend Outlook and Wrap Up"
+        }
+      ]
+    },
     "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4": {
       "guid": "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4",
       "video_id": "6Z-ZmmsmE3M",
@@ -976,6 +1026,52 @@
         {
           "t": 3429.0,
           "label": "Mutual Fund and Bearish Roadmap"
+        }
+      ]
+    },
+    "urn:uuid:769e7c2f-8fd3-5802-a256-4df51e567dc1": {
+      "guid": "urn:uuid:769e7c2f-8fd3-5802-a256-4df51e567dc1",
+      "video_id": "ay-7dnqpYL0",
+      "title": "Reality Check: The Mutual Fun / $STONKBROKER",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/ay-7dnqpYL0.mp3",
+      "type": "audio/mpeg",
+      "length": 60367104,
+      "published": "2026-09-10T15:00:30Z",
+      "duration_seconds": 3773,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/ay-7dnqpYL0.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 366.0,
+          "label": "Robinhood Listings and PPI"
+        },
+        {
+          "t": 744.0,
+          "label": "Hunter Biden Memecoin Fallout"
+        },
+        {
+          "t": 987.0,
+          "label": "NetNet Yield and Airdrops"
+        },
+        {
+          "t": 1437.0,
+          "label": "Mutual Fund Founder Joins"
+        },
+        {
+          "t": 1903.0,
+          "label": "Why Mutual Funds Onchain"
+        },
+        {
+          "t": 2211.0,
+          "label": "Passes, Seats and Allow List"
+        },
+        {
+          "t": 2827.0,
+          "label": "Launch Timing and Allocations"
         }
       ]
     },
@@ -2720,6 +2816,7 @@
     "urn:uuid:2393b810-0690-559e-bce5-74363d84735e": "u_znX3OxQpo",
     "urn:uuid:24bd2c31-e115-56a1-ba3c-7648ecfbeb23": "tySfeZRxfbI",
     "urn:uuid:265638fe-ef44-58e4-97fb-c0a3057a45ec": "6LjPZWKql1k",
+    "urn:uuid:28c88034-3d4b-5db4-bdfd-3f1b5f349cbf": "gHY4ALgtR5Q",
     "urn:uuid:36a699fd-394a-50fd-8609-346a3203a2d4": "6Z-ZmmsmE3M",
     "urn:uuid:376eda57-818a-5a3c-b0d5-dc8dc26766c7": "n9xFS-lXjew",
     "urn:uuid:3d8a8741-2c0d-5736-a0bf-af2643fe026a": "BGHBmraabzc",
@@ -2730,6 +2827,7 @@
     "urn:uuid:69c4cfc3-bde7-55c9-b397-9e6b7955b0af": "kMv00fTVAW8",
     "urn:uuid:73f9c12b-84d3-579f-be2b-53cda3d904b4": "DAeM8PG1VdA",
     "urn:uuid:76380ec3-0667-5b2c-be7f-f3f8668bf3fe": "m4zBmmRo4wU",
+    "urn:uuid:769e7c2f-8fd3-5802-a256-4df51e567dc1": "ay-7dnqpYL0",
     "urn:uuid:7991a8ec-8e1b-590b-8b2b-55e5a17ad038": "aB6jzeByQ7I",
     "urn:uuid:7dd13175-aed3-5d7a-8ad6-6c03afdf94b7": "xjGR0QigS5E",
     "urn:uuid:85c7c2a3-3512-5b80-8765-0f68720c6d3c": "OO1ATsMnNOE",
@@ -2761,5 +2859,5 @@
     "urn:uuid:f795aa55-4967-5189-aeee-66bed961c9ad": "hGSFUJRYY8o",
     "urn:uuid:fee74b06-92e7-55db-b324-f4924157f913": "Yp8rijFWFws"
   },
-  "verified_at": "2026-12-19T04:37:42Z"
+  "verified_at": "2026-12-19T16:48:09Z"
 }
