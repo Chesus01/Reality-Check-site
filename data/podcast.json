@@ -1,6 +1,64 @@
 {
   "source": "https://reality-check-with-chesus.chesus02.chatgpt.site/feed.xml",
   "episodes": {
+    "urn:uuid:0afa6f1c-04eb-5644-b4c7-fbcdb6fc1842": {
+      "guid": "urn:uuid:0afa6f1c-04eb-5644-b4c7-fbcdb6fc1842",
+      "video_id": "_qsLxuCPWmg",
+      "title": "Reality Check: $POS / Interns / $STONKBROKER",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/_qsLxuCPWmg.mp3",
+      "type": "audio/mpeg",
+      "length": 79313280,
+      "published": "2026-09-22T15:00:08Z",
+      "duration_seconds": 4957,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/_qsLxuCPWmg.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 454.0,
+          "label": "Proof of Space Explained"
+        },
+        {
+          "t": 1011.0,
+          "label": "Launching POS on Stonk Launcher"
+        },
+        {
+          "t": 1597.0,
+          "label": "Nightshades Faction Battles"
+        },
+        {
+          "t": 1839.0,
+          "label": "Interns Growth and Master Plan"
+        },
+        {
+          "t": 2168.0,
+          "label": "Tokenized Stocks Coming October 17"
+        },
+        {
+          "t": 2862.0,
+          "label": "Reward Token Tax Debate"
+        },
+        {
+          "t": 3218.0,
+          "label": "Pager Social Layer"
+        },
+        {
+          "t": 3389.0,
+          "label": "Good Vibes Club and Week Ahead"
+        },
+        {
+          "t": 3787.0,
+          "label": "Market Check and Memecoin Runners"
+        },
+        {
+          "t": 4361.0,
+          "label": "Mutual Fund and X Cashtags"
+        }
+      ]
+    },
     "urn:uuid:1084588a-9619-5f9f-8452-3c542910d439": {
       "guid": "urn:uuid:1084588a-9619-5f9f-8452-3c542910d439",
       "video_id": "5On2lvVdLZs",
@@ -871,6 +929,56 @@
         }
       ]
     },
+    "urn:uuid:76380ec3-0667-5b2c-be7f-f3f8668bf3fe": {
+      "guid": "urn:uuid:76380ec3-0667-5b2c-be7f-f3f8668bf3fe",
+      "video_id": "m4zBmmRo4wU",
+      "title": "Reality Check: Nightshade / $STONKBROKER",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/m4zBmmRo4wU.mp3",
+      "type": "audio/mpeg",
+      "length": 66616320,
+      "published": "2026-09-16T15:02:46Z",
+      "duration_seconds": 4163,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/m4zBmmRo4wU.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 290.0,
+          "label": "Nightshades Community Confusion"
+        },
+        {
+          "t": 571.0,
+          "label": "Nightshades Trading Strategy"
+        },
+        {
+          "t": 1112.0,
+          "label": "Clarity Act Fails and Market Dip"
+        },
+        {
+          "t": 1746.0,
+          "label": "OpenSea Mobile App Invites"
+        },
+        {
+          "t": 2402.0,
+          "label": "Yield Fields Coming Soon"
+        },
+        {
+          "t": 2797.0,
+          "label": "OpenSea New Layout Preview"
+        },
+        {
+          "t": 2986.0,
+          "label": "NFT Mint Insider Drama"
+        },
+        {
+          "t": 3429.0,
+          "label": "Mutual Fund and Bearish Roadmap"
+        }
+      ]
+    },
     "urn:uuid:7991a8ec-8e1b-590b-8b2b-55e5a17ad038": {
       "guid": "urn:uuid:7991a8ec-8e1b-590b-8b2b-55e5a17ad038",
       "video_id": "aB6jzeByQ7I",
@@ -1526,6 +1634,118 @@
         {
           "t": 4524.0,
           "label": "Retardio Cousins Relaunch"
+        }
+      ]
+    },
+    "urn:uuid:be1ec50e-2280-51f8-8086-d00b06dd648e": {
+      "guid": "urn:uuid:be1ec50e-2280-51f8-8086-d00b06dd648e",
+      "video_id": "P14ZronBNpg",
+      "title": "Reality Check: SEC Tokenized Stocks / Nightshade / $STONKBROKER",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/P14ZronBNpg.mp3",
+      "type": "audio/mpeg",
+      "length": 92530176,
+      "published": "2026-09-17T15:00:37Z",
+      "duration_seconds": 5783,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/P14ZronBNpg.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 258.0,
+          "label": "Nightshades Night Recap"
+        },
+        {
+          "t": 527.0,
+          "label": "SEC Tokenization Exemption"
+        },
+        {
+          "t": 1328.0,
+          "label": "Opening StonkBrokers to US Users"
+        },
+        {
+          "t": 2037.0,
+          "label": "Clutch Markets Account Rebrand"
+        },
+        {
+          "t": 2223.0,
+          "label": "Why Nightshades Charts Changed"
+        },
+        {
+          "t": 2549.0,
+          "label": "Interns Mint Details"
+        },
+        {
+          "t": 3472.0,
+          "label": "What Interns Could Be Worth"
+        },
+        {
+          "t": 3718.0,
+          "label": "Rare Interns and Woke Trait Debate"
+        },
+        {
+          "t": 4170.0,
+          "label": "Clock In Rewards and Smart LP"
+        },
+        {
+          "t": 4629.0,
+          "label": "Robinhood Memes and Market Rally"
+        }
+      ]
+    },
+    "urn:uuid:c220fc01-645b-5c43-be53-d0354b0645cf": {
+      "guid": "urn:uuid:c220fc01-645b-5c43-be53-d0354b0645cf",
+      "video_id": "aGn9G5B1aTs",
+      "title": "Reality Check: $POS / Interns / $STONKBROKER",
+      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/aGn9G5B1aTs.mp3",
+      "type": "audio/mpeg",
+      "length": 70968192,
+      "published": "2026-09-23T15:00:37Z",
+      "duration_seconds": 4435,
+      "explicit": true,
+      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/aGn9G5B1aTs.json",
+      "chapters": [
+        {
+          "t": 0.0,
+          "label": "Intro"
+        },
+        {
+          "t": 452.0,
+          "label": "Guest Film Festival Update"
+        },
+        {
+          "t": 893.0,
+          "label": "Prism Token Breakout"
+        },
+        {
+          "t": 1075.0,
+          "label": "Market Pullback and Treasury Yields"
+        },
+        {
+          "t": 1277.0,
+          "label": "Tokenized Stocks Come to the US"
+        },
+        {
+          "t": 1663.0,
+          "label": "Jack Butcher Credits Mint"
+        },
+        {
+          "t": 2355.0,
+          "label": "Memecoin Picks and Reward Tokens"
+        },
+        {
+          "t": 3275.0,
+          "label": "Nightshades Game Strategy"
+        },
+        {
+          "t": 3540.0,
+          "label": "CryptoPunks Price Check"
+        },
+        {
+          "t": 3853.0,
+          "label": "Yield Fields Whitelist and XP Day"
         }
       ]
     },
@@ -2493,6 +2713,7 @@
     }
   },
   "guid_history": {
+    "urn:uuid:0afa6f1c-04eb-5644-b4c7-fbcdb6fc1842": "_qsLxuCPWmg",
     "urn:uuid:1084588a-9619-5f9f-8452-3c542910d439": "5On2lvVdLZs",
     "urn:uuid:152e0618-0773-5bf2-8af2-761a6e8c74a0": "Hr6VshFopM4",
     "urn:uuid:1c539de8-71f8-54ad-947b-345c65252b84": "RFgSIYqy4tc",
@@ -2508,6 +2729,7 @@
     "urn:uuid:5e6d7994-2e37-5f9a-9d6d-e4dd246ab1c6": "ipg0D19JHqw",
     "urn:uuid:69c4cfc3-bde7-55c9-b397-9e6b7955b0af": "kMv00fTVAW8",
     "urn:uuid:73f9c12b-84d3-579f-be2b-53cda3d904b4": "DAeM8PG1VdA",
+    "urn:uuid:76380ec3-0667-5b2c-be7f-f3f8668bf3fe": "m4zBmmRo4wU",
     "urn:uuid:7991a8ec-8e1b-590b-8b2b-55e5a17ad038": "aB6jzeByQ7I",
     "urn:uuid:7dd13175-aed3-5d7a-8ad6-6c03afdf94b7": "xjGR0QigS5E",
     "urn:uuid:85c7c2a3-3512-5b80-8765-0f68720c6d3c": "OO1ATsMnNOE",
@@ -2519,6 +2741,8 @@
     "urn:uuid:b0cae25e-2cea-5e90-999a-9d67151c0b3e": "7mr5FJ33MYU",
     "urn:uuid:b19214d4-18ca-56e4-a7a5-7d947c5b2df1": "LNOPYHGiEHo",
     "urn:uuid:b7e7250f-9052-5e40-a90e-af0ac1b24164": "OWkm3ENN3bo",
+    "urn:uuid:be1ec50e-2280-51f8-8086-d00b06dd648e": "P14ZronBNpg",
+    "urn:uuid:c220fc01-645b-5c43-be53-d0354b0645cf": "aGn9G5B1aTs",
     "urn:uuid:c3a1f6f3-c5e3-5dda-8cfe-52fed5a983fd": "Zpm21mfnU3k",
     "urn:uuid:c4ed2675-a744-558c-8105-503a64afc2f3": "GCX-o3Gm1iE",
     "urn:uuid:c543150d-5536-549d-a3af-2544897402f4": "q1vKaR1mxVs",
@@ -2537,5 +2761,5 @@
     "urn:uuid:f795aa55-4967-5189-aeee-66bed961c9ad": "hGSFUJRYY8o",
     "urn:uuid:fee74b06-92e7-55db-b324-f4924157f913": "Yp8rijFWFws"
   },
-  "verified_at": "2026-12-18T17:35:40Z"
+  "verified_at": "2026-12-19T04:37:42Z"
 }
