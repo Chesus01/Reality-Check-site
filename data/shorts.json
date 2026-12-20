@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-19T04:37:42Z",
+  "updated": "2026-12-20T04:26:36Z",
   "shorts": [
+    {
+      "id": "E4zCSQBgIzQ",
+      "title": "81 Government Servers Hacked With AI in Under 13 Hours",
+      "published": "2026-12-19T23:08:15Z",
+      "duration_seconds": 49,
+      "duration": "49s",
+      "description": "ARTEX AI hacking tool: how did hackers break into 81 US government servers in under 13 hours?\n\nMicrosoft patched the flaw on December 8. Within a day, the break ins started. Reuters counts about 80 victims, including NASA and the Department of Energy, and the Justice Department confirmed its emergency alert system was hit.\nThe fix was already out. Those servers just weren't updated.\n\nSources: Reut",
+      "thumbnail": "https://i.ytimg.com/vi/E4zCSQBgIzQ/maxresdefault.jpg",
+      "live_stream": false,
+      "chapters": [],
+      "tags": [
+        "AI & Tech"
+      ]
+    },
     {
       "id": "-adqWZsI9AE",
       "title": "$100 ChatGPT Skydive Is Now Free 1 Hour a Week on Plus",
@@ -153,21 +167,6 @@
       "live_stream": false,
       "chapters": [],
       "tags": [
-        "Pokémon & TCG"
-      ]
-    },
-    {
-      "id": "XyeoOPouWDc",
-      "title": "$660,000 Lugia EX in October, Then the Same Card Sold for $408,000",
-      "published": "2026-12-08T18:01:34Z",
-      "duration_seconds": 48,
-      "duration": "48s",
-      "description": "Which Lugia EX price would you trust, $660,000 or $408,000? A Lugia EX Plasma Storm PSA 10 sold for $660,000 in October, and another copy of the same card sold for $408,000 with buyer's premium in December.\n\nTabletopMeta reports the October $660,000 sale is missing from Fanatics Collect sales history, which says it removes any sale that isn't paid for.\n\nSources:\nKeyWire, Lugia sales\nWargamer, Lugi",
-      "thumbnail": "https://i.ytimg.com/vi/XyeoOPouWDc/maxresdefault.jpg",
-      "live_stream": false,
-      "chapters": [],
-      "tags": [
-        "Crypto & Markets",
         "Pokémon & TCG"
       ]
     }

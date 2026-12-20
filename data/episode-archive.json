@@ -4438,15 +4438,79 @@
       "published": "2026-12-18T16:00:52Z",
       "duration_seconds": 6620,
       "duration": "1h 50m",
-      "description": "Reality Check: AI Agents Take Over?\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nEvery show includes 10 to 15 m",
-      "description_full": "Reality Check: AI Agents Take Over?\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nEvery show includes 10 to 15 minutes on Pokémon, One Piece and sports cards.\n\nWe question everything, verify the truth, talk through the noise, and try to find that 1% of real alpha while keeping the show entertaining.\n\nFollow along for:\nCrypto and NFT news\nPokémon, One Piece and sports cards\nRobinhood Chain\nMarket reactions\nCreator interviews\nCommunity conversations\nUnfiltered timeline takes\n\nFollow on X:\n@chesus\n@RealityCheck_RR\n\nQuestion. Think. Verify.\n\n#crypto #web3 #ai",
+      "description": "AI takes over the show: building with AI agents, AI made movies from NFT IP like Meebits, and whether Hollywood already uses AI or AI can really be creative.\nPlus stocks rally, ETH outperforms Bitcoin, Anthropic keeps climbing, the Bored Apes vs Pudgy Penguins debate, and live CardWall pulls all show.\n\nToday's partners: The CardWall\n\nChapters\n00:00:00 Intro\n00:08:54 Stock Market Rally\n00:11:54 ETH",
+      "description_full": "AI takes over the show: building with AI agents, AI made movies from NFT IP like Meebits, and whether Hollywood already uses AI or AI can really be creative.\nPlus stocks rally, ETH outperforms Bitcoin, Anthropic keeps climbing, the Bored Apes vs Pudgy Penguins debate, and live CardWall pulls all show.\n\nToday's partners: The CardWall\n\nChapters\n00:00:00 Intro\n00:08:54 Stock Market Rally\n00:11:54 ETH Outperforms Bitcoin\n00:19:04 Anthropic Stock Rally\n00:30:42 Building With AI Agents\n00:35:38 Bored Apes vs Pudgy Penguins\n00:42:48 AI Movies From NFT IP\n00:53:04 Hollywood Already Uses AI\n01:08:24 Building a Browser Game\n01:17:05 Is AI Really Creative\n01:20:10 Film Distribution Costs\n01:41:12 Web3 Fishing Lures\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nEvery show includes 10 to 15 minutes on Pokémon, One Piece and sports cards.\n\nWe question everything, verify the truth, talk through the noise, and try to find that 1% of real alpha while keeping the show entertaining.\n\nFollow along for:\nCrypto and NFT news\nPokémon, One Piece and sports cards\nRobinhood Chain\nMarket reactions\nCreator interviews\nCommunity conversations\nUnfiltered timeline takes\n\nFollow on X:\n@chesus\n@RealityCheck_RR\n\nQuestion. Think. Verify.\n\n#crypto #web3 #ai",
       "thumbnail": "https://i.ytimg.com/vi/HhxPj-AIPsc/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 534,
+          "time": "00:08:54",
+          "label": "Stock Market Rally"
+        },
+        {
+          "t": 714,
+          "time": "00:11:54",
+          "label": "ETH Outperforms Bitcoin"
+        },
+        {
+          "t": 1144,
+          "time": "00:19:04",
+          "label": "Anthropic Stock Rally"
+        },
+        {
+          "t": 1842,
+          "time": "00:30:42",
+          "label": "Building With AI Agents"
+        },
+        {
+          "t": 2138,
+          "time": "00:35:38",
+          "label": "Bored Apes vs Pudgy Penguins"
+        },
+        {
+          "t": 2568,
+          "time": "00:42:48",
+          "label": "AI Movies From NFT IP"
+        },
+        {
+          "t": 3184,
+          "time": "00:53:04",
+          "label": "Hollywood Already Uses AI"
+        },
+        {
+          "t": 4104,
+          "time": "01:08:24",
+          "label": "Building a Browser Game"
+        },
+        {
+          "t": 4625,
+          "time": "01:17:05",
+          "label": "Is AI Really Creative"
+        },
+        {
+          "t": 4810,
+          "time": "01:20:10",
+          "label": "Film Distribution Costs"
+        },
+        {
+          "t": 6072,
+          "time": "01:41:12",
+          "label": "Web3 Fishing Lures"
+        }
+      ],
       "tags": [
+        "Crypto & Markets",
+        "NFTs & Culture",
+        "Pokémon & TCG",
         "AI & Tech"
       ]
     }
   },
-  "updated": "2026-12-19T21:02:37Z"
+  "updated": "2026-12-20T04:26:36Z"
 }
