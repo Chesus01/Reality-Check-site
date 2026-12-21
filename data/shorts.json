@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-21T04:57:02Z",
+  "updated": "2026-12-21T22:27:25Z",
   "shorts": [
+    {
+      "id": "4VWR6dCWuVE",
+      "title": "2x Claude Usage for $0 Extra: Opus 5.6 Just Dropped",
+      "published": "2026-12-21T20:43:37Z",
+      "duration_seconds": 67,
+      "duration": "1m",
+      "description": "Anthropic just dropped Claude Opus 5.6, and for the holidays, paid plans get up to double the usage through January 3. If you already subscribe, you also get one free limit reset to use by Christmas Eve. The new Opus costs the same as Opus 5.5. In Anthropic's test, Opus 5.6 built a working computer inside a browser tab in 10 minutes on 3 of 5 tries, and with 12 hours it booted in 35 seconds versus",
+      "thumbnail": "https://i.ytimg.com/vi/4VWR6dCWuVE/maxresdefault.jpg",
+      "live_stream": false,
+      "chapters": [],
+      "tags": [
+        "AI & Tech"
+      ]
+    },
     {
       "id": "H5KG8vFFMaQ",
       "title": "$875 Million, and the AI Is Confusing Air Traffic Controllers",
@@ -150,20 +164,6 @@
       "duration": "49s",
       "description": "I pay $20 a month for ChatGPT. So can free Gemini beat it?\n\nI gave both the exact same prompt: build a working quantum risk checker for crypto wallets. Free Gemini built the whole site in under a minute. ChatGPT took over 5 minutes, and the design was on another level.\n\nThen I actually used them. On Gemini, every answer moved the risk score. On ChatGPT, I answered every question and it never gave ",
       "thumbnail": "https://i.ytimg.com/vi/Lh4Sxjd5bAc/maxresdefault.jpg",
-      "live_stream": false,
-      "chapters": [],
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "M3UwFlgnIrw",
-      "title": "I Tested Google's \"Under 2 Seconds\" Live Translate Claim",
-      "published": "2026-12-10T23:00:40Z",
-      "duration_seconds": 39,
-      "duration": "39s",
-      "description": "Can Google's Gemini 4 Live Translate really translate 70+ languages in under 2 seconds? I don't take a company's word for it, so I played a Spanish newscast and let my phone translate it live.\n\nWould you trust your phone to translate for you in another country? Tell me below.\n\nSources:\nGoogle announcement (Dec 2, 2026): blog.google\nCoverage: Android Headlines, Digital Trends\n\n#ai #aitools #googlet",
-      "thumbnail": "https://i.ytimg.com/vi/M3UwFlgnIrw/maxresdefault.jpg",
       "live_stream": false,
       "chapters": [],
       "tags": [

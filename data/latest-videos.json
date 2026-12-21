@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "0JjjroaG9Js",
+      "title": "Reality Check: Ai / Market News & Bad Bad",
+      "thumbnail": "https://i.ytimg.com/vi/0JjjroaG9Js/maxresdefault.jpg"
+    },
+    {
       "id": "HhxPj-AIPsc",
       "title": "Reality Check: AI Agents Take Over?",
       "thumbnail": "https://i.ytimg.com/vi/HhxPj-AIPsc/maxresdefault.jpg"
@@ -24,12 +29,7 @@
       "id": "R21ikie2fcw",
       "title": "First Class Frenchies NFT Mint with Don Diablo | Reality Check",
       "thumbnail": "https://i.ytimg.com/vi/R21ikie2fcw/maxresdefault.jpg"
-    },
-    {
-      "id": "dAZsxfC2iHM",
-      "title": "Reality Check: $BTC Exposed / Ledger / Ai",
-      "thumbnail": "https://i.ytimg.com/vi/dAZsxfC2iHM/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-12-18T21:47:22Z"
+  "updated": "2026-12-21T22:27:25Z"
 }

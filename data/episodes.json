@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-21T14:45:27Z",
+  "updated": "2026-12-21T22:27:25Z",
   "episodes": [
+    {
+      "id": "0JjjroaG9Js",
+      "title": "Reality Check: Ai / Market News & Bad Bad",
+      "published": "2026-12-21T16:00:40Z",
+      "duration_seconds": 7136,
+      "duration": "1h 58m",
+      "description": "Reality Check: Ai / Market News & Bad Bad\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nEvery show includes 10 t",
+      "thumbnail": "https://i.ytimg.com/vi/0JjjroaG9Js/maxresdefault.jpg",
+      "live_stream": true,
+      "chapters": [],
+      "tags": [
+        "Crypto & Markets",
+        "AI & Tech"
+      ]
+    },
     {
       "id": "HhxPj-AIPsc",
       "title": "Reality Check: AI Agents Take Over?",
@@ -3946,81 +3961,6 @@
         "Crypto & Markets",
         "NFTs & Culture",
         "AI & Tech"
-      ]
-    },
-    {
-      "id": "xjGR0QigS5E",
-      "title": "Live Graded Card Giveaway on The CardWall",
-      "published": "2026-10-02T15:00:37Z",
-      "duration_seconds": 4074,
-      "duration": "1h 7m",
-      "description": "A live graded card giveaway on The CardWall.\nPlus the Abstract FUD and what it means for the ecosystem.\n\nChapters\n00:00:00 Intro\n00:07:22 Abstract FUD and Silence\n00:17:07 Bearish Team and Abstract Floors\n00:24:01 Blast Shutting Down\n00:27:22 Duck Race and Snorlax Pull\n00:34:47 Creepz New Website\n00:40:43 Halo Nodes and TMF Pass\n00:44:48 CardWall Box Game\n00:49:01 StonkBrokers and GVC News\n00:52:0",
-      "thumbnail": "https://i.ytimg.com/vi/xjGR0QigS5E/maxresdefault.jpg",
-      "live_stream": true,
-      "chapters": [
-        {
-          "t": 0,
-          "time": "00:00:00",
-          "label": "Intro"
-        },
-        {
-          "t": 442,
-          "time": "00:07:22",
-          "label": "Abstract FUD and Silence"
-        },
-        {
-          "t": 1027,
-          "time": "00:17:07",
-          "label": "Bearish Team and Abstract Floors"
-        },
-        {
-          "t": 1441,
-          "time": "00:24:01",
-          "label": "Blast Shutting Down"
-        },
-        {
-          "t": 1642,
-          "time": "00:27:22",
-          "label": "Duck Race and Snorlax Pull"
-        },
-        {
-          "t": 2087,
-          "time": "00:34:47",
-          "label": "Creepz New Website"
-        },
-        {
-          "t": 2443,
-          "time": "00:40:43",
-          "label": "Halo Nodes and TMF Pass"
-        },
-        {
-          "t": 2688,
-          "time": "00:44:48",
-          "label": "CardWall Box Game"
-        },
-        {
-          "t": 2941,
-          "time": "00:49:01",
-          "label": "StonkBrokers and GVC News"
-        },
-        {
-          "t": 3121,
-          "time": "00:52:01",
-          "label": "Box Game Card Pull"
-        },
-        {
-          "t": 3459,
-          "time": "00:57:39",
-          "label": "Founder Pizza Shop Debate"
-        },
-        {
-          "t": 3602,
-          "time": "01:00:02",
-          "label": "Charizard Card Pull"
-        }
-      ],
-      "tags": [
-        "Pokémon & TCG"
       ]
     }
   ]
