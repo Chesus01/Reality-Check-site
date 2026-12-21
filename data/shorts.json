@@ -1,13 +1,27 @@
 {
-  "updated": "2026-12-20T17:04:03Z",
+  "updated": "2026-12-21T04:57:02Z",
   "shorts": [
+    {
+      "id": "H5KG8vFFMaQ",
+      "title": "$875 Million, and the AI Is Confusing Air Traffic Controllers",
+      "published": "2026-12-20T23:00:24Z",
+      "duration_seconds": 54,
+      "duration": "54s",
+      "description": "FAA SMART AI air traffic system: did the FAA hand the skies to AI too fast?\n\nThe FAA's $875 million contract with Air Space Intelligence is behind SMART, an AI system that suggests flight routes. It went nationwide on November 10.\nFAA traffic management specialist Michael Rejent went to Congress as a whistleblower, listing four times controllers questioned or overrode the AI, including two Fort La",
+      "thumbnail": "https://i.ytimg.com/vi/H5KG8vFFMaQ/maxresdefault.jpg",
+      "live_stream": false,
+      "chapters": [],
+      "tags": [
+        "AI & Tech"
+      ]
+    },
     {
       "id": "BBoQHLz8GUc",
       "title": "$200 a Month, and People Are Canceling Claude Anyway",
       "published": "2026-12-20T14:31:16Z",
       "duration_seconds": 51,
       "duration": "51s",
-      "description": "Anthropic says its next Opus model will block research on LLM pretraining. Co founder Sam McCandlish admitted it won't be popular, and critics point out Anthropic's own internal models don't have these limits. The internet answered with #DeClaude, and Yann LeCun replied \"Time to declaude.\" Is this safety, or pulling up the ladder? Would you cancel over this?\n\n#Claude #Anthropic #AI #DeClaude #AINe",
+      "description": "Anthropic Claude Opus LLM pretraining block: is this safety, or pulling up the ladder? Would you cancel Claude over this?\n\nAnthropic says its next Opus model will block research on LLM pretraining. Co founder Sam McCandlish admitted it won't be popular, and critics point out Anthropic's own internal models don't have these limits.\nThe internet answered with the DeClaude hashtag, and Yann LeCun rep",
       "thumbnail": "https://i.ytimg.com/vi/BBoQHLz8GUc/maxresdefault.jpg",
       "live_stream": false,
       "chapters": [],
@@ -154,20 +168,6 @@
       "chapters": [],
       "tags": [
         "AI & Tech"
-      ]
-    },
-    {
-      "id": "p39aOc69fWg",
-      "title": "$613,650 for a Koffing Card: The Pokémon Snap Prize That Tripled",
-      "published": "2026-12-09T17:00:22Z",
-      "duration_seconds": 49,
-      "duration": "49s",
-      "description": "Would you pay $613,650 for a Koffing? A 1999 Pokémon Snap contest Koffing just sold for that, the most expensive Koffing card ever.\n\nThe card is a PSA 8, pop 3 in that grade, sold in Alt's auction. It's one of only 15 copies made for the 1999 64 Mario Stadium Best Photo Contest in Japan, where winners' Pokémon Snap photos were printed on real cards. In August, a BGS 9 copy sold at Fanatics for $18",
-      "thumbnail": "https://i.ytimg.com/vi/p39aOc69fWg/maxresdefault.jpg",
-      "live_stream": false,
-      "chapters": [],
-      "tags": [
-        "Pokémon & TCG"
       ]
     }
   ]
