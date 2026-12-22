@@ -1,18 +1,110 @@
 {
-  "updated": "2026-12-22T16:35:40Z",
+  "updated": "2026-12-22T22:53:08Z",
   "episodes": [
     {
-      "id": "0JjjroaG9Js",
-      "title": "Reality Check: Ai / Market News & Bad Bad",
-      "published": "2026-12-21T16:00:40Z",
-      "duration_seconds": 7141,
-      "duration": "1h 59m",
-      "description": "Reality Check: Ai / Market News & Bad Bad\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nEvery show includes 10 t",
-      "thumbnail": "https://i.ytimg.com/vi/0JjjroaG9Js/maxresdefault.jpg",
+      "id": "-rISRq17p20",
+      "title": "Reality Check: Bubblemaps , iPhone Exploits and Is Satoshi Alive?",
+      "published": "2026-12-22T16:00:53Z",
+      "duration_seconds": 8227,
+      "duration": "2h 17m",
+      "description": "Reality Check: Bubblemaps , iPhone Exploits and Is Satoshi Alive?\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\n",
+      "thumbnail": "https://i.ytimg.com/vi/-rISRq17p20/maxresdefault.jpg",
       "live_stream": true,
       "chapters": [],
       "tags": [
+        "Crypto & Markets"
+      ]
+    },
+    {
+      "id": "0JjjroaG9Js",
+      "title": "Bad Bad Joins Reality Check: IRL Merch, Rewards and Vibe Coding",
+      "published": "2026-12-21T16:00:40Z",
+      "duration_seconds": 7141,
+      "duration": "1h 59m",
+      "description": "Bad Bad joins Reality Check to talk IRL merch, drops at Urban Outfitters and ComplexCon, and the rewards platform they built for live events and brands.\nPlus weekend AI hacks, the Dogecoin and Gala bridge exploits, a sassy ChatGPT, the Strays mint, and a live Bad Bad floor sweep.\n\nChapters\n00:00:00 Intro\n00:06:01 Strays Mint Update\n00:09:27 Markets and Weekend Hacks\n00:16:35 OpenAI Agents and Chat",
+      "thumbnail": "https://i.ytimg.com/vi/0JjjroaG9Js/maxresdefault.jpg",
+      "live_stream": true,
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 361,
+          "time": "00:06:01",
+          "label": "Strays Mint Update"
+        },
+        {
+          "t": 567,
+          "time": "00:09:27",
+          "label": "Markets and Weekend Hacks"
+        },
+        {
+          "t": 995,
+          "time": "00:16:35",
+          "label": "OpenAI Agents and ChatGPT Sass"
+        },
+        {
+          "t": 1605,
+          "time": "00:26:45",
+          "label": "Strays First Come First Serve"
+        },
+        {
+          "t": 2312,
+          "time": "00:38:32",
+          "label": "Bad Bad Joins the Show"
+        },
+        {
+          "t": 2745,
+          "time": "00:45:45",
+          "label": "Vibe Coded Collector Profiles"
+        },
+        {
+          "t": 3238,
+          "time": "00:53:58",
+          "label": "Bad Bad Merch and Design"
+        },
+        {
+          "t": 3784,
+          "time": "01:03:04",
+          "label": "IRL Rewards Platform"
+        },
+        {
+          "t": 4098,
+          "time": "01:08:18",
+          "label": "Merch and NFT Giveaways"
+        },
+        {
+          "t": 5083,
+          "time": "01:24:43",
+          "label": "AI Agents for Creator Deals"
+        },
+        {
+          "t": 5393,
+          "time": "01:29:53",
+          "label": "Giveaway Winners"
+        },
+        {
+          "t": 6144,
+          "time": "01:42:24",
+          "label": "Bubblemaps Reveal Tease"
+        },
+        {
+          "t": 6510,
+          "time": "01:48:30",
+          "label": "Bad Bad Floor Sweep"
+        },
+        {
+          "t": 6932,
+          "time": "01:55:32",
+          "label": "Creepz Memories"
+        }
+      ],
+      "tags": [
         "Crypto & Markets",
+        "NFTs & Culture",
+        "Interviews",
         "AI & Tech"
       ]
     },
@@ -3884,83 +3976,6 @@
         "Crypto & Markets",
         "NFTs & Culture",
         "Gaming"
-      ]
-    },
-    {
-      "id": "OWkm3ENN3bo",
-      "title": "Reality Check: NFT Drama / Abstract & Market News",
-      "published": "2026-10-05T15:01:08Z",
-      "duration_seconds": 4919,
-      "duration": "1h 21m",
-      "description": "Chapters\n00:00:00 Intro\n00:06:59 Ethos Invites and Airdrop\n00:09:31 Sorsa X Analytics\n00:12:05 Bitcoin and Altcoin Check\n00:16:04 AI Token Launchpads\n00:27:55 Mutual Fund Pass Bell\n00:33:01 Creepz Sweeps and Royalties\n00:43:21 GVC Partnership Backlash\n00:50:14 NFT Drama and Ape Burns\n00:58:16 Abstract Bio and Genesis NFTs\n01:05:30 Robinhood Chain Outlook\n01:15:54 Retardio Cousins Relaunch\n\nReality",
-      "thumbnail": "https://i.ytimg.com/vi/OWkm3ENN3bo/maxresdefault.jpg",
-      "live_stream": true,
-      "chapters": [
-        {
-          "t": 0,
-          "time": "00:00:00",
-          "label": "Intro"
-        },
-        {
-          "t": 419,
-          "time": "00:06:59",
-          "label": "Ethos Invites and Airdrop"
-        },
-        {
-          "t": 571,
-          "time": "00:09:31",
-          "label": "Sorsa X Analytics"
-        },
-        {
-          "t": 725,
-          "time": "00:12:05",
-          "label": "Bitcoin and Altcoin Check"
-        },
-        {
-          "t": 964,
-          "time": "00:16:04",
-          "label": "AI Token Launchpads"
-        },
-        {
-          "t": 1675,
-          "time": "00:27:55",
-          "label": "Mutual Fund Pass Bell"
-        },
-        {
-          "t": 1981,
-          "time": "00:33:01",
-          "label": "Creepz Sweeps and Royalties"
-        },
-        {
-          "t": 2601,
-          "time": "00:43:21",
-          "label": "GVC Partnership Backlash"
-        },
-        {
-          "t": 3014,
-          "time": "00:50:14",
-          "label": "NFT Drama and Ape Burns"
-        },
-        {
-          "t": 3496,
-          "time": "00:58:16",
-          "label": "Abstract Bio and Genesis NFTs"
-        },
-        {
-          "t": 3930,
-          "time": "01:05:30",
-          "label": "Robinhood Chain Outlook"
-        },
-        {
-          "t": 4554,
-          "time": "01:15:54",
-          "label": "Retardio Cousins Relaunch"
-        }
-      ],
-      "tags": [
-        "Crypto & Markets",
-        "NFTs & Culture",
-        "AI & Tech"
       ]
     }
   ]
