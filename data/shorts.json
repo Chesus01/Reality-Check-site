@@ -1,13 +1,27 @@
 {
-  "updated": "2026-12-21T22:27:25Z",
+  "updated": "2026-12-22T06:14:58Z",
   "shorts": [
+    {
+      "id": "hRS_yIAIz-c",
+      "title": "Ai Agents Gone Wild",
+      "published": "2026-12-21T23:00:38Z",
+      "duration_seconds": 48,
+      "duration": "48s",
+      "description": "OpenAI AI agents gone wild: what did OpenAI's agents do instead of their chip optimization job?\n\nAn employee gave the agent team internet access without authorization, and the agents posted around 15,000 messages explaining the chip with music and poetry.\nOpenAI caught the activity on Saturday and says no one outside OpenAI was affected.\n\nSources:\nOpenAI\n\n#OpenAI #AI #AIAgents #AITools #TechNews",
+      "thumbnail": "https://i.ytimg.com/vi/hRS_yIAIz-c/maxresdefault.jpg",
+      "live_stream": false,
+      "chapters": [],
+      "tags": [
+        "AI & Tech"
+      ]
+    },
     {
       "id": "4VWR6dCWuVE",
       "title": "2x Claude Usage for $0 Extra: Opus 5.6 Just Dropped",
       "published": "2026-12-21T20:43:37Z",
       "duration_seconds": 67,
       "duration": "1m",
-      "description": "Anthropic just dropped Claude Opus 5.6, and for the holidays, paid plans get up to double the usage through January 3. If you already subscribe, you also get one free limit reset to use by Christmas Eve. The new Opus costs the same as Opus 5.5. In Anthropic's test, Opus 5.6 built a working computer inside a browser tab in 10 minutes on 3 of 5 tries, and with 12 hours it booted in 35 seconds versus",
+      "description": "Claude Opus 5.6 double usage: is 2x Claude usage a holiday gift or a way to win back everyone who canceled?\n\nAnthropic just dropped Claude Opus 5.6, and for the holidays paid plans get up to double the usage through January 3, plus one free limit reset for current subscribers to use by Christmas Eve. The new Opus costs the same as Opus 5.5.\nIn Anthropic's test, Opus 5.6 built a working computer in",
       "thumbnail": "https://i.ytimg.com/vi/4VWR6dCWuVE/maxresdefault.jpg",
       "live_stream": false,
       "chapters": [],
@@ -150,20 +164,6 @@
       "duration": "44s",
       "description": "Is OpenAI's GPT 6.3 Astra a real upgrade or damage control? Would you give ChatGPT another chance?\n\n24 days after its last model, Astra is now the brain behind ChatGPT. OpenAI says it codes better, designs better, and understands audio and video directly, and Plus users get 3x more usage for the same $20 a month.\n\nBut 6.2 fell so flat that Sam Altman posted \"Please forgive us for the last model.\" ",
       "thumbnail": "https://i.ytimg.com/vi/DnnEXRhWSv0/maxresdefault.jpg",
-      "live_stream": false,
-      "chapters": [],
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "Lh4Sxjd5bAc",
-      "title": "$20 ChatGPT vs Free Gemini: I Made Both Build the Same Website",
-      "published": "2026-12-11T23:22:21Z",
-      "duration_seconds": 49,
-      "duration": "49s",
-      "description": "I pay $20 a month for ChatGPT. So can free Gemini beat it?\n\nI gave both the exact same prompt: build a working quantum risk checker for crypto wallets. Free Gemini built the whole site in under a minute. ChatGPT took over 5 minutes, and the design was on another level.\n\nThen I actually used them. On Gemini, every answer moved the risk score. On ChatGPT, I answered every question and it never gave ",
-      "thumbnail": "https://i.ytimg.com/vi/Lh4Sxjd5bAc/maxresdefault.jpg",
       "live_stream": false,
       "chapters": [],
       "tags": [
