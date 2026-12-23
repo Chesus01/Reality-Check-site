@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-23T13:28:23Z",
+  "updated": "2026-12-23T20:30:14Z",
   "episodes": [
+    {
+      "id": "rEzp2tt0OqM",
+      "title": "Reality Check: Christmas Special, Markets and Card Wall Giveaway",
+      "published": "2026-12-23T16:01:20Z",
+      "duration_seconds": 6979,
+      "duration": "1h 56m",
+      "description": "Reality Check: Christmas Special, Markets and Card Wall Giveaway\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nE",
+      "thumbnail": "https://i.ytimg.com/vi/rEzp2tt0OqM/maxresdefault.jpg",
+      "live_stream": true,
+      "chapters": [],
+      "tags": [
+        "Crypto & Markets",
+        "Pokémon & TCG"
+      ]
+    },
     {
       "id": "-rISRq17p20",
       "title": "Claynosaurz Joins Reality Check: Prime Series, Toys and 2027 Plans",
@@ -3974,88 +3989,6 @@
       "tags": [
         "Crypto & Markets",
         "NFTs & Culture"
-      ]
-    },
-    {
-      "id": "RuArO4VP9bg",
-      "title": "Reality Check: Ossen / Bearish Casino / Abstract & Market News",
-      "published": "2026-10-06T15:00:50Z",
-      "duration_seconds": 4589,
-      "duration": "1h 16m",
-      "description": "Chapters\n00:00:00 Intro\n00:11:44 Ossen Collector Mystery\n00:14:37 ApeFest Event Rundown\n00:18:59 Nightshades Token Wick\n00:22:55 Imperial Perps Seed Round\n00:26:07 Bitcoin and Stock Rally\n00:30:56 Memecoins and Copy Trading\n00:38:52 Cambria and Hamieverse on ETH\n00:44:23 Pudgy Penguins at Kung Fu Tea\n00:48:35 Yield Fields Farming Game\n00:53:40 StonkBrokers at TOKEN2049\n00:58:58 Standard Reserve La",
-      "thumbnail": "https://i.ytimg.com/vi/RuArO4VP9bg/maxresdefault.jpg",
-      "live_stream": true,
-      "chapters": [
-        {
-          "t": 0,
-          "time": "00:00:00",
-          "label": "Intro"
-        },
-        {
-          "t": 704,
-          "time": "00:11:44",
-          "label": "Ossen Collector Mystery"
-        },
-        {
-          "t": 877,
-          "time": "00:14:37",
-          "label": "ApeFest Event Rundown"
-        },
-        {
-          "t": 1139,
-          "time": "00:18:59",
-          "label": "Nightshades Token Wick"
-        },
-        {
-          "t": 1375,
-          "time": "00:22:55",
-          "label": "Imperial Perps Seed Round"
-        },
-        {
-          "t": 1567,
-          "time": "00:26:07",
-          "label": "Bitcoin and Stock Rally"
-        },
-        {
-          "t": 1856,
-          "time": "00:30:56",
-          "label": "Memecoins and Copy Trading"
-        },
-        {
-          "t": 2332,
-          "time": "00:38:52",
-          "label": "Cambria and Hamieverse on ETH"
-        },
-        {
-          "t": 2663,
-          "time": "00:44:23",
-          "label": "Pudgy Penguins at Kung Fu Tea"
-        },
-        {
-          "t": 2915,
-          "time": "00:48:35",
-          "label": "Yield Fields Farming Game"
-        },
-        {
-          "t": 3220,
-          "time": "00:53:40",
-          "label": "StonkBrokers at TOKEN2049"
-        },
-        {
-          "t": 3538,
-          "time": "00:58:58",
-          "label": "Standard Reserve Launchpad"
-        },
-        {
-          "t": 4048,
-          "time": "01:07:28",
-          "label": "Moonshot Listings and Wrap Up"
-        }
-      ],
-      "tags": [
-        "Crypto & Markets",
-        "NFTs & Culture",
-        "Gaming"
       ]
     }
   ]

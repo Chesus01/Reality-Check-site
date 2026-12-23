@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "rEzp2tt0OqM",
+      "title": "Reality Check: Christmas Special, Markets and Card Wall Giveaway",
+      "thumbnail": "https://i.ytimg.com/vi/rEzp2tt0OqM/maxresdefault.jpg"
+    },
+    {
       "id": "-rISRq17p20",
       "title": "Claynosaurz Joins Reality Check: Prime Series, Toys and 2027 Plans",
       "thumbnail": "https://i.ytimg.com/vi/-rISRq17p20/maxresdefault.jpg"
@@ -24,12 +29,7 @@
       "id": "hGSFUJRYY8o",
       "title": "Reality Check: Bitcoin Bottom or Trap?",
       "thumbnail": "https://i.ytimg.com/vi/hGSFUJRYY8o/maxresdefault.jpg"
-    },
-    {
-      "id": "7mr5FJ33MYU",
-      "title": "Reality Check: Can a Post Become a Market? Live with Kash",
-      "thumbnail": "https://i.ytimg.com/vi/7mr5FJ33MYU/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-12-23T05:36:28Z"
+  "updated": "2026-12-23T20:30:14Z"
 }
