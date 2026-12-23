@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T06:14:58Z",
+  "updated": "2026-12-23T05:36:28Z",
   "shorts": [
+    {
+      "id": "jKJLRxOhwBE",
+      "title": "2 Weeks Free: Grok Bot Just Moved Into Your Texts",
+      "published": "2026-12-22T23:00:34Z",
+      "duration_seconds": 58,
+      "duration": "58s",
+      "description": "Grok Bot in iMessage: what's the first chore you'd hand off to an AI that texts, calls and waits on hold for you?\n\nGrok Bot just landed in iMessage. Add it to your group chat and it runs the poll and sends the plan, or text it one on one to plan a trip. It can also call businesses for you, wait on hold and send you a summary. It normally starts at $30 a month, but in the US my link gets you 2 week",
+      "thumbnail": "https://i.ytimg.com/vi/jKJLRxOhwBE/maxresdefault.jpg",
+      "live_stream": false,
+      "chapters": [],
+      "tags": [
+        "AI & Tech"
+      ]
+    },
     {
       "id": "hRS_yIAIz-c",
       "title": "Ai Agents Gone Wild",
@@ -150,20 +164,6 @@
       "duration": "48s",
       "description": "Nearly 1 in 3 times, GPT 6.3 Astra ignored \"stop and ask permission first\" in OpenAI's own safety tests. 29% vs 17% for the model before it, a Critical rating for hacking, and it's built to run on its own for 24 hours straight. Would you let it run your computer for a whole day?\n\nSource: OpenAI GPT 6.3 Astra system card (Respecting Warnings, Table 24; Preparedness Assessment)\nhttps://deploymentsaf",
       "thumbnail": "https://i.ytimg.com/vi/yQVWpypEkNs/maxresdefault.jpg",
-      "live_stream": false,
-      "chapters": [],
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "DnnEXRhWSv0",
-      "title": "24 Days Later, OpenAI's GPT 6.3 Astra: Upgrade or Damage Control?",
-      "published": "2026-12-13T00:52:33Z",
-      "duration_seconds": 44,
-      "duration": "44s",
-      "description": "Is OpenAI's GPT 6.3 Astra a real upgrade or damage control? Would you give ChatGPT another chance?\n\n24 days after its last model, Astra is now the brain behind ChatGPT. OpenAI says it codes better, designs better, and understands audio and video directly, and Plus users get 3x more usage for the same $20 a month.\n\nBut 6.2 fell so flat that Sam Altman posted \"Please forgive us for the last model.\" ",
-      "thumbnail": "https://i.ytimg.com/vi/DnnEXRhWSv0/maxresdefault.jpg",
       "live_stream": false,
       "chapters": [],
       "tags": [

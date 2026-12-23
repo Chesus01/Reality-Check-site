@@ -4607,19 +4607,99 @@
     },
     "-rISRq17p20": {
       "id": "-rISRq17p20",
-      "title": "Reality Check: Bubblemaps , iPhone Exploits and Is Satoshi Alive?",
+      "title": "Claynosaurz Joins Reality Check: Prime Series, Toys and 2027 Plans",
       "published": "2026-12-22T16:00:53Z",
       "duration_seconds": 8227,
       "duration": "2h 17m",
-      "description": "Reality Check: Bubblemaps , iPhone Exploits and Is Satoshi Alive?\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\n",
-      "description_full": "Reality Check: Bubblemaps , iPhone Exploits and Is Satoshi Alive?\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nEvery show includes 10 to 15 minutes on Pokémon, One Piece and sports cards.\n\nWe question everything, verify the truth, talk through the noise, and try to find that 1% of real alpha while keeping the show entertaining.\n\nFollow along for:\nCrypto and NFT news\nPokémon, One Piece and sports cards\nRobinhood Chain\nMarket reactions\nCreator interviews\nCommunity conversations\nUnfiltered timeline takes\n\nFollow on X:\n@chesus\n@RealityCheck_RR\n\nQuestion. Think. Verify.\n\n#crypto  #ai  #web3  #finance #investment",
+      "description": "Claynosaurz joins Reality Check to talk their Amazon Prime series, the long road to shipping their blind box toys, NFTs versus digital collectibles, and plans for 2027.\nPlus OpenSea year in review, a project team wallet dumping NFTs into bids, memecoin trench talk, the Bearish year in review game, and a $100 CardWall pull giveaway.\n\nToday's partners: The CardWall\n\nChapters\n00:00:00 Show Open\n00:07",
+      "description_full": "Claynosaurz joins Reality Check to talk their Amazon Prime series, the long road to shipping their blind box toys, NFTs versus digital collectibles, and plans for 2027.\nPlus OpenSea year in review, a project team wallet dumping NFTs into bids, memecoin trench talk, the Bearish year in review game, and a $100 CardWall pull giveaway.\n\nToday's partners: The CardWall\n\nChapters\n00:00:00 Show Open\n00:07:00 OpenSea Year in Review\n00:16:04 Market Update\n00:22:59 Team Wallet NFT Dump\n00:40:04 Memecoin Trenches\n00:51:47 14,000 Coin Deployer Bot\n00:56:56 Team Wallet Buyback\n01:02:20 Bearish Year in Review Game\n01:08:27 Claynosaurz Joins the Show\n01:10:12 Claynosaurz on Amazon Prime\n01:17:56 Blind Box Shipping Delays\n01:26:23 NFTs or Digital Collectibles\n01:33:21 Founders and Tribalism\n01:54:21 The CardWall Explained\n02:04:52 CardWall Pull Giveaway\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nEvery show includes 10 to 15 minutes on Pokémon, One Piece and sports cards.\n\nWe question everything, verify the truth, talk through the noise, and try to find that 1% of real alpha while keeping the show entertaining.\n\nFollow along for:\nCrypto and NFT news\nPokémon, One Piece and sports cards\nRobinhood Chain\nMarket reactions\nCreator interviews\nCommunity conversations\nUnfiltered timeline takes\n\nFollow on X:\n@chesus\n@RealityCheck_RR\n\nQuestion. Think. Verify.\n\n#crypto #web3 #nft",
       "thumbnail": "https://i.ytimg.com/vi/-rISRq17p20/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Show Open"
+        },
+        {
+          "t": 420,
+          "time": "00:07:00",
+          "label": "OpenSea Year in Review"
+        },
+        {
+          "t": 964,
+          "time": "00:16:04",
+          "label": "Market Update"
+        },
+        {
+          "t": 1379,
+          "time": "00:22:59",
+          "label": "Team Wallet NFT Dump"
+        },
+        {
+          "t": 2404,
+          "time": "00:40:04",
+          "label": "Memecoin Trenches"
+        },
+        {
+          "t": 3107,
+          "time": "00:51:47",
+          "label": "14,000 Coin Deployer Bot"
+        },
+        {
+          "t": 3416,
+          "time": "00:56:56",
+          "label": "Team Wallet Buyback"
+        },
+        {
+          "t": 3740,
+          "time": "01:02:20",
+          "label": "Bearish Year in Review Game"
+        },
+        {
+          "t": 4107,
+          "time": "01:08:27",
+          "label": "Claynosaurz Joins the Show"
+        },
+        {
+          "t": 4212,
+          "time": "01:10:12",
+          "label": "Claynosaurz on Amazon Prime"
+        },
+        {
+          "t": 4676,
+          "time": "01:17:56",
+          "label": "Blind Box Shipping Delays"
+        },
+        {
+          "t": 5183,
+          "time": "01:26:23",
+          "label": "NFTs or Digital Collectibles"
+        },
+        {
+          "t": 5601,
+          "time": "01:33:21",
+          "label": "Founders and Tribalism"
+        },
+        {
+          "t": 6861,
+          "time": "01:54:21",
+          "label": "The CardWall Explained"
+        },
+        {
+          "t": 7492,
+          "time": "02:04:52",
+          "label": "CardWall Pull Giveaway"
+        }
+      ],
       "tags": [
-        "Crypto & Markets"
+        "Crypto & Markets",
+        "NFTs & Culture",
+        "Pokémon & TCG",
+        "Gaming",
+        "Interviews"
       ]
     }
   },
-  "updated": "2026-12-22T22:53:08Z"
+  "updated": "2026-12-23T05:36:28Z"
 }
