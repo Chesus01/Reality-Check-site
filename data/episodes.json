@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T09:59:58Z",
+  "updated": "2026-12-24T18:33:37Z",
   "episodes": [
     {
       "id": "rEzp2tt0OqM",
@@ -7,13 +7,86 @@
       "published": "2026-12-23T16:01:20Z",
       "duration_seconds": 6984,
       "duration": "1h 56m",
-      "description": "Reality Check: Christmas Special, Markets and Card Wall Giveaway\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nE",
+      "description": "Christmas special with giveaways all show long: CardWall pulls, a 1 million Hooja token giveaway and a Bearish NFT.\nPlus the market pump after Anthropic's cryptography notes, an NFT tax loss harvesting debate, staying safe on CT and the FBI crypto raid in California.\n\nChapters\n00:00:00 Intro\n00:11:20 Christmas CardWall Giveaways\n00:18:35 Anthropic Crypto Notes Pump\n00:31:20 NFT Tax Loss Harvesting",
       "thumbnail": "https://i.ytimg.com/vi/rEzp2tt0OqM/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Intro"
+        },
+        {
+          "t": 680,
+          "time": "00:11:20",
+          "label": "Christmas CardWall Giveaways"
+        },
+        {
+          "t": 1115,
+          "time": "00:18:35",
+          "label": "Anthropic Crypto Notes Pump"
+        },
+        {
+          "t": 1880,
+          "time": "00:31:20",
+          "label": "NFT Tax Loss Harvesting Debate"
+        },
+        {
+          "t": 2272,
+          "time": "00:37:52",
+          "label": "Hooja Gifs and Brand Plans"
+        },
+        {
+          "t": 2993,
+          "time": "00:49:53",
+          "label": "One Piece CardWall Pull"
+        },
+        {
+          "t": 3721,
+          "time": "01:02:01",
+          "label": "1 Million Hooja Token Giveaway"
+        },
+        {
+          "t": 4081,
+          "time": "01:08:01",
+          "label": "Calling Out Creepy DMs"
+        },
+        {
+          "t": 4320,
+          "time": "01:12:00",
+          "label": "Staying Safe at IRL Events"
+        },
+        {
+          "t": 4832,
+          "time": "01:20:32",
+          "label": "Verifying YouTube Winners"
+        },
+        {
+          "t": 5370,
+          "time": "01:29:30",
+          "label": "Christmas Plans and Charity Meals"
+        },
+        {
+          "t": 5699,
+          "time": "01:34:59",
+          "label": "Wrestling Giveaway and MJ Card"
+        },
+        {
+          "t": 6046,
+          "time": "01:40:46",
+          "label": "FBI Crypto Raid in California"
+        },
+        {
+          "t": 6385,
+          "time": "01:46:25",
+          "label": "Bearish Giveaway and Sign Off"
+        }
+      ],
       "tags": [
         "Crypto & Markets",
-        "Pokémon & TCG"
+        "NFTs & Culture",
+        "Pokémon & TCG",
+        "AI & Tech"
       ]
     },
     {
