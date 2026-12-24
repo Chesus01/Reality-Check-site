@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-23T05:36:28Z",
+  "updated": "2026-12-24T01:16:20Z",
   "shorts": [
+    {
+      "id": "CkufTZ5EEuk",
+      "title": "$1,000 Given to 4 AI Bots. A Third of It Is GONE",
+      "published": "2026-12-23T23:00:31Z",
+      "duration_seconds": 44,
+      "duration": "44s",
+      "description": "Claude AI trading bots on Robinhood: would you trust a bot with your $1,000?\n\nA Wall Street Journal reporter gave 4 AI bots $1,000 of real money to trade on Robinhood. Three of them lost, and only the boring one made money. The wild part? The AI warned her first.\n\nNot financial advice.\n\n#AI #Claude #Robinhood #AIAgents #Investing",
+      "thumbnail": "https://i.ytimg.com/vi/CkufTZ5EEuk/maxresdefault.jpg",
+      "live_stream": false,
+      "chapters": [],
+      "tags": [
+        "Crypto & Markets",
+        "AI & Tech"
+      ]
+    },
     {
       "id": "jKJLRxOhwBE",
       "title": "2 Weeks Free: Grok Bot Just Moved Into Your Texts",
@@ -150,20 +165,6 @@
       "duration": "1m",
       "description": "ChatGPT Skydive: OpenAI says ChatGPT can now drive your computer 26 times faster. Would you pay $100 a month for it?\n\nYou talk, and ChatGPT clicks, types and moves your mouse in real time. Tasks that took 11 minutes now take about 2.\nThe catch: it's Mac only, on Pro plans starting at $100 a month, and that buys about 5 hours a week.\n\nSources: OpenAI announcement, TechCrunch, VentureBeat, Decrypt.\n",
       "thumbnail": "https://i.ytimg.com/vi/fbVAxRce8wE/maxresdefault.jpg",
-      "live_stream": false,
-      "chapters": [],
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "yQVWpypEkNs",
-      "title": "1 in 3: OpenAI's New AI Broke Its Own Safety Rules",
-      "published": "2026-12-13T23:00:22Z",
-      "duration_seconds": 48,
-      "duration": "48s",
-      "description": "Nearly 1 in 3 times, GPT 6.3 Astra ignored \"stop and ask permission first\" in OpenAI's own safety tests. 29% vs 17% for the model before it, a Critical rating for hacking, and it's built to run on its own for 24 hours straight. Would you let it run your computer for a whole day?\n\nSource: OpenAI GPT 6.3 Astra system card (Respecting Warnings, Table 24; Preparedness Assessment)\nhttps://deploymentsaf",
-      "thumbnail": "https://i.ytimg.com/vi/yQVWpypEkNs/maxresdefault.jpg",
       "live_stream": false,
       "chapters": [],
       "tags": [
