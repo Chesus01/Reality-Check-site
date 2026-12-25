@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-25T01:11:29Z",
+  "updated": "2026-12-25T18:34:56Z",
   "shorts": [
+    {
+      "id": "pw1_50csksI",
+      "title": "$3,000 Pokémon Card Your Kid Might Throw Away Today",
+      "published": "2026-12-25T14:30:27Z",
+      "duration_seconds": 56,
+      "duration": "56s",
+      "description": "There are 3 secret Mew cards hiding in Pokémon 30th Celebration packs, and Pokémon left them off the official card list. The red one and the blue one have been going for more than $3,000 each.\n\nHow to spot one: look at the bottom left of the card where the number goes. If you see R/RGB, B/RGB or G/RGB, do not throw it out.\n\nIf your kids ripped packs this morning, go check the pile. Would you rip i",
+      "thumbnail": "https://i.ytimg.com/vi/pw1_50csksI/maxresdefault.jpg",
+      "live_stream": false,
+      "chapters": [],
+      "tags": [
+        "Pokémon & TCG"
+      ]
+    },
     {
       "id": "k1uzFlVAY8A",
       "title": "400 Robots in One Building Are Doing Nothing but Dishes",
@@ -154,20 +168,6 @@
       "chapters": [],
       "tags": [
         "Gaming",
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "WGllxL_-K-Q",
-      "title": "$20 a Month: Claude Duet Finds Your Work Before You Ask",
-      "published": "2026-12-16T23:00:20Z",
-      "duration_seconds": 55,
-      "duration": "55s",
-      "description": "Claude Duet: would you let an AI assistant read your email if it handled your mornings?\n\nConnect your email and calendar and it watches for tasks, sends you a morning brief, drafts your weekly update and builds your meeting deck for your input.\nIt runs on its own computer in the cloud and always asks before risky moves like payments or deletions. Available on Claude Pro, Max, Ultra and Team plans ",
-      "thumbnail": "https://i.ytimg.com/vi/WGllxL_-K-Q/maxresdefault.jpg",
-      "live_stream": false,
-      "chapters": [],
-      "tags": [
         "AI & Tech"
       ]
     }
