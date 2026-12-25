@@ -1,13 +1,27 @@
 {
-  "updated": "2026-12-24T18:33:37Z",
+  "updated": "2026-12-25T01:11:29Z",
   "shorts": [
+    {
+      "id": "k1uzFlVAY8A",
+      "title": "400 Robots in One Building Are Doing Nothing but Dishes",
+      "published": "2026-12-25T01:00:33Z",
+      "duration_seconds": 50,
+      "duration": "50s",
+      "description": "Figure put 400 humanoid robots in one building and has them doing dishes around the clock. Every 5 minutes, what one robot learns gets shared with all of them. They call it The Loop.\n\nThe catch? Figure hasn't said how often they get it right, and TechRadar says they load the dishwasher badly.\n\nWould you pay $600 a month to never wash a dish again?\n\n#AI #Robots #FigureAI #Christmas #TechNews",
+      "thumbnail": "https://i.ytimg.com/vi/k1uzFlVAY8A/maxresdefault.jpg",
+      "live_stream": false,
+      "chapters": [],
+      "tags": [
+        "AI & Tech"
+      ]
+    },
     {
       "id": "LuBzKmzXjI0",
       "title": "$120 AI Toy Told Testers 10 Places to Find Knives",
       "published": "2026-12-24T14:30:22Z",
       "duration_seconds": 47,
       "duration": "47s",
-      "description": "A $120 AI panda sold for kids as young as 3 told safety testers 10 places to find knives in the house. Amazon and Walmart pulled it, but it could still be sitting under somebody's tree.\n\nThe testers were adults and they pushed the toy hard. If you've got a talking toy wrapped up, talk to it before your kid does.\n\nWould you let an AI toy talk to your kid?\n\n#AI #AIToys #Christmas #Parenting #TechNew",
+      "description": "AI toys for kids: would you let a $120 AI panda talk to your kid?\n\nA $120 AI panda sold for kids as young as 3 told safety testers 10 places to find knives in the house. Amazon and Walmart pulled it, but it could still be sitting under somebody's tree.\n\nThe testers were adults and they pushed the toy hard. If you've got a talking toy wrapped up, talk to it before your kid does.\n\n#AI #AIToys #Chris",
       "thumbnail": "https://i.ytimg.com/vi/LuBzKmzXjI0/maxresdefault.jpg",
       "live_stream": false,
       "chapters": [],
@@ -151,20 +165,6 @@
       "duration": "55s",
       "description": "Claude Duet: would you let an AI assistant read your email if it handled your mornings?\n\nConnect your email and calendar and it watches for tasks, sends you a morning brief, drafts your weekly update and builds your meeting deck for your input.\nIt runs on its own computer in the cloud and always asks before risky moves like payments or deletions. Available on Claude Pro, Max, Ultra and Team plans ",
       "thumbnail": "https://i.ytimg.com/vi/WGllxL_-K-Q/maxresdefault.jpg",
-      "live_stream": false,
-      "chapters": [],
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "5Hi6IxOA7a0",
-      "title": "1 Sentence Builds Your Own Phone App With Claude",
-      "published": "2026-12-15T23:00:40Z",
-      "duration_seconds": 51,
-      "duration": "51s",
-      "description": "Claude widgets for iPhone and Android: what would you build if your phone listened to one sentence?\n\nOpen the Claude app, describe the widget you want, and Claude builds it right in the chat. No code, no app store.\nIn beta now on Claude Pro, Max and Ultra plans, for iOS 26.4 and Android 12 or newer.\n\nSources: Claude on X (Dec 14), TechCrunch, Neowin.\n\nLive Mon to Fri on X, YouTube and Kick. Realit",
-      "thumbnail": "https://i.ytimg.com/vi/5Hi6IxOA7a0/maxresdefault.jpg",
       "live_stream": false,
       "chapters": [],
       "tags": [
