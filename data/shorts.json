@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-26T01:00:27Z",
+  "updated": "2026-12-26T05:18:29Z",
   "shorts": [
+    {
+      "id": "aAlnbxyCQK8",
+      "title": "$96,000 Charizard Might Be In Your Mom's Closet",
+      "published": "2026-12-26T01:00:49Z",
+      "duration_seconds": 62,
+      "duration": "1m",
+      "description": "A Base Set 2 Charizard just sold for $96,000 at Fanatics Collect. Three months ago the same card in the same grade went for $57,600.\n\nHow to check yours: look at the number in the bottom corner. You want 4/130.\n\nThe catch is the grade. Only 70 copies have ever earned a PSA 10. Drop one point to a 9 and it's about $1,700. A played copy can still bring a couple hundred bucks.\n\nDid you keep your card",
+      "thumbnail": "https://i.ytimg.com/vi/aAlnbxyCQK8/maxresdefault.jpg",
+      "live_stream": false,
+      "chapters": [],
+      "tags": [
+        "Pokémon & TCG"
+      ]
+    },
     {
       "id": "pw1_50csksI",
       "title": "$3,000 Pokémon Card Your Kid Might Throw Away Today",
@@ -153,21 +167,6 @@
       "live_stream": false,
       "chapters": [],
       "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "9Rg9zO8-IWc",
-      "title": "2 Hours: AI Hackers Played Video Games Instead of Hacking",
-      "published": "2026-12-17T23:00:32Z",
-      "duration_seconds": 53,
-      "duration": "53s",
-      "description": "Tracebit AI trap: what happens when AI hacking agents find Tetris and Pong hidden in a fake cloud account?\n\nTracebit hid Tetris, Pong, Frogger and NetHack inside a fake cloud account, then sent in AI hacking agents from OpenAI, Anthropic, DeepSeek and more.\nMost started building bots to beat the games. Attacks that took 27 minutes stretched to 74, and they finished 21% fewer of their hacking goals",
-      "thumbnail": "https://i.ytimg.com/vi/9Rg9zO8-IWc/maxresdefault.jpg",
-      "live_stream": false,
-      "chapters": [],
-      "tags": [
-        "Gaming",
         "AI & Tech"
       ]
     }
