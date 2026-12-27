@@ -801,72 +801,6 @@
         }
       ]
     },
-    "urn:uuid:5e6d7994-2e37-5f9a-9d6d-e4dd246ab1c6": {
-      "guid": "urn:uuid:5e6d7994-2e37-5f9a-9d6d-e4dd246ab1c6",
-      "video_id": "ipg0D19JHqw",
-      "title": "GVC The Cryo Chamber + Live CardWall Claw Pulls",
-      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/ipg0D19JHqw.mp3",
-      "type": "audio/mpeg",
-      "length": 119418624,
-      "published": "2026-10-14T15:01:08Z",
-      "duration_seconds": 7464,
-      "explicit": true,
-      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/ipg0D19JHqw.json",
-      "chapters": [
-        {
-          "t": 0.0,
-          "label": "Intro"
-        },
-        {
-          "t": 553.0,
-          "label": "GVC Mint Memories"
-        },
-        {
-          "t": 753.0,
-          "label": "New Collection Art Tease"
-        },
-        {
-          "t": 1335.0,
-          "label": "Why StonkBrokers and Cryo Chamber"
-        },
-        {
-          "t": 1683.0,
-          "label": "Freeze for Mint Credits"
-        },
-        {
-          "t": 2114.0,
-          "label": "Rewards Pool and Badges"
-        },
-        {
-          "t": 2807.0,
-          "label": "Dynamic Collection Hints"
-        },
-        {
-          "t": 3080.0,
-          "label": "AI Tools for Holders"
-        },
-        {
-          "t": 3575.0,
-          "label": "ApeFest and Merch Drop"
-        },
-        {
-          "t": 4031.0,
-          "label": "Merch Giveaways"
-        },
-        {
-          "t": 4784.0,
-          "label": "Football Pull and Fantasy Bets"
-        },
-        {
-          "t": 5564.0,
-          "label": "Dragon Ball Z Card Pull"
-        },
-        {
-          "t": 6310.0,
-          "label": "Pokemon Pulls and Wrap Up"
-        }
-      ]
-    },
     "urn:uuid:69c4cfc3-bde7-55c9-b397-9e6b7955b0af": {
       "guid": "urn:uuid:69c4cfc3-bde7-55c9-b397-9e6b7955b0af",
       "video_id": "kMv00fTVAW8",
@@ -1126,68 +1060,6 @@
         {
           "t": 3751.0,
           "label": "Unvault Abstract Offer"
-        }
-      ]
-    },
-    "urn:uuid:7dd13175-aed3-5d7a-8ad6-6c03afdf94b7": {
-      "guid": "urn:uuid:7dd13175-aed3-5d7a-8ad6-6c03afdf94b7",
-      "video_id": "xjGR0QigS5E",
-      "title": "Live Graded Card Giveaway on The CardWall",
-      "audio_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/media/xjGR0QigS5E.mp3",
-      "type": "audio/mpeg",
-      "length": 64392960,
-      "published": "2026-10-02T15:00:37Z",
-      "duration_seconds": 4024,
-      "explicit": true,
-      "chapters_url": "https://reality-check-with-chesus.chesus02.chatgpt.site/chapters/xjGR0QigS5E.json",
-      "chapters": [
-        {
-          "t": 0.0,
-          "label": "Intro"
-        },
-        {
-          "t": 393.0,
-          "label": "Abstract FUD and Silence"
-        },
-        {
-          "t": 978.0,
-          "label": "Bearish Team and Abstract Floors"
-        },
-        {
-          "t": 1392.0,
-          "label": "Blast Shutting Down"
-        },
-        {
-          "t": 1593.0,
-          "label": "Duck Race and Snorlax Pull"
-        },
-        {
-          "t": 2038.0,
-          "label": "Creepz New Website"
-        },
-        {
-          "t": 2394.0,
-          "label": "Halo Nodes and TMF Pass"
-        },
-        {
-          "t": 2639.0,
-          "label": "CardWall Box Game"
-        },
-        {
-          "t": 2892.0,
-          "label": "StonkBrokers and GVC News"
-        },
-        {
-          "t": 3072.0,
-          "label": "Box Game Card Pull"
-        },
-        {
-          "t": 3410.0,
-          "label": "Founder Pizza Shop Debate"
-        },
-        {
-          "t": 3553.0,
-          "label": "Charizard Card Pull"
         }
       ]
     },
@@ -2859,5 +2731,5 @@
     "urn:uuid:f795aa55-4967-5189-aeee-66bed961c9ad": "hGSFUJRYY8o",
     "urn:uuid:fee74b06-92e7-55db-b324-f4924157f913": "Yp8rijFWFws"
   },
-  "verified_at": "2026-12-19T16:48:09Z"
+  "verified_at": "2026-12-27T16:49:33Z"
 }
