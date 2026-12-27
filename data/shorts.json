@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-26T21:34:56Z",
+  "updated": "2026-12-27T05:04:46Z",
   "shorts": [
+    {
+      "id": "0ivJqY5mrio",
+      "title": "$11,000 From One Pokémon Pack And Nobody Believes It",
+      "published": "2026-12-27T01:00:25Z",
+      "duration_seconds": 47,
+      "duration": "47s",
+      "description": "3 secret Mews from one Pokémon 30th Celebration pack: luckiest kid alive, or is something not adding up?\n\nA North Carolina card shop says a kid opened one 30th Celebration pack and pulled all 3 secret Mews, red, green and blue, worth about $11,000 together. TCGplayer opened more than 3,000 of these packs and didn't find a single one.\n\nThere's one photo, no video, and the pull has not been verified",
+      "thumbnail": "https://i.ytimg.com/vi/0ivJqY5mrio/maxresdefault.jpg",
+      "live_stream": false,
+      "chapters": [],
+      "tags": [
+        "Pokémon & TCG"
+      ]
+    },
     {
       "id": "UyGPEp9wxSo",
       "title": "$12,000 A Year For An AI Friend You Wear",
@@ -151,20 +165,6 @@
       "duration": "51s",
       "description": "Anthropic Claude Opus LLM pretraining block: is this safety, or pulling up the ladder? Would you cancel Claude over this?\n\nAnthropic says its next Opus model will block research on LLM pretraining. Co founder Sam McCandlish admitted it won't be popular, and critics point out Anthropic's own internal models don't have these limits.\nThe internet answered with the DeClaude hashtag, and Yann LeCun rep",
       "thumbnail": "https://i.ytimg.com/vi/BBoQHLz8GUc/maxresdefault.jpg",
-      "live_stream": false,
-      "chapters": [],
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "E4zCSQBgIzQ",
-      "title": "81 Government Servers Hacked With AI in Under 13 Hours",
-      "published": "2026-12-19T23:08:15Z",
-      "duration_seconds": 49,
-      "duration": "49s",
-      "description": "ARTEX AI hacking tool: how did hackers break into 81 US government servers in under 13 hours?\n\nMicrosoft patched the flaw on December 8. Within a day, the break ins started. Reuters counts about 80 victims, including NASA and the Department of Energy, and the Justice Department confirmed its emergency alert system was hit.\nThe fix was already out. Those servers just weren't updated.\n\nSources: Reut",
-      "thumbnail": "https://i.ytimg.com/vi/E4zCSQBgIzQ/maxresdefault.jpg",
       "live_stream": false,
       "chapters": [],
       "tags": [
