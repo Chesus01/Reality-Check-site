@@ -1077,12 +1077,11 @@ def dur_clock(sec):
     return f"{h}:{m:02d}:{s:02d}" if h else f"{m}:{s:02d}"
 
 
-# ─────────────── ended partnerships: promo lines kept off the site ───────────────
-# Recurring sponsor boilerplate from YouTube descriptions. Episode titles, chapters and
-# episode specific sentences stay as they were recorded.
-ENDED_PARTNERS = ("The CardWall", "CardWall")
-PROMO_LINE_RE = re.compile(r"^\s*(plus our daily cardwall segment\b.*|shop graded cards on the cardwall\b.*|every show includes .*card ?wall.*)$", re.I)
-PROMO_CLAUSE_RE = re.compile(r",?\s*with a daily card ?wall segment[^.]*", re.I)
+# ─────────────── ended partnerships: no links or ads on the site ───────────────
+# Past shows and their descriptions stay as recorded. Only promotion is removed:
+# links to the partner's site, "shop with Chesus" lines and partner hashtags.
+ENDED_LINK_RE = re.compile(r"(https?://)?(www\.)?thecardwall\.com\S*", re.I)
+PROMO_LINE_RE = re.compile(r"^\s*shop (graded cards )?(on|at|with) the ?cardwall\b.*$", re.I)
 
 
 def strip_ended_partners(text):
@@ -1090,20 +1089,15 @@ def strip_ended_partners(text):
         return text
     out = []
     for line in text.splitlines():
-        if PROMO_LINE_RE.match(line):
+        if PROMO_LINE_RE.match(line) or re.fullmatch(r"\s*@thecardwall\s*", line, re.I):
             continue
-        m = re.match(r"^(\s*today'?s partners?:\s*)(.*)$", line, re.I)
-        if m:
-            names = [n.strip() for n in re.split(r",|&|\band\b", m.group(2)) if n.strip()]
-            names = [n for n in names if n not in ENDED_PARTNERS]
-            if not names:
-                continue
-            line = m.group(1) + ", ".join(names)
-        line = PROMO_CLAUSE_RE.sub("", line)
+        had_link = bool(ENDED_LINK_RE.search(line))
+        line = ENDED_LINK_RE.sub("", line)
         line = re.sub(r"\s*#thecardwall\b", "", line, flags=re.I)
-        out.append(line)
-    cleaned = "\n".join(out)
-    return re.sub(r"\n{3,}", "\n\n", cleaned).strip()
+        if had_link and len(re.sub(r"[\s:|\-]+", " ", line).strip()) < 30:
+            continue  # the line was only a link, or a short label for one
+        out.append(line.rstrip(" :|-"))
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
 
 
 def clean_episode(e):
@@ -1114,11 +1108,7 @@ def clean_episode(e):
 
 
 # Episodes kept off the site entirely (by video id, or any title containing a blocked word)
-HIDDEN_IDS = {
-    "YVkwbhbbD9o",  # Imperial (partnership ended)
-    # The CardWall claw machine streams (partnership ended Dec 2026)
-    "3aOhLIUoRvY", "VF2Ai8o_DhE", "XPfwiyzQCKk", "ipg0D19JHqw", "7GshAf-CoL8", "xjGR0QigS5E", "h4-Brua-UxE",
-}
+HIDDEN_IDS = {"YVkwbhbbD9o"}  # Imperial (partnership ended)
 HIDDEN_WORDS = ("imperial",)
 
 
