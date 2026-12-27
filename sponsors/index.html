@@ -66,24 +66,6 @@
     .blinko-qr-caption { font-size:11px; font-family:'Space Mono',monospace; color:var(--muted); margin-top:12px; letter-spacing:1px; }
 
 
-    /* SPONSOR ORDER NAV */
-    .sp-jump { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:28px; }
-    .sp-jump a { padding:8px 16px; border-radius:999px; border:1px solid var(--border); background:var(--bg3); color:var(--muted); font-size:13px; font-weight:600; text-decoration:none; transition:all 0.2s; }
-    .sp-jump a:hover { border-color:var(--orange); color:var(--orange); }
-
-    /* THE CARDWALL */
-    .cw-card { margin-top:48px; background:var(--bg2); border:1px solid rgba(249,115,22,0.25); border-radius:20px; overflow:hidden; }
-    .cw-hero { position:relative; display:block; aspect-ratio:21/8; background:#000 center/cover no-repeat; }
-    .cw-hero::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(10,10,10,0.92) 100%); }
-    .cw-hero-inner { position:absolute; left:40px; right:40px; bottom:28px; z-index:1; display:flex; align-items:flex-end; justify-content:space-between; gap:20px; flex-wrap:wrap; }
-    .cw-hero-inner img { height:44px; width:auto; display:block; }
-    .cw-pill { padding:6px 14px; border-radius:999px; background:rgba(249,115,22,0.15); border:1px solid rgba(249,115,22,0.45); color:var(--orange); font-family:'Space Mono',monospace; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
-    .cw-gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; padding:20px 40px; background:rgba(0,0,0,0.2); border-bottom:1px solid rgba(249,115,22,0.12); }
-    .cw-gallery img { width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:10px; display:block; }
-    .cw-body { padding:32px 40px 36px; display:grid; grid-template-columns:1fr auto; gap:40px; align-items:center; }
-    .cw-body h3 { font-size:1.8rem; margin-bottom:10px; }
-    .cw-body p { color:var(--muted); font-size:15px; line-height:1.7; max-width:600px; }
-    .cw-feats { display:flex; gap:10px; flex-wrap:wrap; margin:20px 0 26px; }
 
     /* BEARISH DROPS */
     .bd-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:28px; }
@@ -97,8 +79,6 @@
     .bd-foot { margin-top:auto; display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap; }
     .bd-qr { width:96px; height:96px; border-radius:12px; border:2px solid rgba(249,115,22,0.45); display:block; }
     .bd-note { font-size:12px; color:var(--muted); opacity:0.85; margin-top:18px; text-align:center; }
-    @media (max-width:900px) { .cw-body { grid-template-columns:1fr; padding:28px; } .cw-gallery { padding:16px 28px; } .cw-hero-inner { left:28px; right:28px; } .bd-grid { grid-template-columns:1fr; } }
-    @media (max-width:600px) { .cw-gallery { grid-template-columns:repeat(2,1fr); } .cw-hero { aspect-ratio:16/9; } .cw-hero-inner img { height:32px; } .bd-tiles { grid-template-columns:repeat(2,1fr); aspect-ratio:auto; } }
 
     /* RESPONSIVE */
     @media (max-width: 900px) {
@@ -111,46 +91,6 @@
       .blinko-wrap { padding:32px 24px; }
       .blinko-qr-img { width:160px; height:160px; }
     }
-
-    /* Shared partner card styles (used by The CardWall) */
-    .imp { --imp-canvas:#0b0c0e; --imp-surface:#121417; --imp-raised:#191b1f; --imp-orange:#f79929; --imp-gold:#e8c766; --imp-cream:#faf4e8; --imp-muted:#999ea6; --imp-cta:linear-gradient(180deg,#ffb56b 0%,#f2873d 100%); }
-    .imp .imp-font { font-family:'Bai Jamjuree','Space Grotesk',sans-serif; }
-    .imp-owner { display:inline-flex; align-items:center; gap:8px; padding:5px 14px; border-radius:999px; border:1px solid rgba(232,199,102,0.4); background:rgba(232,199,102,0.08); color:var(--imp-gold); font-family:'Space Mono',monospace; font-size:11px; letter-spacing:2px; text-transform:uppercase; margin-bottom:14px; }
-    .imp-owner img { width:18px; height:18px; border-radius:50%; object-fit:cover; }
-    .imp-sub { color:var(--muted); font-size:1rem; line-height:1.75; max-width:640px; margin-top:14px; }
-    .imp-card { margin-top:48px; background:var(--imp-surface); border:1px solid rgba(247,153,41,0.28); border-radius:20px; overflow:hidden; position:relative; }
-    .imp-card::before { content:""; position:absolute; inset:0 0 auto 0; height:2px; background:linear-gradient(90deg,#ffef15 0%,#ff450c 50%,#e50885 100%); }
-    .imp-head { background:radial-gradient(ellipse 70% 120% at 0% 0%,rgba(247,153,41,0.14) 0%,transparent 60%),var(--imp-canvas); border-bottom:1px solid rgba(247,153,41,0.15); padding:36px 40px; display:flex; align-items:center; gap:32px; flex-wrap:wrap; }
-    .imp-logo { width:88px; height:88px; border-radius:18px; background:var(--imp-raised); border:1px solid rgba(247,153,41,0.25); display:flex; align-items:center; justify-content:center; flex-shrink:0; }
-    .imp-logo svg { width:58px; height:auto; display:block; }
-    .imp-info { flex:1; min-width:240px; }
-    .imp-info h3 { font-size:1.9rem; font-weight:700; letter-spacing:0.5px; margin-bottom:4px; }
-    .imp-tagline { color:var(--imp-orange); font-family:'Space Mono',monospace; font-size:13px; margin-bottom:12px; }
-    .imp-info p { color:var(--imp-muted); font-size:14px; line-height:1.65; max-width:560px; }
-    .imp-stats { display:flex; gap:32px; flex-wrap:wrap; }
-    .imp-stat { text-align:center; }
-    .imp-stat-num { font-size:1.25rem; font-weight:700; color:var(--imp-cream); }
-    .imp-stat-label { font-size:11px; color:var(--imp-muted); margin-top:2px; }
-    .imp-body { padding:36px 40px; display:grid; grid-template-columns:1fr auto; gap:40px; align-items:center; }
-    .imp-code-row { display:flex; align-items:center; gap:16px; flex-wrap:wrap; margin-bottom:22px; }
-    .imp-code-box { background:var(--imp-canvas); border:1px solid rgba(247,153,41,0.35); border-radius:12px; padding:12px 22px; }
-    .imp-code-label { font-size:10px; font-family:'Space Mono',monospace; letter-spacing:2px; text-transform:uppercase; color:var(--imp-muted); margin-bottom:4px; }
-    .imp-code-val { font-size:1.5rem; font-weight:700; color:var(--imp-orange); letter-spacing:1px; }
-    .imp-link { font-size:13px; font-family:'Space Mono',monospace; }
-    .imp-link a { color:var(--imp-orange); text-decoration:none; }
-    .imp-link a:hover { text-decoration:underline; }
-    .imp-actions { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
-    .imp-cta { display:inline-flex; align-items:center; gap:10px; padding:14px 26px; background:var(--imp-cta); color:#1f0f03; border-radius:10px; font-size:15px; font-weight:700; text-decoration:none; transition:transform 0.2s, box-shadow 0.2s; }
-    .imp-cta svg { width:26px; height:auto; }
-    .imp-cta:hover { transform:translateY(-2px); box-shadow:0 8px 28px rgba(247,153,41,0.35); }
-    .imp-social { display:inline-flex; align-items:center; gap:7px; padding:12px 18px; border-radius:10px; font-size:13px; font-weight:600; text-decoration:none; border:1px solid var(--border); color:var(--muted); background:var(--imp-raised); transition:all 0.2s; }
-    .imp-social:hover { border-color:var(--imp-orange); color:var(--imp-orange); }
-    .imp-risk { margin-top:20px; font-size:12px; color:var(--imp-muted); opacity:0.8; }
-    .imp-qr { text-align:center; flex-shrink:0; }
-    .imp-qr img { width:180px; height:180px; border-radius:18px; display:block; border:2px solid rgba(247,153,41,0.45); }
-    .imp-qr-caption { font-size:11px; font-family:'Space Mono',monospace; color:var(--imp-muted); margin-top:10px; letter-spacing:1px; }
-    @media (max-width:900px) { .imp-head { padding:28px; } .imp-body { grid-template-columns:1fr; padding:28px; } .imp-qr { text-align:left; } }
-    @media (max-width:600px) { .imp-qr img { width:150px; height:150px; } .imp-info h3 { font-size:1.6rem; } .imp-stats { gap:18px; } .imp-stat-num { font-size:1.05rem; } }
 
     /* FRIENDS SCROLLING ROWS */
     .friends-img-row { display:flex; gap:14px; width:max-content; align-items:center; will-change:transform; }
@@ -222,50 +162,6 @@
       <p class="section-label">Partners &amp; Sponsors</p>
       <h1>Brands we <span class="orange">work with.</span></h1>
       <p>These are the brands Reality Check has partnered with. Use our referral links to support the show and get perks from our partners.</p>
-      <div class="sp-jump"><a href="#cardwall">The CardWall</a><a href="#bearish">Bearish</a></div>
-    </div>
-  </section>
-
-  <!-- THE CARDWALL -->
-  <section class="section" id="cardwall" style="background:var(--bg);">
-    <div class="section-inner">
-      <p class="section-label">Featured Partner</p>
-      <h2>The CardWall. <span class="orange">Pull real graded cards.</span></h2>
-      <div class="cw-card">
-        <a class="cw-hero" href="https://thecardwall.com/chesus/shop" target="_blank" rel="noopener" style="background-image:url('https://thecardwall.com/brand/hero-alley-box-v2.jpg');" aria-label="Open The CardWall">
-          <div class="cw-hero-inner">
-            <img src="https://thecardwall.com/brand/kit/lockup-white-trim.png" alt="The CardWall" />
-            <span class="cw-pill">Live rips with Chesus</span>
-          </div>
-        </a>
-        <div class="cw-gallery">
-          <img src="https://thecardwall.com/brand/hero-rain-slabs.jpg" alt="Graded slabs on The CardWall" loading="lazy" />
-          <img src="https://thecardwall.com/brand/hero-binders-wall-v2.jpg" alt="The CardWall binders" loading="lazy" />
-          <img src="https://thecardwall.com/brand/hero-tournament-table.jpg" alt="The CardWall tournaments" loading="lazy" />
-          <img src="https://thecardwall.com/brand/hero-membership-coins.jpg" alt="The CardWall membership" loading="lazy" />
-        </div>
-        <div class="cw-body">
-          <div>
-            <h3>Every box holds a real graded slab.</h3>
-            <p>The CardWall is a home for trading card collectors: graded slabs across Pok&eacute;mon, One Piece, Dragon Ball and sports, with card values posted up front and instant sell back on any pull. Members also get a marketplace and tournaments. Catch Chesus ripping boxes live on stream, then try your own pull.</p>
-            <div class="cw-feats">
-              <span class="blinko-prize-tag"><span class="dot"></span>Real graded slabs</span>
-              <span class="blinko-prize-tag"><span class="dot"></span>Values shown up front</span>
-              <span class="blinko-prize-tag"><span class="dot"></span>Instant sell back</span>
-              <span class="blinko-prize-tag"><span class="dot"></span>Live rips on stream</span>
-            </div>
-            <div class="imp-actions">
-              <a href="https://thecardwall.com/chesus/shop" target="_blank" rel="noopener" class="bearish-visit">Shop with Chesus &#8599;</a>
-              <a href="https://x.com/TheCardWall" target="_blank" rel="noopener" class="bearish-social"><svg class="x-icon" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> @TheCardWall</a>
-              <a href="https://thecardwall.com/chesus/shop" target="_blank" rel="noopener" class="bearish-social">&#127760; thecardwall.com/chesus/shop</a>
-            </div>
-          </div>
-          <div class="imp-qr">
-            <img src="../assets/cardwall-qr.png?v=shop" alt="Scan to shop The CardWall with Chesus" />
-            <div class="imp-qr-caption">SCAN TO SHOP &bull; /CHESUS/SHOP</div>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 

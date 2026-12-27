@@ -1077,8 +1077,48 @@ def dur_clock(sec):
     return f"{h}:{m:02d}:{s:02d}" if h else f"{m}:{s:02d}"
 
 
+# ─────────────── ended partnerships: promo lines kept off the site ───────────────
+# Recurring sponsor boilerplate from YouTube descriptions. Episode titles, chapters and
+# episode specific sentences stay as they were recorded.
+ENDED_PARTNERS = ("The CardWall", "CardWall")
+PROMO_LINE_RE = re.compile(r"^\s*(plus our daily cardwall segment\b.*|shop graded cards on the cardwall\b.*|every show includes .*card ?wall.*)$", re.I)
+PROMO_CLAUSE_RE = re.compile(r",?\s*with a daily card ?wall segment[^.]*", re.I)
+
+
+def strip_ended_partners(text):
+    if not text:
+        return text
+    out = []
+    for line in text.splitlines():
+        if PROMO_LINE_RE.match(line):
+            continue
+        m = re.match(r"^(\s*today'?s partners?:\s*)(.*)$", line, re.I)
+        if m:
+            names = [n.strip() for n in re.split(r",|&|\band\b", m.group(2)) if n.strip()]
+            names = [n for n in names if n not in ENDED_PARTNERS]
+            if not names:
+                continue
+            line = m.group(1) + ", ".join(names)
+        line = PROMO_CLAUSE_RE.sub("", line)
+        line = re.sub(r"\s*#thecardwall\b", "", line, flags=re.I)
+        out.append(line)
+    cleaned = "\n".join(out)
+    return re.sub(r"\n{3,}", "\n\n", cleaned).strip()
+
+
+def clean_episode(e):
+    for k in ("description", "description_full"):
+        if e.get(k):
+            e[k] = strip_ended_partners(e[k])
+    return e
+
+
 # Episodes kept off the site entirely (by video id, or any title containing a blocked word)
-HIDDEN_IDS = {"YVkwbhbbD9o"}
+HIDDEN_IDS = {
+    "YVkwbhbbD9o",  # Imperial (partnership ended)
+    # The CardWall claw machine streams (partnership ended Dec 2026)
+    "3aOhLIUoRvY", "VF2Ai8o_DhE", "XPfwiyzQCKk", "ipg0D19JHqw", "7GshAf-CoL8", "xjGR0QigS5E", "h4-Brua-UxE",
+}
 HIDDEN_WORDS = ("imperial",)
 
 
@@ -1114,10 +1154,12 @@ def purge_hidden():
 def render():
     purge_hidden()
     archive = read_json(DATA / "episode-archive.json", {"episodes": {}})["episodes"]
+    for e in archive.values():
+        clean_episode(e)
     refresh_podcast(set(archive))
     AUDIO.clear()
     AUDIO.update({v: e for v, e in podcast_by_video().items() if v in archive})
-    episodes = read_json(DATA / "episodes.json", {"episodes": []})["episodes"]
+    episodes = [clean_episode(e) for e in read_json(DATA / "episodes.json", {"episodes": []})["episodes"]]
     shorts = read_json(DATA / "shorts.json", {"shorts": []})["shorts"]
     interviews = read_json(DATA / "interviews.json", {"interviews": []})["interviews"]
     if not episodes:
