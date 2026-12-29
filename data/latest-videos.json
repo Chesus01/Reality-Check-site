@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "EciWwC7Y__w",
+      "title": "Reality Check: Franky The Frog New Game Alpha & 2027 Plans",
+      "thumbnail": "https://i.ytimg.com/vi/EciWwC7Y__w/maxresdefault.jpg"
+    },
+    {
       "id": "u6Xw1NaAqdI",
       "title": "Reality Check: Claude Scanner / NFTs and Cuba War",
       "thumbnail": "https://i.ytimg.com/vi/u6Xw1NaAqdI/maxresdefault.jpg"
@@ -24,12 +29,7 @@
       "id": "HhxPj-AIPsc",
       "title": "Reality Check: AI Agents Take Over?",
       "thumbnail": "https://i.ytimg.com/vi/HhxPj-AIPsc/maxresdefault.jpg"
-    },
-    {
-      "id": "4ViaO8YA5IA",
-      "title": "Reality Check: AI vs Quantum",
-      "thumbnail": "https://i.ytimg.com/vi/4ViaO8YA5IA/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-12-29T01:40:32Z"
+  "updated": "2026-12-29T19:48:01Z"
 }

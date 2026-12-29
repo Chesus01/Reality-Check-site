@@ -1,17 +1,98 @@
 {
-  "updated": "2026-12-29T10:40:50Z",
+  "updated": "2026-12-29T19:48:01Z",
   "episodes": [
+    {
+      "id": "EciWwC7Y__w",
+      "title": "Reality Check: Franky The Frog New Game Alpha & 2027 Plans",
+      "published": "2026-12-29T16:01:53Z",
+      "duration_seconds": 6779,
+      "duration": "1h 52m",
+      "description": "Reality Check: Franky The Frog New Game Alpha, 2027 Plans\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nEvery sh",
+      "thumbnail": "https://i.ytimg.com/vi/EciWwC7Y__w/maxresdefault.jpg",
+      "live_stream": true,
+      "chapters": [],
+      "tags": [
+        "Gaming"
+      ]
+    },
     {
       "id": "u6Xw1NaAqdI",
       "title": "Reality Check: Claude Scanner / NFTs and Cuba War",
       "published": "2026-12-28T16:02:04Z",
       "duration_seconds": 6978,
       "duration": "1h 56m",
-      "description": "Reality Check: Claude Scanner / NFTs and Cuba War\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nEvery show inclu",
+      "description": "Bitcoin hit 50K over the weekend before the US strike on Cuba stopped the run, and the crew debates whether the Ink Chain airdrop is still worth farming.\nPlus the Claude scanner report, the Coinbase hack, the Strays reveal, Otherside outposts and a new Hooja tease.\n\nChapters\n00:00:00 Show Open\n00:07:56 Simple Farmer Book Payout\n00:12:53 Bitcoin and the Cuba Strike\n00:18:44 Otherworlders Giveaway\n0",
       "thumbnail": "https://i.ytimg.com/vi/u6Xw1NaAqdI/maxresdefault.jpg",
       "live_stream": true,
-      "chapters": [],
+      "chapters": [
+        {
+          "t": 0,
+          "time": "00:00:00",
+          "label": "Show Open"
+        },
+        {
+          "t": 476,
+          "time": "00:07:56",
+          "label": "Simple Farmer Book Payout"
+        },
+        {
+          "t": 773,
+          "time": "00:12:53",
+          "label": "Bitcoin and the Cuba Strike"
+        },
+        {
+          "t": 1124,
+          "time": "00:18:44",
+          "label": "Otherworlders Giveaway"
+        },
+        {
+          "t": 1478,
+          "time": "00:24:38",
+          "label": "Strays Reveal and Mutant Apes"
+        },
+        {
+          "t": 1787,
+          "time": "00:29:47",
+          "label": "Christmas Gifts and Check Ins"
+        },
+        {
+          "t": 2582,
+          "time": "00:43:02",
+          "label": "Ink Chain Airdrop Debate"
+        },
+        {
+          "t": 3720,
+          "time": "01:02:00",
+          "label": "Creepz Token and NFT Liquidity"
+        },
+        {
+          "t": 4351,
+          "time": "01:12:31",
+          "label": "Chain Heroes and Coinbase Hack"
+        },
+        {
+          "t": 4598,
+          "time": "01:16:38",
+          "label": "Claude Scanner Report"
+        },
+        {
+          "t": 5109,
+          "time": "01:25:09",
+          "label": "Otherside Outposts"
+        },
+        {
+          "t": 5770,
+          "time": "01:36:10",
+          "label": "Hooja and Pocket Protocol"
+        },
+        {
+          "t": 6457,
+          "time": "01:47:37",
+          "label": "Show Plans and Harry Potter"
+        }
+      ],
       "tags": [
+        "Crypto & Markets",
         "NFTs & Culture",
         "AI & Tech"
       ]
@@ -3997,72 +4078,6 @@
         "Pokémon & TCG",
         "Gaming",
         "AI & Tech"
-      ]
-    },
-    {
-      "id": "tySfeZRxfbI",
-      "title": "Reality Check: Abstract Shutdown",
-      "published": "2026-10-07T15:00:13Z",
-      "duration_seconds": 5682,
-      "duration": "1h 34m",
-      "description": "Chapters\n00:00:00 Intro\n00:05:52 Abstract Shutdown Reactions\n00:19:55 Brands Plan Their Exits\n00:29:07 Unvault Offer and Lawsuits\n00:37:30 Lessons From the Shutdown\n00:51:02 XP Farming and Inner Igloo\n01:00:17 Which Chains Survive\n01:05:20 Bull Case for Pudgy Penguins\n01:11:46 Calls for Accountability\n01:18:23 Pudgy IP Value Debate\n\nReality Check is a live Web3 show built around real conversations",
-      "thumbnail": "https://i.ytimg.com/vi/tySfeZRxfbI/maxresdefault.jpg",
-      "live_stream": true,
-      "chapters": [
-        {
-          "t": 0,
-          "time": "00:00:00",
-          "label": "Intro"
-        },
-        {
-          "t": 352,
-          "time": "00:05:52",
-          "label": "Abstract Shutdown Reactions"
-        },
-        {
-          "t": 1195,
-          "time": "00:19:55",
-          "label": "Brands Plan Their Exits"
-        },
-        {
-          "t": 1747,
-          "time": "00:29:07",
-          "label": "Unvault Offer and Lawsuits"
-        },
-        {
-          "t": 2250,
-          "time": "00:37:30",
-          "label": "Lessons From the Shutdown"
-        },
-        {
-          "t": 3062,
-          "time": "00:51:02",
-          "label": "XP Farming and Inner Igloo"
-        },
-        {
-          "t": 3617,
-          "time": "01:00:17",
-          "label": "Which Chains Survive"
-        },
-        {
-          "t": 3920,
-          "time": "01:05:20",
-          "label": "Bull Case for Pudgy Penguins"
-        },
-        {
-          "t": 4306,
-          "time": "01:11:46",
-          "label": "Calls for Accountability"
-        },
-        {
-          "t": 4703,
-          "time": "01:18:23",
-          "label": "Pudgy IP Value Debate"
-        }
-      ],
-      "tags": [
-        "Crypto & Markets",
-        "NFTs & Culture"
       ]
     }
   ]
