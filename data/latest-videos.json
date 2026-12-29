@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "u6Xw1NaAqdI",
+      "title": "Reality Check: Claude Scanner / NFTs and Cuba War",
+      "thumbnail": "https://i.ytimg.com/vi/u6Xw1NaAqdI/maxresdefault.jpg"
+    },
+    {
       "id": "rEzp2tt0OqM",
       "title": "Reality Check: Christmas Special, Markets and Card Wall Giveaway",
       "thumbnail": "https://i.ytimg.com/vi/rEzp2tt0OqM/maxresdefault.jpg"
@@ -24,12 +29,7 @@
       "id": "4ViaO8YA5IA",
       "title": "Reality Check: AI vs Quantum",
       "thumbnail": "https://i.ytimg.com/vi/4ViaO8YA5IA/maxresdefault.jpg"
-    },
-    {
-      "id": "hGSFUJRYY8o",
-      "title": "Reality Check: Bitcoin Bottom or Trap?",
-      "thumbnail": "https://i.ytimg.com/vi/hGSFUJRYY8o/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-12-23T20:30:14Z"
+  "updated": "2026-12-29T01:40:32Z"
 }

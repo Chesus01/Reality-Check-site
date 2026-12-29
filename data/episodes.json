@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-28T16:02:08Z",
+  "updated": "2026-12-29T01:40:32Z",
   "episodes": [
+    {
+      "id": "u6Xw1NaAqdI",
+      "title": "Reality Check: Claude Scanner / NFTs and Cuba War",
+      "published": "2026-12-28T16:02:04Z",
+      "duration_seconds": 6974,
+      "duration": "1h 56m",
+      "description": "Reality Check: Claude Scanner / NFTs and Cuba War\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nEvery show inclu",
+      "thumbnail": "https://i.ytimg.com/vi/u6Xw1NaAqdI/maxresdefault.jpg",
+      "live_stream": true,
+      "chapters": [],
+      "tags": [
+        "NFTs & Culture",
+        "AI & Tech"
+      ]
+    },
     {
       "id": "rEzp2tt0OqM",
       "title": "Reality Check: Christmas Special, Markets and Card Wall Giveaway",
@@ -3982,20 +3997,6 @@
         "Pokémon & TCG",
         "Gaming",
         "AI & Tech"
-      ]
-    },
-    {
-      "id": "7GshAf-CoL8",
-      "title": "The CardWall Claw Machine: Live Graded Card Pulls and Giveaways",
-      "published": "2026-10-07T17:04:41Z",
-      "duration_seconds": 7241,
-      "duration": "2h",
-      "description": "Live claw machine pulls on The CardWall, from $25 to $5,000, plus mystery box giveaways.\nPlus the latest news in TCG and sports collectibles: Pokémon, One Piece and sports cards.\n\nShop graded cards on The CardWall: thecardwall.com/chesus/shop\n\nJoin @chesus and the Reality Check crew for live claw pulls, mystery boxes and giveaways on The CardWall, where real graded trading cards live onchain. Win ",
-      "thumbnail": "https://i.ytimg.com/vi/7GshAf-CoL8/maxresdefault.jpg",
-      "live_stream": true,
-      "chapters": [],
-      "tags": [
-        "Pokémon & TCG"
       ]
     },
     {
