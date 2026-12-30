@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-30T10:28:51Z",
+  "updated": "2026-12-30T19:17:28Z",
   "episodes": [
+    {
+      "id": "fFjy3l1ZGuc",
+      "title": "Reality Check: NFT Founders Gone Wild",
+      "published": "2026-12-30T16:00:22Z",
+      "duration_seconds": 8109,
+      "duration": "2h 15m",
+      "description": "Reality Check: NFT Founders Gone Wild\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nEvery show includes 10 to 15",
+      "thumbnail": "https://i.ytimg.com/vi/fFjy3l1ZGuc/maxresdefault.jpg",
+      "live_stream": true,
+      "chapters": [],
+      "tags": [
+        "NFTs & Culture",
+        "Interviews"
+      ]
+    },
     {
       "id": "EciWwC7Y__w",
       "title": "Reality Check: Franky The Frog New Game Alpha & 2027 Plans",
@@ -4009,75 +4024,6 @@
         "Crypto & Markets",
         "NFTs & Culture",
         "Pokémon & TCG"
-      ]
-    },
-    {
-      "id": "aB6jzeByQ7I",
-      "title": "Reality Check: Abstract/ SB & Moonbirds / Market Updates",
-      "published": "2026-10-08T15:00:16Z",
-      "duration_seconds": 4893,
-      "duration": "1h 21m",
-      "description": "Chapters\n00:00:00 Intro\n00:07:00 Market Dump and Quantum Fears\n00:16:44 Abstract Brands Exit Plans\n00:24:33 Abstract Fees and Game Futures\n00:33:23 Stolen NFT Flags Lifted\n00:40:03 NFT Prices and Market Dip\n00:50:55 Trading Contest and Collab News\n00:56:11 CardWall Giveaway Recap\n00:59:55 Buying the Dip\n01:03:21 Unvault Abstract Offer\n\nReality Check is a live Web3 show built around real conversati",
-      "thumbnail": "https://i.ytimg.com/vi/aB6jzeByQ7I/maxresdefault.jpg",
-      "live_stream": true,
-      "chapters": [
-        {
-          "t": 0,
-          "time": "00:00:00",
-          "label": "Intro"
-        },
-        {
-          "t": 420,
-          "time": "00:07:00",
-          "label": "Market Dump and Quantum Fears"
-        },
-        {
-          "t": 1004,
-          "time": "00:16:44",
-          "label": "Abstract Brands Exit Plans"
-        },
-        {
-          "t": 1473,
-          "time": "00:24:33",
-          "label": "Abstract Fees and Game Futures"
-        },
-        {
-          "t": 2003,
-          "time": "00:33:23",
-          "label": "Stolen NFT Flags Lifted"
-        },
-        {
-          "t": 2403,
-          "time": "00:40:03",
-          "label": "NFT Prices and Market Dip"
-        },
-        {
-          "t": 3055,
-          "time": "00:50:55",
-          "label": "Trading Contest and Collab News"
-        },
-        {
-          "t": 3371,
-          "time": "00:56:11",
-          "label": "CardWall Giveaway Recap"
-        },
-        {
-          "t": 3595,
-          "time": "00:59:55",
-          "label": "Buying the Dip"
-        },
-        {
-          "t": 3801,
-          "time": "01:03:21",
-          "label": "Unvault Abstract Offer"
-        }
-      ],
-      "tags": [
-        "Crypto & Markets",
-        "NFTs & Culture",
-        "Pokémon & TCG",
-        "Gaming",
-        "AI & Tech"
       ]
     }
   ]

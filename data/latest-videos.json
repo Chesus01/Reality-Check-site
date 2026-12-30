@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "fFjy3l1ZGuc",
+      "title": "Reality Check: NFT Founders Gone Wild",
+      "thumbnail": "https://i.ytimg.com/vi/fFjy3l1ZGuc/maxresdefault.jpg"
+    },
+    {
       "id": "EciWwC7Y__w",
       "title": "Reality Check: Franky The Frog New Game Alpha & 2027 Plans",
       "thumbnail": "https://i.ytimg.com/vi/EciWwC7Y__w/maxresdefault.jpg"
@@ -24,12 +29,7 @@
       "id": "0JjjroaG9Js",
       "title": "Bad Bad Joins Reality Check: IRL Merch, Rewards and Vibe Coding",
       "thumbnail": "https://i.ytimg.com/vi/0JjjroaG9Js/maxresdefault.jpg"
-    },
-    {
-      "id": "HhxPj-AIPsc",
-      "title": "Reality Check: AI Agents Take Over?",
-      "thumbnail": "https://i.ytimg.com/vi/HhxPj-AIPsc/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-12-29T19:48:01Z"
+  "updated": "2026-12-30T19:17:28Z"
 }
