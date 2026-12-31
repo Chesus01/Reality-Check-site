@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "jnr6n4YNW0Y",
+      "title": "Reality Check: New Year's Eve Market Wrap",
+      "thumbnail": "https://i.ytimg.com/vi/jnr6n4YNW0Y/maxresdefault.jpg"
+    },
+    {
       "id": "fFjy3l1ZGuc",
       "title": "Reality Check: NFT Founders Gone Wild",
       "thumbnail": "https://i.ytimg.com/vi/fFjy3l1ZGuc/maxresdefault.jpg"
@@ -24,12 +29,7 @@
       "id": "-rISRq17p20",
       "title": "Claynosaurz Joins Reality Check: Prime Series, Toys and 2027 Plans",
       "thumbnail": "https://i.ytimg.com/vi/-rISRq17p20/maxresdefault.jpg"
-    },
-    {
-      "id": "0JjjroaG9Js",
-      "title": "Bad Bad Joins Reality Check: IRL Merch, Rewards and Vibe Coding",
-      "thumbnail": "https://i.ytimg.com/vi/0JjjroaG9Js/maxresdefault.jpg"
     }
   ],
-  "updated": "2026-12-30T19:17:28Z"
+  "updated": "2026-12-31T19:42:26Z"
 }
