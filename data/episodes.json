@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-01T10:51:47Z",
+  "updated": "2027-01-01T19:40:13Z",
   "episodes": [
+    {
+      "id": "kXrNLM6SjvI",
+      "title": "Reality Check: 2027 Bull Market Vibes",
+      "published": "2027-01-01T16:00:58Z",
+      "duration_seconds": 5852,
+      "duration": "1h 37m",
+      "description": "Reality Check: 2027 Bull Market Vibes\n\nReality Check is a live Web3 show built around real conversations, market reactions, crypto culture, NFTs, trading cards, and the daily chaos of the timeline.\n\nLive Monday through Friday at 11AM EST on X Spaces and livestream, Reality Check brings together creators, founders, traders, collectors, and communities from across Web3.\n\nEvery show includes 10 to 15",
+      "thumbnail": "https://i.ytimg.com/vi/kXrNLM6SjvI/maxresdefault.jpg",
+      "live_stream": true,
+      "chapters": [],
+      "tags": [
+        "Crypto & Markets"
+      ]
+    },
     {
       "id": "jnr6n4YNW0Y",
       "title": "Reality Check: New Year's Eve Market Wrap",
@@ -3878,74 +3892,6 @@
         "Crypto & Markets",
         "NFTs & Culture",
         "Pokémon & TCG"
-      ]
-    },
-    {
-      "id": "IBAyj333Ehk",
-      "title": "Reality Check: Yield Fields / Abs Chicken / The CardWall",
-      "published": "2026-10-12T15:00:27Z",
-      "duration_seconds": 4930,
-      "duration": "1h 22m",
-      "description": "Chapters\n00:00:00 Intro\n00:08:01 Pudgy Penguins Sweep Debate\n00:24:10 Hyperliquid Listing Crowdfund\n00:29:03 Abstract Shutdown What Ifs\n00:33:52 StonkBrokers Site Updates\n00:40:18 Touch Grass and AI Wallets\n00:46:27 Bearish Founder Joins\n00:55:03 Abstract Chicken Mint\n01:05:21 Yield Fields Mint\n01:12:32 Bearish and 404 Tokens\n\nReality Check is a live Web3 show built around real conversations, mark",
-      "thumbnail": "https://i.ytimg.com/vi/IBAyj333Ehk/maxresdefault.jpg",
-      "live_stream": true,
-      "chapters": [
-        {
-          "t": 0,
-          "time": "00:00:00",
-          "label": "Intro"
-        },
-        {
-          "t": 481,
-          "time": "00:08:01",
-          "label": "Pudgy Penguins Sweep Debate"
-        },
-        {
-          "t": 1450,
-          "time": "00:24:10",
-          "label": "Hyperliquid Listing Crowdfund"
-        },
-        {
-          "t": 1743,
-          "time": "00:29:03",
-          "label": "Abstract Shutdown What Ifs"
-        },
-        {
-          "t": 2032,
-          "time": "00:33:52",
-          "label": "StonkBrokers Site Updates"
-        },
-        {
-          "t": 2418,
-          "time": "00:40:18",
-          "label": "Touch Grass and AI Wallets"
-        },
-        {
-          "t": 2787,
-          "time": "00:46:27",
-          "label": "Bearish Founder Joins"
-        },
-        {
-          "t": 3303,
-          "time": "00:55:03",
-          "label": "Abstract Chicken Mint"
-        },
-        {
-          "t": 3921,
-          "time": "01:05:21",
-          "label": "Yield Fields Mint"
-        },
-        {
-          "t": 4352,
-          "time": "01:12:32",
-          "label": "Bearish and 404 Tokens"
-        }
-      ],
-      "tags": [
-        "Crypto & Markets",
-        "NFTs & Culture",
-        "Pokémon & TCG",
-        "AI & Tech"
       ]
     }
   ]
